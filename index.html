@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Săn deal công nghệ</title>
+<meta name="claude:search" content="Trang tổng hợp mã giảm giá AI, nhạc, phim, vé rạp, game, phần mềm, gói dùng thử và credit miễn phí, cập nhật mỗi ngày. Mỗi deal là một phiếu; người dùng chọn loại, lọc theo nhóm, sao chép mã và lưu deal. Giao diện phiếu giảm giá màu đỏ cam. Còn gọi là trang coupon, deal tracker, kho công cụ miễn phí.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#170d0a);--ink:light-dark(#1d110d,#fbeee8);--mute:light-dark(#6d5850,#c3aaa0);--line:light-dark(#ead9d2,#402a22);--card:light-dark(#fff,#221511);--red:light-dark(#d9330f,#ff7a55);--field:light-dark(#e63e16,#b32d0c);--code:light-dark(#ffe45c,#ffd83a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit}
+:focus-visible{outline:3px solid #1d6bff;outline-offset:2px}
+.big{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.15;color:var(--red);overflow-wrap:anywhere}
+.cp{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 14px;border:2px dashed #1d110d;border-radius:6px;background:var(--code);color:#1d110d;font-weight:800;max-width:100%;overflow-wrap:anywhere;text-align:left}
+.cp small{font-size:13px;font-weight:500;flex:none}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:4px 16px;border-radius:6px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{background:var(--field);color:#fff;padding-block:22px 40px}
+.top h1{font:400 clamp(34px,6vw,52px)/1.2 Anton,Impact,sans-serif;margin:0}
+.top p{margin:4px 0 18px;max-width:62ch}
+.lead{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px}
+.tk{background:var(--card);color:var(--ink);border-radius:12px;padding:22px 24px;display:grid;align-content:space-between;gap:12px;position:relative;--h:var(--field)}
+.tk::before,.tk::after{content:"";position:absolute;width:26px;height:26px;border-radius:50%;background:var(--h);bottom:76px}
+.tk::before{left:-13px}.tk::after{right:-13px}
+.tk h2{margin:0;font-size:22px;line-height:1.25}.tk p{margin:6px 0 0}.tk .big{font-size:clamp(46px,8vw,84px)}
+.tk footer{border-top:2px dashed var(--line);padding-top:20px;margin-top:4px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;min-height:66px}
+.tk time{font-weight:800;font-variant-numeric:tabular-nums}
+.soon{background:color-mix(in srgb,#000 18%,transparent);border-radius:12px;padding:16px 18px}
+.soon h2{margin:0 0 4px;font-size:17px}.soon a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:9px 0;text-decoration:none;border-top:1px solid #ffffff40}
+.soon b{display:block}.soon span{font-size:14px}.soon a>span{text-align:right;font-weight:700;align-self:center}
+@media(max-width:700px){.lead{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="top"><div class="in">
+<h1>Săn deal công nghệ và giải trí</h1>
+<p><span id="when">Mã giảm giá, gói dùng thử, đồ miễn phí và credit: AI, nhạc, phim, vé, game, phần mềm.</span></p>
+<div class="lead"><article class="tk" id="lead"><div><h2>Đang mở kho deal…</h2></div></article>
+<section class="soon"><h2>Sắp hết hạn</h2><div id="soon"></div></section></div>
+</div></header>
+
+<style>
+.bar{padding-block:22px 8px;display:grid;gap:12px}
+.tabs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:2px solid var(--ink);border-radius:8px;overflow:hidden}
+.tabs b{display:block;font-weight:500;font-size:14px;font-variant-numeric:tabular-nums}
+@media(max-width:640px){.tabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.tabs button{border:0;background:none;min-height:48px;padding:6px 8px;font-weight:700;line-height:1.25}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#q{width:100%;min-height:48px;padding:8px 14px;border:2px solid var(--ink);border-radius:8px;background:var(--card);font-size:16px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:3px;margin:-3px;scrollbar-width:none}
+.chips button{flex:none;min-height:44px;padding:4px 15px;border-radius:22px;border:1.5px solid var(--line);background:var(--card);font-weight:500}
+.chips button[aria-pressed=true]{background:var(--field);border-color:var(--field);color:#fff;font-weight:700}
+.sel{display:flex;flex-wrap:wrap;gap:8px}.sel select{flex:1 1 150px;min-height:44px;border:1.5px solid var(--line);border-radius:8px;background:var(--card);padding:4px 10px;font-size:16px}
+#info{margin:4px 0 0;color:var(--mute);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;padding-block:14px 26px}
+.c{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.c header{display:flex;justify-content:space-between;gap:8px;align-items:start}
+.c .big{font-size:36px}.c h3{margin:0;font-size:17px;line-height:1.3;overflow-wrap:anywhere}
+.c p{margin:0;font-size:15px;overflow-wrap:anywhere}.c s{color:var(--mute);font-size:15px}
+.c .m{color:var(--mute);font-size:13.5px}.c .m a{color:inherit}.c .m b{color:var(--red)}
+.c footer{margin-top:auto;padding-top:12px;border-top:2px dashed var(--line);display:flex;flex-wrap:wrap;gap:8px}
+.new{background:var(--field);color:#fff;font-size:13px;font-weight:700;border-radius:4px;padding:1px 7px;margin-left:6px;vertical-align:2px;white-space:nowrap}
+.sv{border:1.5px solid var(--line);background:none;border-radius:6px;min-height:44px;padding:4px 12px;flex:none;font-size:14px}
+.sv[aria-pressed=true]{background:var(--code);color:#1d110d;border-color:#1d110d;font-weight:700}
+#more{display:block;margin:0 auto 34px;min-height:48px;padding:6px 26px;border:2px solid var(--ink);border-radius:8px;background:none;font-weight:700}
+.empty{grid-column:1/-1;padding:34px 0;text-align:center}
+</style>
+<main class="in"><div class="bar">
+<div class="tabs" id="tabs" role="group" aria-label="Loại deal"></div>
+<input id="q" type="search" placeholder="Tìm: ElevenLabs, Spotify, CGV, VPN…" aria-label="Tìm deal" autocomplete="off">
+<div class="chips" id="groups" role="group" aria-label="Nhóm"></div>
+<div class="sel"><select id="aud" aria-label="Dành cho ai"><option value="">Dành cho: tất cả</option><option value="p">Người dùng phổ thông</option><option value="d">Lập trình viên</option><option value="s">Startup, doanh nghiệp</option></select>
+<select id="kind" aria-label="Điều kiện"><option value="">Điều kiện: tất cả</option><option value="m">Gói theo tháng</option><option value="nc">Không cần thẻ</option><option value="nv">Không cần gọi vốn</option></select>
+<select id="sort" aria-label="Sắp xếp"><option value="">Xếp: 0 đồng trước</option><option value="end">Sắp hết hạn trước</option><option value="usd">Credit cao trước</option><option value="chk">Mới kiểm tra trước</option><option value="az">Tên A–Z</option></select></div>
+<p id="info" aria-live="polite">Đang tải…</p></div>
+<div class="grid" id="grid"></div><button id="more" hidden>Xem thêm</button></main>
+
+<style>
+.end{background:light-dark(#fff1ea,#26140e);padding-block:28px 40px;font-size:15px}
+.end .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px 40px}
+.end h2{font-size:19px;margin:0 0 6px;line-height:1.3}.end p{margin:0 0 8px;max-width:64ch}
+</style>
+<footer class="end"><div class="in">
+<section><h2>Trước khi dùng mã</h2><p>Trang này không tự thử mã. Mỗi phiếu ghi rõ thông tin lấy từ trang của hãng hay từ trang tổng hợp, kèm link nguồn. Xem lại giá ở bước thanh toán.</p><p>Gói dùng thử thường tự gia hạn. Đặt nhắc huỷ trước ngày hết hạn.</p></section>
+<section><h2>Đang không giảm giá</h2><p id="none"></p><p>Gặp “mã giảm giá” cho các dịch vụ này trên web coupon thì nhiều khả năng là mã giả.</p></section>
+<section><h2>Nguồn dữ liệu</h2><p>Kho lớn gộp từ các bộ dữ liệu mở: <a href="https://github.com/robhunter/agentdeals">AgentDeals</a> (MIT), <a href="https://startupperks.co">StartupPerks</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), <a href="https://aifree.dev">aifree.dev</a> (CC BY 4.0), <a href="https://github.com/Colorado-Startups/perks">Perks</a> (CC0). Đã rút gọn và bỏ mục trùng. Mô tả trong kho giữ tiếng Anh như bản gốc.</p></section>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i), esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'), web=u=>/^https:\/\//.test(u||'')?esc(u):'#';
+const GR={'':'Tất cả',new:'Mới hôm nay',ai:'AI',tok:'Token, API miễn phí',music:'Nhạc, sách nói',video:'Phim, TV',event:'Vé xem phim, sự kiện',work:'Phần mềm',dev:'Lập trình, cloud',game:'Game',sec:'Bảo mật, VPN',edu:'Học tập',biz:'Tài chính, pháp lý',saved:'Đã lưu'};
+const TB={all:'Đang chạy',fresh:'Mới nhất',code:'Có mã',sale:'Giảm giá',trial:'Dùng thử',free:'Miễn phí',credit:'Credit'},KD={sale:'Giảm giá',code:'Mã giảm giá',trial:'Dùng thử',free:'Miễn phí',gift:'Quà tặng',credit:'Credit'};
+const S={tab:'all',q:'',g:'',aud:'',kind:'',sort:'',n:24}; let hot=[],kho=[],upd='',meta={},khoState='wait',saved=new Set;
+try{saved=new Set(JSON.parse(localStorage.getItem('deal-saved')||'[]'))}catch{}
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+const endOf=r=>!r.e?Infinity:r.e.length>10?Date.parse(r.e):new Date(+r.e.slice(0,4),r.e.slice(5,7)-1,+r.e.slice(8,10),23,59,59).getTime();
+const live=r=>endOf(r)>Date.now(), dm=s=>s&&s.length>=10?s.slice(8,10)+'/'+s.slice(5,7)+'/'+s.slice(0,4):s?s.slice(5,7)+'/'+s.slice(0,4):'';
+const left=r=>{const ms=endOf(r)-Date.now(),h=ms/36e5;return h<1?'còn '+Math.max(1,Math.floor(ms/6e4))+' phút':h<48?'còn '+Math.floor(h)+' giờ':'còn '+Math.floor(h/24)+' ngày'};
+const prep=(a,h)=>a.map(r=>({...r,h,z:norm([r.n,r.p,r.d,r.v,r.code].join(' '))}));
+const code=r=>r.code?`<button class="cp" data-code="${esc(r.code)}">${esc(r.code)} <small>Sao chép</small></button>`:'';
+const card=r=>`<article class="c"><header><div class="big">${esc(r.v)}</div><button class="sv" data-save="${esc(r.id)}" aria-pressed="${saved.has(r.id)}">${saved.has(r.id)?'Đã lưu':'Lưu'}</button></header>
+<div class="m">${esc(GR[r.g]||'Khác')}, ${(KD[r.k]||'Ưu đãi').toLowerCase()}</div><h3>${esc(r.n)}${r.t&&r.t===upd?'<span class="new">Mới</span>':''}</h3>${r.was?`<s>${esc(r.was)}</s>`:''}<p>${esc(r.d)}</p>
+<div class="m">${r.e?`<b>${left(r)}</b>, tới ${dm(r.e)}. `:''}${r.h?(r.o?'Theo trang của hãng.':`Theo <a href="${web(r.su)}" target="_blank" rel="noopener">${esc(r.sn)}</a>.`):[r.nc?'Không cần thẻ.':'',r.nv?'Không cần gọi vốn.':'',r.c?'Kiểm tra '+dm(r.c)+'.':'Chưa rõ ngày kiểm tra.'].join(' ')}</div>
+<footer>${code(r)}<a class="go" href="${web(r.u)}" target="_blank" rel="noopener">Mở trang</a></footer></article>`;
+// Ưu tiên: 0 đồng hoặc miễn phí có thời hạn, rồi credit tặng, rồi giảm giá và chương trình startup
+const tier=r=>(/^(free|gift|trial)$/.test(r.k)&&!/^[^\d]*\$\s*[1-9]/.test(r.v))||/^(\$0|0đ|miễn phí)/i.test(r.v)?0:r.k==='credit'&&r.a!=='s'?1:2;
+const inG=(r,g)=>!g||(g==='saved'?saved.has(r.id):g==='new'?!!r.t&&r.t===upd:g==='tok'?!!r.tk:r.g===g);
+// Tab Đang chạy chỉ gồm deal trong hot.json; các tab khác gồm cả kho lớn
+const inT=(r,t)=>t==='all'?r.h||S.g==='saved':t==='fresh'?true:t==='code'?!!r.code:t==='sale'?r.k==='sale'||r.k==='code':t==='free'?r.k==='free'||r.k==='gift':r.k===t;
+const pass=r=>live(r)&&(!S.aud||(r.a||'').includes(S.aud))
+ &&(!S.kind||r[S.kind])&&(!S.q||norm(S.q).split(/\s+/).every(w=>r.z.includes(w)));
+const rank={end:(a,b)=>endOf(a)-endOf(b)||0,usd:(a,b)=>(b.usd||0)-(a.usd||0),chk:(a,b)=>(b.c||b.t||'').localeCompare(a.c||a.t||''),az:(a,b)=>a.n.localeCompare(b.n)};
+const newest=(a,b)=>(b.t||b.c||'').localeCompare(a.t||a.c||'')||b.h-a.h;
+const order=l=>!S.sort&&S.tab==='fresh'?[...l].sort(newest):S.sort?[...l].sort((a,b)=>{const x=rank[S.sort](a,b);return Number.isNaN(x)?0:x}):l;
+function draw(){
+ const B=hot.concat(kho).filter(pass),A=B.filter(r=>inT(r,S.tab)),L=order(A.filter(r=>inG(r,S.g))),sx=$('groups').scrollLeft,big=S.tab!=='all'&&S.tab!=='code';
+ $('tabs').innerHTML=Object.entries(TB).map(([k,v])=>`<button id="t-${k}" data-tab="${k}" aria-pressed="${S.tab===k}">${v}<b>${B.filter(r=>inT(r,k)&&inG(r,S.g)).length.toLocaleString('vi')}</b></button>`).join('');
+ $('info').textContent=L.length.toLocaleString('vi')+' deal'+(L.length>S.n?`, đang hiện ${S.n}`:'')+'.'+(big?(khoState==='err'?' Không tải được kho lớn, tải lại trang để thử lại.':khoState==='wait'?' Đang tải thêm từ kho lớn…':S.tab==='fresh'?' Deal mới thêm xếp trước.':' Deal đang chạy xếp trước, kho lớn xếp sau.'):'');
+ $('grid').innerHTML=L.length?L.slice(0,S.n).map(card).join(''):`<div class="empty"><p>${S.g==='saved'?'Chưa lưu deal nào ở mục này. Bấm Lưu trên phiếu để giữ lại.':S.g==='new'?'Lần quét gần nhất chưa có deal mới ở mục này.':'Không có deal nào khớp bộ lọc.'}</p><button class="cp" data-reset>Xem tất cả deal</button></div>`;
+ $('more').hidden=L.length<=S.n;
+ $('groups').innerHTML=Object.entries(GR).map(([k,v])=>[k,v,A.filter(r=>inG(r,k)).length]).filter(x=>x[2]||x[0]===S.g||x[0]==='saved').map(([k,v,n])=>`<button data-g="${k}" aria-pressed="${S.g===k}">${v} (${n.toLocaleString('vi')})</button>`).join('');
+ $('groups').scrollLeft=sx;
+}
+function top(){
+ const s=hot.filter(r=>r.e&&live(r)).sort((a,b)=>endOf(a)-endOf(b)),r=hot.find(x=>x.e&&live(x)&&tier(x)===0)||s[0]||hot[0]; if(!r)return;
+ $('lead').innerHTML=`<div><div class="big">${esc(r.v)}</div><h2>${esc(r.n)}${r.was?` <s style="font-weight:400;font-size:17px">${esc(r.was)}</s>`:''}</h2><p>${esc(r.d)}</p></div><footer><time id="cd"></time><span style="display:flex;flex-wrap:wrap;gap:8px">${code(r)}<a class="go" href="${web(r.u)}" target="_blank" rel="noopener">Nhận ngay</a></span></footer>`;
+ const f=n=>String(n).padStart(2,'0'),tick=()=>{const t=Math.floor((endOf(r)-Date.now())/1e3);if(!$('cd'))return;if(t<=0){clearInterval(top.i);top();draw();return}$('cd').textContent=t===Infinity?'Không ghi hạn':t>172800?left(r):`Còn ${f(Math.floor(t/3600))}:${f(Math.floor(t/60)%60)}:${f(t%60)}`};
+ clearInterval(top.i);tick();top.i=setInterval(tick,1000);
+ const rest=s.filter(x=>x!==r),pick=[...rest].sort((a,b)=>tier(a)-tier(b)||(b.g==='ai')-(a.g==='ai')).slice(0,5).sort((a,b)=>endOf(a)-endOf(b));
+ $('soon').innerHTML=pick.map(x=>`<a href="${web(x.u)}" target="_blank" rel="noopener"><div><b>${esc(x.n)}</b><span>${esc(x.v)}</span></div><span>${left(x)}</span></a>`).join('');
+}
+const go=(p,keep)=>{Object.assign(S,p);if(!keep)S.n=24;draw()};
+$('q').oninput=e=>go({q:e.target.value.trim()});for(const i of['aud','kind','sort'])$(i).onchange=e=>go({[i]:e.target.value});
+$('more').onclick=()=>go({n:S.n+36},1);
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if('g'in d){go({g:d.g});$('groups').querySelector('[aria-pressed=true]')?.focus({preventScroll:true})}
+ else if('tab'in d){go({tab:d.tab});$('t-'+d.tab)?.focus({preventScroll:true})}
+ else if('reset'in d){for(const i of['q','aud','kind','sort'])$(i).value='';go({tab:'all',q:'',g:'',aud:'',kind:'',sort:''})}
+ else if(d.save){saved.has(d.save)?saved.delete(d.save):saved.add(d.save);const on=saved.has(d.save);b.setAttribute('aria-pressed',on);b.textContent=on?'Đã lưu':'Lưu';try{localStorage.setItem('deal-saved',JSON.stringify([...saved]))}catch{}}
+ else if(d.code){const s=b.querySelector('small');try{await navigator.clipboard.writeText(d.code);s.textContent='Đã chép'}catch{const r=document.createRange();r.selectNodeContents(b.firstChild);getSelection().removeAllRanges();getSelection().addRange(r);s.textContent='Giữ để chép'}setTimeout(()=>s.textContent='Sao chép',1800)}
+});
+const start=async d=>{
+ if(d&&d.tab){Object.assign(S,d);if(!TB[S.tab])S.tab=S.tab==='kho'?'free':'all';if(!GR[S.g])S.g='';if(!['m','nc','nv'].includes(S.kind))S.kind='';for(const i of['q','aud','kind','sort'])$(i).value=S[i]}
+ try{meta=await(await fetch('data/hot.json')).json();upd=meta.updated;hot=prep(meta.items,1).sort((a,b)=>tier(a)-tier(b));$('when').textContent=`Cập nhật ${dm(upd)}. ${meta.note||''}`;$('none').textContent=(meta.none||[]).join(', ')+'. Theo lần kiểm tra gần nhất.';top()}
+ catch{$('lead').innerHTML='<div><h2>Không tải được deal. Tải lại trang để thử lại.</h2></div>'}
+ draw();
+ try{const ids=new Set(hot.map(r=>r.id));kho=prep(await(await fetch('data/catalog.json')).json(),0).filter(r=>!ids.has(r.id)).sort((a,b)=>(b.t===upd)-(a.t===upd)||(b.g==='ai')-(a.g==='ai')||(b.c||'').localeCompare(a.c||''));khoState='ok'}catch{khoState='err'}
+ draw();
+};
+const hx=window.claude?.hot;hx?.snapshot?.(()=>S);hx?.ready?hx.ready(start):start(hx?.data);
+}
+</script></body></html>
