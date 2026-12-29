@@ -117,7 +117,7 @@ const tier=r=>(/^(free|gift|trial)$/.test(r.k)&&!/^[^\d]*\$\s*[1-9]/.test(r.v))|
 const inG=(r,g)=>!g||(g==='saved'?saved.has(r.id):g==='new'?!!r.t&&r.t===upd:g==='tok'?!!r.tk:r.g===g);
 // Tab Đang chạy chỉ gồm deal trong hot.json; các tab khác gồm cả kho lớn
 const inT=(r,t)=>t==='all'?r.h||S.g==='saved':t==='fresh'?true:t==='code'?!!r.code:t==='sale'?r.k==='sale'||r.k==='code':t==='free'?r.k==='free'||r.k==='gift':r.k===t;
-const HOME='https://claude.ai/artifact/Rp8eWppmyawyFNMVb9hqSZ',fromHash=()=>(/^#deal-([a-z0-9-]+)$/.exec(location.hash)||[])[1]||'';
+const HOME=location.hostname.endsWith('.github.io')?location.href.split('#')[0]:'https://claude.ai/artifact/Rp8eWppmyawyFNMVb9hqSZ',fromHash=()=>(/^#deal-([a-z0-9-]+)$/.exec(location.hash)||[])[1]||'';
 const pass=r=>live(r)&&(!S.aud||(r.a||'').includes(S.aud))
  &&(!S.kind||r[S.kind])&&(!S.q||norm(S.q).split(/\s+/).every(w=>r.z.includes(w)));
 const rank={end:(a,b)=>endOf(a)-endOf(b)||0,usd:(a,b)=>(b.usd||0)-(a.usd||0),chk:(a,b)=>(b.c||b.t||'').localeCompare(a.c||a.t||''),az:(a,b)=>a.n.localeCompare(b.n)};
