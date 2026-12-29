@@ -13,17 +13,16 @@ const feed = xml => (xml.match(/<(item|entry)[\s>][\s\S]*?<\/\1>/g) || []).map(b
   url: tag(b, 'link') || dec((b.match(/<link[^>]*href="([^"]+)"/) || [])[1]),
   date: tag(b, 'pubDate') || tag(b, 'published') || tag(b, 'updated'),
 }));
-const SOURCES = [
-  ['OzBargain', 'https://www.ozbargain.com.au/freebies/feed', feed],
-  ['Reddit FreeGameFindings', 'https://www.reddit.com/r/FreeGameFindings/new/.rss', feed],
-  ['Reddit eFreebies', 'https://www.reddit.com/r/efreebies/new/.rss', feed],
-  ['linux.do', 'https://linux.do/c/welfare/36.rss', feed],
-  ['V2EX', 'https://www.v2ex.com/api/topics/latest.json', t => JSON.parse(t).map(x => ({ title: x.title, url: x.url, date: x.created * 1000 }))],
-  ['Hacker News', 'https://hn.algolia.com/api/v1/search_by_date?tags=story&query=free%20credits', t => JSON.parse(t).hits.map(x => ({ title: x.title, url: `https://news.ycombinator.com/item?id=${x.objectID}`, date: x.created_at }))],
-  ['Voz', 'https://voz.vn/f/chuong-trinh-khuyen-mai.56/index.rss', feed],
-];
-const WANT = /free|trial|credit|giveaway|\$0|免费|赠|送|领|白嫖|miễn phí|tặng|ưu đãi|giảm/i;
-const WANT_ALL = new Set(['Voz', 'OzBargain', 'Reddit FreeGameFindings', 'Reddit eFreebies']);
+// Thêm nguồn mới: thêm một dòng vào tools/sources.json.
+//   lay "het" = lấy mọi bài, "loc" = chỉ lấy bài có từ khoá deal (WANT). kieu: bỏ trống là RSS/Atom.
+const SOURCES = JSON.parse(fs.readFileSync(__dirname + '/sources.json'));
+const PARSE = {
+  rss: feed,
+  v2ex: t => JSON.parse(t).map(x => ({ title: x.title, url: x.url, date: x.created * 1000 })),
+  hn: t => JSON.parse(t).hits.map(x => ({ title: x.title, url: `https://news.ycombinator.com/item?id=${x.objectID}`, date: x.created_at })),
+};
+const PER_SOURCE = 25, TOTAL = 400; // mỗi nguồn giữ tối đa 25 bài, để nguồn đăng nhiều không lấn nguồn khác
+const WANT = /\bfree\b(?!\s?(net|bsd|dom))|giveaway|\btrial\b|\bcredits?\b|coupon|promo code|\d+% off|\$0|免费|限免|赠|白嫖|优惠码|兑换码|领取|领鸡蛋|miễn phí|tặng|ưu đãi|giảm giá/i;
 // bỏ bài chia sẻ key, tài khoản dùng chung, crack, trạm trung chuyển cá nhân
 const BAD = /sk-[\w-]{12,}|api[ _-]?key.{0,12}(share|分享|送)|公益|中转|crack|破解|合租|拼车|shared account|expired/i;
 const clean = u => { try { const x = new URL(u); if (x.protocol !== 'https:') return ''; for (const k of [...x.searchParams.keys()]) if (/^(utm_|aff|ref)/i.test(k)) x.searchParams.delete(k); return x.href; } catch { return ''; } };
@@ -31,18 +30,23 @@ const clean = u => { try { const x = new URL(u); if (x.protocol !== 'https:') re
 let old = { items: [] };
 try { old = JSON.parse(fs.readFileSync(OUT)); } catch {}
 const now = Date.now(), seen = new Map(old.items.map(x => [x.url, x])), status = {};
-for (const [name, url, parse] of SOURCES) {
+for (const { ten: name, url, kieu = 'rss', lay } of SOURCES) {
   try {
     let n = 0;
-    for (const r of parse(get(url)).slice(0, 60)) {
-      const u = clean(r.url), title = String(r.title || '').slice(0, 160);
-      if (!u || !title || BAD.test(title) || (!WANT_ALL.has(name) && !WANT.test(title))) continue;
-      if (!seen.has(u)) seen.set(u, { title, url: u, source: name, date: new Date(r.date || now).toISOString() });
+    const got = PARSE[kieu](get(url));
+    if (!got.length) throw Error('không đọc được bài nào');
+    for (const r of got.slice(0, 100)) {
+      const u = clean(r.url), title = String(r.title || '').slice(0, 160), t = new Date(r.date || now);
+      if (!u || !title || BAD.test(title) || (lay !== 'het' && !WANT.test(title))) continue;
+      if (!seen.has(u)) seen.set(u, { title, url: u, source: name, date: (isNaN(t) ? new Date(now) : t).toISOString() });
       n++;
     }
     status[name] = n;
   } catch { status[name] = 'lỗi'; }
 }
-const items = [...seen.values()].filter(x => now - Date.parse(x.date) < 7 * 864e5).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 150);
+const count = {};
+const items = [...seen.values()].filter(x => now - Date.parse(x.date) < 7 * 864e5 && !BAD.test(x.title))
+  .sort((a, b) => b.date.localeCompare(a.date))
+  .filter(x => (count[x.source] = (count[x.source] || 0) + 1) <= PER_SOURCE).slice(0, TOTAL);
 fs.writeFileSync(OUT, JSON.stringify({ updated: new Date().toISOString(), status, items }, null, 1) + '\n');
 console.log(items.length, status);

@@ -86,7 +86,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}a{color:inh
 .new{background:var(--field);color:#fff;font-size:13px;font-weight:700;border-radius:4px;padding:1px 7px;margin-left:6px;vertical-align:2px;white-space:nowrap}
 .sv{border:1.5px solid var(--line);background:none;border-radius:6px;min-height:44px;padding:4px 12px;flex:none;font-size:14px}
 .sv[aria-pressed=true]{background:var(--code);color:#1d110d;border-color:#1d110d;font-weight:700}
-#more{display:block;margin:0 auto 34px;min-height:48px;padding:6px 26px;border:2px solid var(--ink);border-radius:8px;background:none;font-weight:700}
+#more:not([hidden]),#commore:not([hidden]){display:block;margin:0 auto 34px;min-height:48px;padding:6px 26px;border:2px solid var(--ink);border-radius:8px;background:none;font-weight:700}
 .nom{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:700;color:var(--mute)}
 .pr{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:15px}.pr b{font-weight:700}
 .sh{border:1.5px solid var(--line);background:none;border-radius:6px;min-height:44px;padding:4px 12px;font-size:14px}
@@ -115,7 +115,7 @@ html{scroll-padding-top:0}#info,.c a,.c button{scroll-margin-top:128px}
 .c{padding:13px 15px;gap:5px}.c .big{font-size:29px;align-self:center}.c footer{padding-top:10px;margin-top:4px}
 .c .go{flex:1;justify-content:center}.c .cp{flex:1 1 100%;justify-content:space-between}.c .nom{flex:1 1 100%;min-height:0}
 .c .m a{padding:10px 4px;margin:0 -4px}
-#more{width:100%}
+#more,#commore{width:100%}
 }
 /* màn hình thấp (xoay ngang): không ghim thanh tìm để còn chỗ đọc */
 @media(max-width:640px) and (max-height:480px){.stick{position:static}#info,.c a,.c button{scroll-margin-top:16px}}
@@ -129,7 +129,7 @@ html{scroll-padding-top:0}#info,.c a,.c button{scroll-margin-top:128px}
 <select id="sort" aria-label="Sắp xếp"><option value="">Xếp: 0 đồng trước</option><option value="end">Sắp hết hạn trước</option><option value="usd">Credit cao trước</option><option value="chk">Mới kiểm tra trước</option><option value="az">Tên A–Z</option></select></div></div>
 <p id="info" aria-live="polite">Đang tải…</p></div>
 <div class="grid" id="grid"></div><button id="more" hidden>Xem thêm</button>
-<section id="com" hidden><h2>Cộng đồng phát hiện</h2><p id="comnote"></p><ul id="comlist"></ul></section></main>
+<section id="com" hidden><h2>Cộng đồng phát hiện</h2><p id="comnote"></p><ul id="comlist"></ul><button id="commore" hidden>Xem thêm</button></section></main>
 
 <style>
 .end{background:light-dark(#fff1ea,#26140e);padding-block:28px 40px;font-size:15px}
@@ -199,7 +199,14 @@ function top(){
  const rest=s.filter(x=>x!==r),pick=[...rest].sort((a,b)=>tier(a)-tier(b)||(b.g==='ai')-(a.g==='ai')).slice(0,5).sort((a,b)=>endOf(a)-endOf(b));
  $('soon').innerHTML=pick.map(x=>`<a href="${web(x.u)}" target="_blank" rel="noopener"><div><b>${esc(x.n)}</b><span>${esc(x.v)}</span></div><span>${left(x)}</span></a>`).join('');
 }
-const go=(p,keep)=>{if(S.only&&!p.only){S.only='';if(fromHash())location.hash=''}Object.assign(S,p);if(!keep)S.n=24;draw();if(!keep)up()};
+let com=[],comN=40;
+function drawCom(){
+ const w=norm(S.q).split(/\s+/),L=com.filter(x=>w.every(k=>x.z.includes(k)));
+ $('com').hidden=!L.length;$('commore').hidden=L.length<=comN;
+ $('comlist').innerHTML=L.slice(0,comN).map(x=>`<li><a href="${web(x.url)}" target="_blank" rel="noopener nofollow">${esc(x.title)}<small>${esc(x.source)}, ${dm(x.date.slice(0,10))}</small></a></li>`).join('');
+}
+$('commore').onclick=()=>{comN+=60;drawCom()};
+const go=(p,keep)=>{if(S.only&&!p.only){S.only='';if(fromHash())location.hash=''}Object.assign(S,p);if(!keep)S.n=24;if('q'in p){comN=40;drawCom()}draw();if(!keep)up()};
 const up=()=>{if(getComputedStyle(document.querySelector('.stick')).position!=='sticky')return;const y=$('tabs').getBoundingClientRect().bottom;if(y<0)scrollTo(0,scrollY+y)};
 $('flt').onclick=()=>$('flt').setAttribute('aria-expanded',$('sel').classList.toggle('open'));
 $('q').oninput=e=>go({q:e.target.value.trim()});for(const i of['aud','kind','sort'])$(i).onchange=e=>go({[i]:e.target.value});
@@ -224,8 +231,8 @@ const start=async d=>{
  draw();if(S.only)$('info').scrollIntoView({block:'start'});
 };
 fetch('data/community.json').then(x=>x.ok?x.json():null).then(c=>{if(!c?.items?.length)return;
- $('comnote').textContent=`Tự gom từ các cộng đồng, chưa kiểm chứng. Đừng nhập mật khẩu hay thẻ nếu chưa chắc trang đó là của hãng. Quét lúc ${new Date(c.updated).toLocaleString('vi')}.`;
- $('comlist').innerHTML=c.items.slice(0,40).map(x=>`<li><a href="${web(x.url)}" target="_blank" rel="noopener nofollow">${esc(x.title)}<small>${esc(x.source)}, ${dm(x.date.slice(0,10))}</small></a></li>`).join('');$('com').hidden=false}).catch(()=>{});
+ com=c.items.map(x=>({...x,z:norm(x.title+' '+x.source)}));
+ $('comnote').textContent=`Tự gom từ ${new Set(com.map(x=>x.source)).size} nguồn, chưa kiểm chứng. Đừng nhập mật khẩu hay thẻ nếu chưa chắc trang đó là của hãng. Quét lúc ${new Date(c.updated).toLocaleString('vi')}.`;drawCom()}).catch(()=>{});
 const hx=window.claude?.hot;hx?.snapshot?.(()=>S);hx?.ready?hx.ready(start):start(hx?.data);
 }
 </script></body></html>

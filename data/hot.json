@@ -1,8 +1,10 @@
 {
 "updated":"2026-12-29",
-"note":"Hôm nay có 35 deal mới, đáng chú ý có Krea giảm tới 70%, Runway giảm 25% và Disney+ kèm Hulu $11.99.",
+"note":"Hôm nay có 37 deal mới, đáng chú ý có Krea giảm tới 70%, Runway giảm 25% và Disney+ kèm Hulu $11.99.",
 "none":["Gemini (cá nhân)","Midjourney","Grok","Suno","Cursor","HeyGen","Notion","QuillBot","Leonardo"],
 "items":[
+{"id":"popvpn-free","n":"PopVPN (điện thoại)","v":"Miễn phí","d":"VPN cho Android và iOS, 1 máy, không giới hạn dung lượng, có quảng cáo. Hãng còn mới, trang giá không ghi tên công ty.","u":"https://popvpn.app/pricing","o":1,"g":"sec","k":"free","a":"p","nc":1,"t":"2026-12-29","c":"2026-12-29"},
+{"id":"popvpn-6m","n":"PopVPN Premium 6 tháng","v":"$0","code":"WINNINGPC6M","d":"Dùng trên 5 máy, có Windows và macOS. Nguồn ghi mã còn 17 ngày, trang này chưa thử mã. Mã FREE6M của hãng ghi hạn tới 28/12.","u":"https://popvpn.app/","sn":"The Software Shop","su":"https://thesoftware.shop/popvpn-review-download-premium-code-giveaway/","g":"sec","k":"code","a":"p","t":"2026-12-29","c":"2026-12-29"},
 {"id":"inferaft-ds","n":"Inferaft: DeepSeek V4.1 Flash","v":"10M token/ngày","d":"Đăng nhập Google là dùng, tối đa 4 triệu token mỗi 5 giờ. Chỉ 25.000 tài khoản đầu tiên, sau 8/1 về hạn mức thường.","u":"https://inferaft.com/pricing","o":1,"g":"ai","k":"free","a":"ds","tk":1,"e":"2027-01-08T23:59:00Z","nc":1,"t":"2026-12-27","c":"2026-12-27"},
 {"id":"opencode-ds-free","n":"DeepSeek V4.1 Flash trong OpenCode","v":"Miễn phí","d":"Mô hình viết mã 0 đồng, chỉ dùng được trong ứng dụng OpenCode. Hãng ghi có thời hạn nhưng không nói ngày hết. Tránh gửi mã nguồn mật.","u":"https://opencode.ai/docs/zen/","o":1,"g":"ai","k":"free","a":"d","t":"2026-12-27","tk":1,"c":"2026-12-27"},
 {"id":"tokenrouter-ds-free","n":"DeepSeek V4.1 Flash qua TokenRouter","v":"Miễn phí","d":"API 0 đồng, chọn đúng bản deepseek-v4.1-flash-1214-free. Trang không ghi giới hạn, ngày hết hay cách xử lý dữ liệu, nên chỉ dùng để thử.","u":"https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1214-free/","o":1,"g":"ai","k":"free","a":"d","t":"2026-12-27","tk":1,"c":"2026-12-27"},

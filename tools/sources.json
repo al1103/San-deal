@@ -1,0 +1,20 @@
+[
+ {"ten":"OzBargain","url":"https://www.ozbargain.com.au/freebies/feed","lay":"het"},
+ {"ten":"The Software Shop","url":"https://thesoftware.shop/feed/","lay":"het"},
+ {"ten":"Keyslo","url":"https://keyslo.com/feed/","lay":"het"},
+ {"ten":"SharewareOnSale","url":"https://sharewareonsale.com/feed","lay":"het"},
+ {"ten":"Giveaway of the Day","url":"https://feeds.feedburner.com/giveawayoftheday/feed","lay":"het"},
+ {"ten":"HotUKDeals","url":"https://www.hotukdeals.com/rss/tag/freebies","lay":"het"},
+ {"ten":"IndieGameBundles","url":"https://www.indiegamebundles.com/feed/","lay":"loc"},
+ {"ten":"LowEndTalk","url":"https://lowendtalk.com/categories/offers/feed.rss","lay":"het"},
+ {"ten":"LowEndBox","url":"https://lowendbox.com/feed/","lay":"loc"},
+ {"ten":"gHacks","url":"https://www.ghacks.net/feed/","lay":"loc"},
+ {"ten":"NodeSeek","url":"https://rss.nodeseek.com/","lay":"loc"},
+ {"ten":"Appinn","url":"https://www.appinn.com/feed/","lay":"loc"},
+ {"ten":"linux.do","url":"https://linux.do/c/welfare/36.rss","lay":"loc"},
+ {"ten":"V2EX","url":"https://www.v2ex.com/api/topics/latest.json","kieu":"v2ex","lay":"loc"},
+ {"ten":"Hacker News","url":"https://hn.algolia.com/api/v1/search_by_date?tags=story&query=free%20credits","kieu":"hn","lay":"loc"},
+ {"ten":"Voz","url":"https://voz.vn/f/chuong-trinh-khuyen-mai.56/index.rss","lay":"het"},
+ {"ten":"Reddit FreeGameFindings","url":"https://www.reddit.com/r/FreeGameFindings/new/.rss","lay":"het"},
+ {"ten":"Reddit eFreebies","url":"https://www.reddit.com/r/efreebies/new/.rss","lay":"het"}
+]
