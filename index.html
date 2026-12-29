@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8">
 <title>Săn deal công nghệ</title>
-<meta name="claude:search" content="Trang tổng hợp mã giảm giá AI, nhạc, phim, vé rạp, game, phần mềm, gói dùng thử và credit miễn phí, cập nhật mỗi ngày. Mỗi deal là một phiếu; người dùng chọn loại, lọc theo nhóm, sao chép mã và lưu deal. Giao diện phiếu giảm giá màu đỏ cam. Còn gọi là trang coupon, deal tracker, kho công cụ miễn phí.">
+<meta name="claude:search" content="Trang tổng hợp mã giảm giá AI, nhạc, phim, vé rạp, game, phần mềm, gói dùng thử và credit miễn phí, cập nhật mỗi ngày. Mỗi deal là một phiếu; người dùng chọn loại, lọc theo nhóm, sao chép mã, chép link từng deal và lưu deal. Giao diện phiếu giảm giá màu đỏ cam. Còn gọi là trang coupon, deal tracker, kho công cụ miễn phí.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Be+Vietnam+Pro:wght@400;500;700;800&display=swap">
 <style>
@@ -66,6 +66,11 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}a{color:inh
 .sv{border:1.5px solid var(--line);background:none;border-radius:6px;min-height:44px;padding:4px 12px;flex:none;font-size:14px}
 .sv[aria-pressed=true]{background:var(--code);color:#1d110d;border-color:#1d110d;font-weight:700}
 #more{display:block;margin:0 auto 34px;min-height:48px;padding:6px 26px;border:2px solid var(--ink);border-radius:8px;background:none;font-weight:700}
+.nom{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:700;color:var(--mute)}
+.pr{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:15px}.pr b{font-weight:700}
+.sh{border:1.5px solid var(--line);background:none;border-radius:6px;min-height:44px;padding:4px 12px;font-size:14px}
+/* cả phiếu là link nhận deal; nút và link nguồn nằm trên lớp đó */
+.c{position:relative}.c:hover{border-color:var(--red)}.c .go::after{content:"";position:absolute;inset:0;border-radius:12px}.c button,.c .m a{position:relative;z-index:1}
 .empty{grid-column:1/-1;padding:34px 0;text-align:center}
 </style>
 <main class="in"><div class="bar">
@@ -84,9 +89,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}a{color:inh
 .end h2{font-size:19px;margin:0 0 6px;line-height:1.3}.end p{margin:0 0 8px;max-width:64ch}
 </style>
 <footer class="end"><div class="in">
-<section><h2>Trước khi dùng mã</h2><p>Trang này không tự thử mã. Mỗi phiếu ghi rõ thông tin lấy từ trang của hãng hay từ trang tổng hợp, kèm link nguồn. Xem lại giá ở bước thanh toán.</p><p>Gói dùng thử thường tự gia hạn. Đặt nhắc huỷ trước ngày hết hạn.</p></section>
-<section><h2>Đang không giảm giá</h2><p id="none"></p><p>Gặp “mã giảm giá” cho các dịch vụ này trên web coupon thì nhiều khả năng là mã giả.</p></section>
-<section><h2>Nguồn dữ liệu</h2><p>Kho lớn gộp từ các bộ dữ liệu mở: <a href="https://github.com/robhunter/agentdeals">AgentDeals</a> (MIT), <a href="https://startupperks.co">StartupPerks</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), <a href="https://aifree.dev">aifree.dev</a> (CC BY 4.0), <a href="https://github.com/Colorado-Startups/perks">Perks</a> (CC0). Đã rút gọn và bỏ mục trùng. Mô tả trong kho giữ tiếng Anh như bản gốc.</p></section>
+<section><h2>Trước khi dùng mã</h2><p>Trang này không tự thử mã. Mỗi phiếu ghi rõ thông tin lấy từ trang của hãng hay từ trang tổng hợp, kèm link nguồn và ngày xem nguồn gần nhất. Xem lại giá ở bước thanh toán.</p><p>Gói dùng thử thường tự gia hạn. Đặt nhắc huỷ trước ngày hết hạn.</p></section>
 </div></footer>
 
 <script>
@@ -94,7 +97,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}a{color:inh
 const $=i=>document.getElementById(i), esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'), web=u=>/^https:\/\//.test(u||'')?esc(u):'#';
 const GR={'':'Tất cả',new:'Mới hôm nay',ai:'AI',tok:'Token, API miễn phí',music:'Nhạc, sách nói',video:'Phim, TV',event:'Vé xem phim, sự kiện',work:'Phần mềm',dev:'Lập trình, cloud',game:'Game',sec:'Bảo mật, VPN',edu:'Học tập',biz:'Tài chính, pháp lý',saved:'Đã lưu'};
 const TB={all:'Đang chạy',fresh:'Mới nhất',code:'Có mã',sale:'Giảm giá',trial:'Dùng thử',free:'Miễn phí',credit:'Credit'},KD={sale:'Giảm giá',code:'Mã giảm giá',trial:'Dùng thử',free:'Miễn phí',gift:'Quà tặng',credit:'Credit'};
-const S={tab:'all',q:'',g:'',aud:'',kind:'',sort:'',n:24}; let hot=[],kho=[],upd='',meta={},khoState='wait',saved=new Set;
+const S={tab:'all',q:'',g:'',aud:'',kind:'',sort:'',n:24,only:''}; let hot=[],kho=[],upd='',meta={},khoState='wait',saved=new Set;
 try{saved=new Set(JSON.parse(localStorage.getItem('deal-saved')||'[]'))}catch{}
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
 const endOf=r=>!r.e?Infinity:r.e.length>10?Date.parse(r.e):new Date(+r.e.slice(0,4),r.e.slice(5,7)-1,+r.e.slice(8,10),23,59,59).getTime();
@@ -102,20 +105,29 @@ const live=r=>endOf(r)>Date.now(), dm=s=>s&&s.length>=10?s.slice(8,10)+'/'+s.sli
 const left=r=>{const ms=endOf(r)-Date.now(),h=ms/36e5;return h<1?'còn '+Math.max(1,Math.floor(ms/6e4))+' phút':h<48?'còn '+Math.floor(h)+' giờ':'còn '+Math.floor(h/24)+' ngày'};
 const prep=(a,h)=>a.map(r=>({...r,h,z:norm([r.n,r.p,r.d,r.v,r.code].join(' '))}));
 const code=r=>r.code?`<button class="cp" data-code="${esc(r.code)}">${esc(r.code)} <small>Sao chép</small></button>`:'';
+// was = giá gốc, r.r = giá sau ưu đãi, r.c = ngày xem nguồn gần nhất, r.xc = nguồn không nói rõ có cần mã hay không
+const price=r=>{const w=r.was&&r.was!==r.r?`<s>${esc(r.was)}</s>`:'',a=r.r?`<b>Sau ưu đãi: ${esc(r.r)}</b>`:'';return w||a?`<div class="pr">${w}${a}</div>`:''};
+const nocode=r=>r.h&&r.k==='sale'&&!r.code&&!r.xc?'<span class="nom">Không cần mã</span>':'';
 const card=r=>`<article class="c"><header><div class="big">${esc(r.v)}</div><button class="sv" data-save="${esc(r.id)}" aria-pressed="${saved.has(r.id)}">${saved.has(r.id)?'Đã lưu':'Lưu'}</button></header>
-<div class="m">${esc(GR[r.g]||'Khác')}, ${(KD[r.k]||'Ưu đãi').toLowerCase()}</div><h3>${esc(r.n)}${r.t&&r.t===upd?'<span class="new">Mới</span>':''}</h3>${r.was?`<s>${esc(r.was)}</s>`:''}<p>${esc(r.d)}</p>
-<div class="m">${r.e?`<b>${left(r)}</b>, tới ${dm(r.e)}. `:''}${r.h?(r.o?'Theo trang của hãng.':`Theo <a href="${web(r.su)}" target="_blank" rel="noopener">${esc(r.sn)}</a>.`):[r.nc?'Không cần thẻ.':'',r.nv?'Không cần gọi vốn.':'',r.c?'Kiểm tra '+dm(r.c)+'.':'Chưa rõ ngày kiểm tra.'].join(' ')}</div>
-<footer>${code(r)}<a class="go" href="${web(r.u)}" target="_blank" rel="noopener">Mở trang</a></footer></article>`;
+<div class="m">${esc(GR[r.g]||'Khác')}, ${(KD[r.k]||'Ưu đãi').toLowerCase()}</div><h3>${esc(r.n)}${r.t&&r.t===upd?'<span class="new">Mới</span>':''}</h3>${price(r)}<p>${esc(r.d)}</p>
+<div class="m">${r.e?`<b>${left(r)}</b>, tới ${dm(r.e)}. `:''}${r.h?(r.o?'Theo trang của hãng.':`Theo ${esc(r.sn)} (<a href="${web(r.su)}" target="_blank" rel="noopener">xem nguồn</a>).`)+(r.c?` Xem nguồn ngày ${dm(r.c)}.`:' Chưa rõ ngày xem nguồn.'):[r.nc?'Không cần thẻ.':'',r.nv?'Không cần gọi vốn.':'',r.c?'Kiểm tra '+dm(r.c)+'.':'Chưa rõ ngày kiểm tra.'].join(' ')}</div>
+<footer>${code(r)||nocode(r)}<a class="go" href="${web(r.u)}" target="_blank" rel="noopener">Nhận deal</a><button class="sh" data-share="${esc(r.id)}" aria-label="Chép link deal ${esc(r.n)}">Chép link</button></footer></article>`;
 // Ưu tiên: 0 đồng hoặc miễn phí có thời hạn, rồi credit tặng, rồi giảm giá và chương trình startup
 const tier=r=>(/^(free|gift|trial)$/.test(r.k)&&!/^[^\d]*\$\s*[1-9]/.test(r.v))||/^(\$0|0đ|miễn phí)/i.test(r.v)?0:r.k==='credit'&&r.a!=='s'?1:2;
 const inG=(r,g)=>!g||(g==='saved'?saved.has(r.id):g==='new'?!!r.t&&r.t===upd:g==='tok'?!!r.tk:r.g===g);
 // Tab Đang chạy chỉ gồm deal trong hot.json; các tab khác gồm cả kho lớn
 const inT=(r,t)=>t==='all'?r.h||S.g==='saved':t==='fresh'?true:t==='code'?!!r.code:t==='sale'?r.k==='sale'||r.k==='code':t==='free'?r.k==='free'||r.k==='gift':r.k===t;
+const HOME='https://claude.ai/artifact/Rp8eWppmyawyFNMVb9hqSZ',fromHash=()=>(/^#deal-([a-z0-9-]+)$/.exec(location.hash)||[])[1]||'';
 const pass=r=>live(r)&&(!S.aud||(r.a||'').includes(S.aud))
  &&(!S.kind||r[S.kind])&&(!S.q||norm(S.q).split(/\s+/).every(w=>r.z.includes(w)));
 const rank={end:(a,b)=>endOf(a)-endOf(b)||0,usd:(a,b)=>(b.usd||0)-(a.usd||0),chk:(a,b)=>(b.c||b.t||'').localeCompare(a.c||a.t||''),az:(a,b)=>a.n.localeCompare(b.n)};
 const newest=(a,b)=>(b.t||b.c||'').localeCompare(a.t||a.c||'')||b.h-a.h;
 const order=l=>!S.sort&&S.tab==='fresh'?[...l].sort(newest):S.sort?[...l].sort((a,b)=>{const x=rank[S.sort](a,b);return Number.isNaN(x)?0:x}):l;
+function one(){
+ const r=hot.concat(kho).find(x=>x.id===S.only),ok=r&&live(r),wait=!r&&khoState==='wait';
+ $('info').textContent=ok?'Deal được chia sẻ.':wait?'Đang tìm deal…':'';$('more').hidden=true;
+ $('grid').innerHTML=(ok?card(r):'')+`<div class="empty">${ok||wait?'':'<p>Deal này đã hết hạn hoặc đã được gỡ.</p>'}<button class="cp" data-reset>Xem tất cả deal</button></div>`;
+}
 function draw(){
  const B=hot.concat(kho).filter(pass),A=B.filter(r=>inT(r,S.tab)),L=order(A.filter(r=>inG(r,S.g))),sx=$('groups').scrollLeft,big=S.tab!=='all'&&S.tab!=='code';
  $('tabs').innerHTML=Object.entries(TB).map(([k,v])=>`<button id="t-${k}" data-tab="${k}" aria-pressed="${S.tab===k}">${v}<b>${B.filter(r=>inT(r,k)&&inG(r,S.g)).length.toLocaleString('vi')}</b></button>`).join('');
@@ -124,6 +136,7 @@ function draw(){
  $('more').hidden=L.length<=S.n;
  $('groups').innerHTML=Object.entries(GR).map(([k,v])=>[k,v,A.filter(r=>inG(r,k)).length]).filter(x=>x[2]||x[0]===S.g||x[0]==='saved').map(([k,v,n])=>`<button data-g="${k}" aria-pressed="${S.g===k}">${v} (${n.toLocaleString('vi')})</button>`).join('');
  $('groups').scrollLeft=sx;
+ if(S.only)one();
 }
 function top(){
  const s=hot.filter(r=>r.e&&live(r)).sort((a,b)=>endOf(a)-endOf(b)),r=hot.find(x=>x.e&&live(x)&&tier(x)===0)||s[0]||hot[0]; if(!r)return;
@@ -133,23 +146,27 @@ function top(){
  const rest=s.filter(x=>x!==r),pick=[...rest].sort((a,b)=>tier(a)-tier(b)||(b.g==='ai')-(a.g==='ai')).slice(0,5).sort((a,b)=>endOf(a)-endOf(b));
  $('soon').innerHTML=pick.map(x=>`<a href="${web(x.u)}" target="_blank" rel="noopener"><div><b>${esc(x.n)}</b><span>${esc(x.v)}</span></div><span>${left(x)}</span></a>`).join('');
 }
-const go=(p,keep)=>{Object.assign(S,p);if(!keep)S.n=24;draw()};
+const go=(p,keep)=>{if(S.only&&!p.only){S.only='';if(fromHash())location.hash=''}Object.assign(S,p);if(!keep)S.n=24;draw()};
 $('q').oninput=e=>go({q:e.target.value.trim()});for(const i of['aud','kind','sort'])$(i).onchange=e=>go({[i]:e.target.value});
 $('more').onclick=()=>go({n:S.n+36},1);
 document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
  if('g'in d){go({g:d.g});$('groups').querySelector('[aria-pressed=true]')?.focus({preventScroll:true})}
  else if('tab'in d){go({tab:d.tab});$('t-'+d.tab)?.focus({preventScroll:true})}
  else if('reset'in d){for(const i of['q','aud','kind','sort'])$(i).value='';go({tab:'all',q:'',g:'',aud:'',kind:'',sort:''})}
+ else if(d.share){const u=HOME+'#deal-'+d.share;try{await navigator.clipboard.writeText(u);b.textContent='Đã chép link';setTimeout(()=>b.textContent='Chép link',1800)}catch{const i=document.createElement('input');i.readOnly=true;i.value=u;i.className='sh';i.setAttribute('aria-label','Link của deal');b.replaceWith(i);i.focus();i.select()}}
  else if(d.save){saved.has(d.save)?saved.delete(d.save):saved.add(d.save);const on=saved.has(d.save);b.setAttribute('aria-pressed',on);b.textContent=on?'Đã lưu':'Lưu';try{localStorage.setItem('deal-saved',JSON.stringify([...saved]))}catch{}}
  else if(d.code){const s=b.querySelector('small');try{await navigator.clipboard.writeText(d.code);s.textContent='Đã chép'}catch{const r=document.createRange();r.selectNodeContents(b.firstChild);getSelection().removeAllRanges();getSelection().addRange(r);s.textContent='Giữ để chép'}setTimeout(()=>s.textContent='Sao chép',1800)}
 });
+const jump=()=>{const id=fromHash();if(id){go({only:id});$('info').scrollIntoView({block:'start'})}else if(S.only){S.only='';draw()}};
+addEventListener('hashchange',jump);
 const start=async d=>{
  if(d&&d.tab){Object.assign(S,d);if(!TB[S.tab])S.tab=S.tab==='kho'?'free':'all';if(!GR[S.g])S.g='';if(!['m','nc','nv'].includes(S.kind))S.kind='';for(const i of['q','aud','kind','sort'])$(i).value=S[i]}
- try{meta=await(await fetch('data/hot.json')).json();upd=meta.updated;hot=prep(meta.items,1).sort((a,b)=>tier(a)-tier(b));$('when').textContent=`Cập nhật ${dm(upd)}. ${meta.note||''}`;$('none').textContent=(meta.none||[]).join(', ')+'. Theo lần kiểm tra gần nhất.';top()}
+ S.only=fromHash();
+ try{meta=await(await fetch('data/hot.json')).json();upd=meta.updated;hot=prep(meta.items,1).sort((a,b)=>tier(a)-tier(b));$('when').textContent=`Cập nhật ${dm(upd)}. ${meta.note||''}`;top()}
  catch{$('lead').innerHTML='<div><h2>Không tải được deal. Tải lại trang để thử lại.</h2></div>'}
  draw();
  try{const ids=new Set(hot.map(r=>r.id));kho=prep(await(await fetch('data/catalog.json')).json(),0).filter(r=>!ids.has(r.id)).sort((a,b)=>(b.t===upd)-(a.t===upd)||(b.g==='ai')-(a.g==='ai')||(b.c||'').localeCompare(a.c||''));khoState='ok'}catch{khoState='err'}
- draw();
+ draw();if(S.only)$('info').scrollIntoView({block:'start'});
 };
 const hx=window.claude?.hot;hx?.snapshot?.(()=>S);hx?.ready?hx.ready(start):start(hx?.data);
 }
