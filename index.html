@@ -138,14 +138,14 @@ html{scroll-padding-top:0}#info,.c a,.c button{scroll-margin-top:128px}
 </style>
 <style>#com{padding-bottom:28px}#com h2{margin:0;font-size:22px}#com p{margin:4px 0 8px;color:var(--mute);font-size:14px}#com ul{list-style:none;margin:0;padding:0}#com li{border-top:1px solid var(--line)}#com a{display:block;padding:11px 0;min-height:44px;overflow-wrap:anywhere;text-decoration:none}#com small{display:block;color:var(--mute)}</style>
 <footer class="end"><div class="in">
-<section><h2>Trước khi dùng mã</h2><p>Trang này không tự thử mã. Mỗi phiếu ghi rõ thông tin lấy từ trang của hãng hay từ trang tổng hợp, kèm link nguồn và ngày xem nguồn gần nhất. Xem lại giá ở bước thanh toán.</p><p>Gói dùng thử thường tự gia hạn. Đặt nhắc huỷ trước ngày hết hạn.</p></section>
+<section><h2>Trước khi dùng mã</h2><p>Trang này không tự thử mã. Phiếu ghi "Quét tự động" do máy lấy từ bài đăng công khai mỗi ngày, chưa ai kiểm tra. Các phiếu khác ghi rõ thông tin lấy từ trang của hãng hay từ trang tổng hợp, kèm link nguồn và ngày xem nguồn gần nhất. Xem lại giá ở bước thanh toán.</p><p>Gói dùng thử thường tự gia hạn. Đặt nhắc huỷ trước ngày hết hạn.</p></section>
 </div></footer>
 
 <script>
 {
 const $=i=>document.getElementById(i), esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'), web=u=>/^https:\/\//.test(u||'')?esc(u):'#';
 const HOME0=location.href.split('#')[0];
-const GR={'':'Tất cả',new:'Mới hôm nay',ai:'AI',tok:'Token, API miễn phí',music:'Nhạc, sách nói',video:'Phim, TV',event:'Vé xem phim, sự kiện',work:'Phần mềm',dev:'Lập trình, cloud',game:'Game',sec:'Bảo mật, VPN',edu:'Học tập',biz:'Tài chính, pháp lý',saved:'Đã lưu'};
+const GR={'':'Tất cả',new:'Mới hôm nay',ai:'AI',tok:'Token, API miễn phí',music:'Nhạc, sách nói',video:'Phim, TV',event:'Vé xem phim, sự kiện',work:'Phần mềm',dev:'Lập trình, cloud',game:'Game',sec:'Bảo mật, VPN',edu:'Học tập',biz:'Tài chính, pháp lý',oth:'Khác',saved:'Đã lưu'};
 const TB={all:'Đang chạy',fresh:'Mới nhất',code:'Có mã',sale:'Giảm giá',trial:'Dùng thử',free:'Miễn phí',credit:'Credit'},KD={sale:'Giảm giá',code:'Mã giảm giá',trial:'Dùng thử',free:'Miễn phí',gift:'Quà tặng',credit:'Credit'};
 const S={tab:'all',q:'',g:'',aud:'',kind:'',sort:'',n:24,only:''}; let hot=[],kho=[],upd='',meta={},khoState='wait',saved=new Set;
 try{saved=new Set(JSON.parse(localStorage.getItem('deal-saved')||'[]'))}catch{}
@@ -153,7 +153,7 @@ const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u03
 const endOf=r=>!r.e?Infinity:r.e.length>10?Date.parse(r.e):new Date(+r.e.slice(0,4),r.e.slice(5,7)-1,+r.e.slice(8,10),23,59,59).getTime();
 const live=r=>endOf(r)>Date.now(), dm=s=>s&&s.length>=10?s.slice(8,10)+'/'+s.slice(5,7)+'/'+s.slice(0,4):s?s.slice(5,7)+'/'+s.slice(0,4):'';
 const left=r=>{const ms=endOf(r)-Date.now(),h=ms/36e5;return h<1?'còn '+Math.max(1,Math.floor(ms/6e4))+' phút':h<48?'còn '+Math.floor(h)+' giờ':'còn '+Math.floor(h/24)+' ngày'};
-const prep=(a,h)=>a.map(r=>({...r,h,z:norm([r.n,r.p,r.d,r.v,r.code].join(' '))}));
+const prep=(a,h)=>a.map(r=>({...r,h,z:norm([r.n,r.p,r.d,r.v,r.code,r.sn].join(' '))}));
 const code=r=>r.code?`<button class="cp" data-code="${esc(r.code)}">${esc(r.code)} <small>Sao chép</small></button>`:'';
 // was = giá gốc, r.r = giá sau ưu đãi, r.c = ngày xem nguồn gần nhất, r.xc = nguồn không nói rõ có cần mã hay không
 const price=r=>{const w=r.was&&r.was!==r.r?`<s>${esc(r.was)}</s>`:'',a=r.r?`<b>Sau ưu đãi: ${esc(r.r)}</b>`:'';return w||a?`<div class="pr">${w}${a}</div>`:''};
@@ -161,12 +161,12 @@ const canShare=matchMedia('(pointer:coarse)').matches&&!!navigator.canShare?.({u
 const nocode=r=>r.h&&r.k==='sale'&&!r.code&&!r.xc?'<span class="nom">Không cần mã</span>':'';
 const card=r=>`<article class="c"><header><div class="big">${esc(r.v)}</div><button class="sv" data-save="${esc(r.id)}" aria-pressed="${saved.has(r.id)}">${saved.has(r.id)?'Đã lưu':'Lưu'}</button></header>
 <div class="m">${esc(GR[r.g]||'Khác')}, ${(KD[r.k]||'Ưu đãi').toLowerCase()}</div><h3>${esc(r.n)}${r.t&&r.t===upd?'<span class="new">Mới</span>':''}</h3>${price(r)}<p>${esc(r.d)}</p>
-<div class="m">${r.e?`<b>${left(r)}</b>, tới ${dm(r.e)}. `:''}${r.h?(r.o?'Theo trang của hãng.':`Theo ${esc(r.sn)} (<a href="${web(r.su)}" target="_blank" rel="noopener">xem nguồn</a>).`)+(r.c?` Xem nguồn ngày ${dm(r.c)}.`:' Chưa rõ ngày xem nguồn.'):[r.nc?'Không cần thẻ.':'',r.nv?'Không cần gọi vốn.':'',r.c?'Kiểm tra '+dm(r.c)+'.':'Chưa rõ ngày kiểm tra.'].join(' ')}</div>
-<footer>${code(r)||nocode(r)}<a class="go" href="${web(r.u)}" target="_blank" rel="noopener">Nhận deal</a><button class="sh" data-share="${esc(r.id)}" aria-label="${canShare?'Chia sẻ':'Chép link'} deal ${esc(r.n)}">${canShare?'Chia sẻ':'Chép link'}</button></footer></article>`;
+<div class="m">${r.e?`<b>${left(r)}</b>, tới ${dm(r.e)}. `:''}${r.auto?`Quét tự động, chưa kiểm chứng. Theo ${esc(r.sn)} (<a href="${web(r.su)}" target="_blank" rel="noopener nofollow">xem bài gốc</a>), thấy ngày ${dm(r.t)}.`:r.h?(r.o?'Theo trang của hãng.':`Theo ${esc(r.sn)} (<a href="${web(r.su)}" target="_blank" rel="noopener">xem nguồn</a>).`)+(r.c?` Xem nguồn ngày ${dm(r.c)}.`:' Chưa rõ ngày xem nguồn.'):[r.nc?'Không cần thẻ.':'',r.nv?'Không cần gọi vốn.':'',r.c?'Kiểm tra '+dm(r.c)+'.':'Chưa rõ ngày kiểm tra.'].join(' ')}</div>
+<footer>${code(r)||nocode(r)}<a class="go" href="${web(r.u)}" target="_blank" rel="noopener${r.auto?' nofollow':''}">${r.auto?'Xem bài':'Nhận deal'}</a><button class="sh" data-share="${esc(r.id)}" aria-label="${canShare?'Chia sẻ':'Chép link'} deal ${esc(r.n)}">${canShare?'Chia sẻ':'Chép link'}</button></footer></article>`;
 // Ưu tiên: 0 đồng hoặc miễn phí có thời hạn, rồi credit tặng, rồi giảm giá và chương trình startup
 const tier=r=>(/^(free|gift|trial)$/.test(r.k)&&!/^[^\d]*\$\s*[1-9]/.test(r.v))||/^(\$0|0đ|miễn phí)/i.test(r.v)?0:r.k==='credit'&&r.a!=='s'?1:2;
 const inG=(r,g)=>!g||(g==='saved'?saved.has(r.id):g==='new'?!!r.t&&r.t===upd:g==='tok'?!!r.tk:r.g===g);
-// Tab Đang chạy chỉ gồm deal trong hot.json; các tab khác gồm cả kho lớn
+// Tab Đang chạy chỉ gồm deal trong hot.json và auto.json; các tab khác gồm cả kho lớn
 const inT=(r,t)=>t==='all'?r.h||S.g==='saved':t==='fresh'?true:t==='code'?!!r.code:t==='sale'?r.k==='sale'||r.k==='code':t==='free'?r.k==='free'||r.k==='gift':r.k===t;
 const HOME=location.hostname.endsWith('.github.io')?location.href.split('#')[0]:'https://claude.ai/artifact/Rp8eWppmyawyFNMVb9hqSZ',fromHash=()=>(/^#deal-([a-z0-9-]+)$/.exec(location.hash)||[])[1]||'';
 const pass=r=>live(r)&&(!S.aud||(r.a||'').includes(S.aud))
@@ -192,16 +192,16 @@ function draw(){
  if(S.only)one();
 }
 function top(){
- const s=hot.filter(r=>r.e&&live(r)).sort((a,b)=>endOf(a)-endOf(b)),r=hot.find(x=>x.e&&live(x)&&tier(x)===0)||s[0]||hot[0]; if(!r)return;
+ const s=hot.filter(r=>r.e&&live(r)).sort((a,b)=>endOf(a)-endOf(b)),r=hot.find(x=>!x.auto&&x.e&&live(x)&&tier(x)===0)||s[0]||hot[0]; if(!r)return;
  $('lead').innerHTML=`<div><div class="big">${esc(r.v)}</div><h2>${esc(r.n)}${r.was?` <s style="font-weight:400;font-size:17px">${esc(r.was)}</s>`:''}</h2><p>${esc(r.d)}</p></div><footer><time id="cd"></time><span style="display:flex;flex-wrap:wrap;gap:8px">${code(r)}<a class="go" href="${web(r.u)}" target="_blank" rel="noopener">Nhận ngay</a></span></footer>`;
  const f=n=>String(n).padStart(2,'0'),tick=()=>{const t=Math.floor((endOf(r)-Date.now())/1e3);if(!$('cd'))return;if(t<=0){clearInterval(top.i);top();draw();return}$('cd').textContent=t===Infinity?'Không ghi hạn':t>172800?left(r):`Còn ${f(Math.floor(t/3600))}:${f(Math.floor(t/60)%60)}:${f(t%60)}`};
  clearInterval(top.i);tick();top.i=setInterval(tick,1000);
  const rest=s.filter(x=>x!==r),pick=[...rest].sort((a,b)=>tier(a)-tier(b)||(b.g==='ai')-(a.g==='ai')).slice(0,5).sort((a,b)=>endOf(a)-endOf(b));
  $('soon').innerHTML=pick.map(x=>`<a href="${web(x.u)}" target="_blank" rel="noopener"><div><b>${esc(x.n)}</b><span>${esc(x.v)}</span></div><span>${left(x)}</span></a>`).join('');
 }
-let com=[],comN=40;
+let com=[],comN=40,carded=new Set;
 function drawCom(){
- const w=norm(S.q).split(/\s+/),L=com.filter(x=>w.every(k=>x.z.includes(k)));
+ const w=norm(S.q).split(/\s+/),L=com.filter(x=>!carded.has(x.url)&&w.every(k=>x.z.includes(k)));
  $('com').hidden=!L.length;$('commore').hidden=L.length<=comN;
  $('comlist').innerHTML=L.slice(0,comN).map(x=>`<li><a href="${web(x.url)}" target="_blank" rel="noopener nofollow">${esc(x.title)}<small>${esc(x.source)}, ${dm(x.date.slice(0,10))}</small></a></li>`).join('');
 }
@@ -224,7 +224,11 @@ addEventListener('hashchange',jump);
 const start=async d=>{
  if(d&&d.tab){Object.assign(S,d);if(!TB[S.tab])S.tab=S.tab==='kho'?'free':'all';if(!GR[S.g])S.g='';if(!['m','nc','nv'].includes(S.kind))S.kind='';for(const i of['q','aud','kind','sort'])$(i).value=S[i]}
  S.only=fromHash();
- try{meta=await(await fetch('data/hot.json')).json();upd=meta.updated;hot=prep(meta.items,1).sort((a,b)=>tier(a)-tier(b));$('when').textContent=`Cập nhật ${dm(upd)}. ${meta.note||''}`;top()}
+ try{const load=f=>fetch(f,{cache:'no-cache'}).then(x=>x.ok?x.json():null).catch(()=>null),[m,au]=await Promise.all([load('data/hot.json'),load('data/auto.json')]);
+  // hot.json là thẻ viết tay, auto.json là thẻ do lần quét mỗi ngày tự tạo. Ngày và dòng giới thiệu lấy theo lần quét
+  meta=au&&au.updated>=m.updated?au:m;upd=meta.updated;const auto=au?.items||[];carded=new Set(auto.map(x=>x.u));
+  const top0=r=>r.auto?r.t===upd&&r.g==='ai'?0:2:1;hot=prep(m.items.concat(auto),1).sort((a,b)=>tier(a)-tier(b)||top0(a)-top0(b));
+  $('when').textContent=`Cập nhật ${dm(upd)}. ${meta.note||''}`;drawCom();top()}
  catch{$('lead').innerHTML='<div><h2>Không tải được deal. Tải lại trang để thử lại.</h2></div>'}
  draw();
  try{const ids=new Set(hot.map(r=>r.id));kho=prep(await(await fetch('data/catalog.json')).json(),0).filter(r=>!ids.has(r.id)).sort((a,b)=>(b.t===upd)-(a.t===upd)||(b.g==='ai')-(a.g==='ai')||(b.c||'').localeCompare(a.c||''));khoState='ok'}catch{khoState='err'}

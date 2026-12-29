@@ -2,6 +2,7 @@ name: Quét deal mỗi ngày
 on:
   schedule:
     - cron: '36 20 * * *' # 03:36 giờ Việt Nam
+    - cron: '36 5 * * *'  # 12:36 giờ Việt Nam, bắt deal ngắn hạn và bù khi lần đêm bị GitHub bỏ lỡ
   workflow_dispatch:
   push:
     branches: [main]
@@ -18,10 +19,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Cập nhật kho lớn
+        id: cat
         run: node tools/scrape.js data/catalog.json data/catalog.json
         continue-on-error: true
       - name: Quét cộng đồng
+        id: com
         run: node tools/community.js
+        continue-on-error: true
+      - name: Tạo thẻ deal từ bài quét được
+        id: cards
+        run: node tools/cards.js
+        continue-on-error: true
       - name: Lưu và đẩy
         run: |
           git config user.name al1103
@@ -35,3 +43,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      # Bước nào hỏng thì phần còn lại vẫn lên trang, nhưng lần chạy báo đỏ để GitHub gửi mail
+      - name: Báo lỗi nếu có bước hỏng
+        if: always() && (steps.cat.outcome == 'failure' || steps.com.outcome == 'failure' || steps.cards.outcome == 'failure')
+        run: exit 1

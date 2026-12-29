@@ -15,43 +15,56 @@ const feed = xml => (xml.match(/<(item|entry)[\s>][\s\S]*?<\/\1>/g) || []).map(b
 }));
 // Thêm nguồn mới: thêm một dòng vào tools/sources.json.
 //   lay "het" = lấy mọi bài, "loc" = chỉ lấy bài có từ khoá deal (WANT). kieu: bỏ trống là RSS/Atom.
-//   bo (không bắt buộc) = mẫu tiêu đề cần bỏ ở riêng nguồn đó.
+//   Không bắt buộc: bo = mẫu tiêu đề cần bỏ, them = từ khoá deal thêm cho riêng nguồn đó,
+//   ngay = giữ bài trong bao nhiêu ngày (mặc định 7), max = giữ tối đa bao nhiêu bài (mặc định 25).
+//   Các mục the, mac, g, han, vung dùng cho tools/cards.js, xem giải thích ở đầu file đó.
 const SOURCES = JSON.parse(fs.readFileSync(__dirname + '/sources.json'));
+// Nguồn không có RSS: dựng tiêu đề từ đường dẫn bài, bỏ mã bài ở cuối
+const NAME = 'AI API VPS GB RAM TV PC iOS GitHub ChatGPT OpenAI ElevenLabs HeyGen DeepSeek GoPay ShopeeFood PixAI FreePi WhatsApp TikTok YouTube Gemini Google Claude Perplexity Notion Replit Discord Nitro Grok Mistral Altare Sumus Ghostdock Lightning Telkomsel Grab Dana Visa Xiaomi Avira Prime Pro Max Business Ultra Premium Team Mobile Legends Manus Cue Sakana Fugu Qwen NVIDIA Groq SeaBank QRIS Kiro Codex Midjourney Suno Cursor Windsurf Copilot Canva Adobe Figma Spotify Netflix Steam Epic McDonalds Shopee Yunamo Inferway NuboBot IDwebhost Vodafone GPT GLM MLAI Vibe'.split(' ');
+const NAMES = new Map(NAME.map(w => [w.toLowerCase(), w]));
+const slug = u => { const w = u.split('/').pop().replace(/-(?:m[v-z]|[mn](?=[a-z]*\d))[a-z0-9]{6,7}$/, '').split('-').map(x => NAMES.get(x) || x).join(' '); return w[0].toUpperCase() + w.slice(1); };
 const PARSE = {
   rss: feed,
   v2ex: t => JSON.parse(t).map(x => ({ title: x.title, url: x.url, date: x.created * 1000 })),
-  gamerpower: t => JSON.parse(t).map(x => ({ title: x.title, url: x.gamerpower_url, date: x.published_date.replace(' ', 'T') + 'Z' })),
+  gamerpower: t => JSON.parse(t).map(x => ({ title: x.title, url: x.gamerpower_url, date: x.published_date.replace(' ', 'T') + 'Z', ...(/^\d{4}-/.test(x.end_date) ? { end: x.end_date.replace(' ', 'T') + 'Z' } : {}) })),
+  sitemap: t => (t.match(/<url>[\s\S]*?<\/url>/g) || []).map(b => ({ url: tag(b, 'loc'), date: tag(b, 'lastmod') }))
+    .filter(x => x.date && /\/@[^/]+\/[^/]+$/.test(x.url)).map(x => ({ ...x, title: slug(x.url) })),
   hn: t => JSON.parse(t).hits.map(x => ({ title: x.title, url: `https://news.ycombinator.com/item?id=${x.objectID}`, date: x.created_at })),
 };
 const PER_SOURCE = 25, TOTAL = 400; // mỗi nguồn giữ tối đa 25 bài, để nguồn đăng nhiều không lấn nguồn khác
-const WANT = /(?<!-)\bfree\b|giveaway|\btrial\b|\bcredits?\b|coupon|promo code|\d+% off|\$0|免费|限免|赠|白嫖|优惠码|兑换码|领取|领鸡蛋|miễn phí|tặng|ưu đãi|giảm giá/i;
+const WANT = /(?<!-)\bfree\b|giveaway|\btrial\b|\bcredits?\b|coupon|promo code|voucher|\d+% off|\$0|免费|限免|赠|白嫖|优惠码|兑换码|领取|领鸡蛋|miễn phí|tặng|ưu đãi|giảm giá/i;
 // bỏ bài chia sẻ key, tài khoản dùng chung, crack, trạm trung chuyển cá nhân
 const BAD = /sk-[\w-]{12,}|api[ _-]?key.{0,12}(share|分享|送)|公益|中转|crack|破解|合租|拼车|shared account|expired|新号|养号/i;
-const RULE = new Map(SOURCES.map(s => [s.ten, { all: s.lay === 'het', bo: s.bo && new RegExp(s.bo, 'i') }]));
-const WEEK = 7 * 864e5;
-const ok = (name, title) => { const r = RULE.get(name) || { all: true }; return !BAD.test(title) && !r.bo?.test(title) && (r.all || WANT.test(title)); };
+const RULE = new Map(SOURCES.map(s => [s.ten, { all: s.lay === 'het', bo: s.bo && new RegExp(s.bo, 'i'), them: s.them && new RegExp(s.them, 'i'), age: (s.ngay || 7) * 864e5, max: s.max || PER_SOURCE }]));
+const DEF = { all: true, age: 7 * 864e5, max: PER_SOURCE }, rule = name => RULE.get(name) || DEF;
+const ok = (name, title) => { const r = rule(name); return !BAD.test(title) && !r.bo?.test(title) && (r.all || WANT.test(title) || r.them?.test(title)); };
 const clean = u => { try { const x = new URL(u); if (x.protocol !== 'https:') return ''; for (const k of [...x.searchParams.keys()]) if (/^(utm_|aff|ref)/i.test(k)) x.searchParams.delete(k); return x.href; } catch { return ''; } };
 
 let old = { items: [] };
 try { old = JSON.parse(fs.readFileSync(OUT)); } catch {}
 const now = Date.now(), seen = new Map(old.items.map(x => [x.url, x])), status = {};
+let active = [];
 for (const { ten: name, url, kieu = 'rss' } of SOURCES) {
   try {
     let n = 0;
     const got = PARSE[kieu](get(url));
     if (!got.length) throw Error('không đọc được bài nào');
-    for (const r of got.slice(0, 100)) {
+    for (const r of got.slice(0, kieu === 'sitemap' ? 1000 : 100)) {
       const u = clean(r.url), title = String(r.title || '').slice(0, 160), t = new Date(r.date || now);
       if (!u || !title || !ok(name, title)) continue;
-      if (!seen.has(u)) seen.set(u, { title, url: u, source: name, date: (isNaN(t) ? new Date(now) : t).toISOString() });
-      if (isNaN(t) || now - t < WEEK) n++; // chỉ đếm bài còn trong 7 ngày
+      const o = seen.get(u) || { title, url: u, source: name, date: (isNaN(t) ? new Date(now) : t).toISOString() };
+      if (r.end && !isNaN(Date.parse(r.end))) o.end = new Date(r.end).toISOString();
+      seen.set(u, o);
+      if (isNaN(t) || now - t < rule(name).age) n++; // chỉ đếm bài còn trong hạn giữ
     }
     status[name] = n;
+    if (kieu === 'gamerpower') active = got.map(x => String(x.title)); // toàn bộ game đang phát, để biết game nào đã hết hạn
   } catch (e) { status[name] = 'lỗi'; console.log(name + ':', String(e.stderr || e.message).trim().split('\n').pop()); }
 }
 const count = {};
-const items = [...seen.values()].filter(x => now - Date.parse(x.date) < WEEK && ok(x.source, x.title))
+const items = [...seen.values()].filter(x => now - Date.parse(x.date) < rule(x.source).age && ok(x.source, x.title))
   .sort((a, b) => b.date.localeCompare(a.date))
-  .filter(x => (count[x.source] = (count[x.source] || 0) + 1) <= PER_SOURCE).slice(0, TOTAL);
-fs.writeFileSync(OUT, JSON.stringify({ updated: new Date().toISOString(), status, items }, null, 1) + '\n');
+  .filter(x => (count[x.source] = (count[x.source] || 0) + 1) <= rule(x.source).max).slice(0, TOTAL);
+fs.writeFileSync(OUT, JSON.stringify({ updated: new Date().toISOString(), status, active, items }, null, 1) + '\n');
 console.log(items.length, status);
+if (Object.values(status).every(v => v === 'lỗi')) { console.error('Mọi nguồn đều lỗi'); process.exit(1); }
