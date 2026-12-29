@@ -23,7 +23,7 @@ const SOURCES = [
   ['Voz', 'https://voz.vn/f/chuong-trinh-khuyen-mai.56/index.rss', feed],
 ];
 const WANT = /free|trial|credit|giveaway|\$0|免费|赠|送|领|白嫖|miễn phí|tặng|ưu đãi|giảm/i;
-const WANT_ALL = new Set(['OzBargain', 'Reddit FreeGameFindings', 'Reddit eFreebies']);
+const WANT_ALL = new Set(['Voz', 'OzBargain', 'Reddit FreeGameFindings', 'Reddit eFreebies']);
 // bỏ bài chia sẻ key, tài khoản dùng chung, crack, trạm trung chuyển cá nhân
 const BAD = /sk-[\w-]{12,}|api[ _-]?key.{0,12}(share|分享|送)|公益|中转|crack|破解|合租|拼车|shared account|expired/i;
 const clean = u => { try { const x = new URL(u); if (x.protocol !== 'https:') return ''; for (const k of [...x.searchParams.keys()]) if (/^(utm_|aff|ref)/i.test(k)) x.searchParams.delete(k); return x.href; } catch { return ''; } };
