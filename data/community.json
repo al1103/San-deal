@@ -1,26 +1,34 @@
 {
- "updated": "2026-12-29T06:46:08.348Z",
+ "updated": "2026-12-29T06:49:46.531Z",
  "status": {
   "OzBargain": 30,
   "The Software Shop": 15,
   "Keyslo": 10,
   "SharewareOnSale": 20,
-  "Giveaway of the Day": 10,
-  "HotUKDeals": 30,
-  "IndieGameBundles": 12,
-  "LowEndTalk": 100,
+  "Giveaway of the Day": 9,
+  "HotUKDeals": 11,
+  "IndieGameBundles": 8,
+  "LowEndTalk": 16,
   "LowEndBox": 0,
-  "gHacks": 6,
+  "gHacks": 4,
   "NodeSeek": 1,
   "Appinn": 3,
-  "linux.do": 6,
+  "linux.do": 3,
   "V2EX": 1,
-  "Hacker News": 6,
-  "Voz": "lỗi",
-  "Reddit FreeGameFindings": "lỗi",
-  "Reddit eFreebies": "lỗi"
+  "Hacker News": 0,
+  "GamerPower": 18,
+  "GG.deals": 8,
+  "Voz Phần mềm": 1,
+  "Voz App di động": 5,
+  "Voz AI": 1
  },
  "items": [
+  {
+   "title": "[NQ+TQ]学长网络 香港免费机",
+   "url": "https://www.nodeseek.com/post-1165619-1",
+   "source": "NodeSeek",
+   "date": "2026-12-29T06:49:38.000Z"
+  },
   {
    "title": "【你有就收】oai赠金2.5/刀纯生图 日志可查！！",
    "url": "https://www.nodeseek.com/post-1165592-1",
@@ -34,16 +42,16 @@
    "date": "2026-12-29T06:32:42.000Z"
   },
   {
-   "title": "免费薯条，麦当劳满15随单送",
-   "url": "https://linux.do/t/topic/3448807",
-   "source": "linux.do",
-   "date": "2026-12-29T06:07:34.000Z"
-  },
-  {
    "title": "每日赛博领鸡蛋（2026 圣诞特别版）12月29日",
    "url": "https://www.appinn.com/eggs-christmas-2026/",
    "source": "Appinn",
    "date": "2026-12-29T06:01:43.000Z"
+  },
+  {
+   "title": "MyXterm 1.0: phần mềm SSH, RDP, VNC miễn phí, mã nguồn mở cho macOS, Windows và Linux",
+   "url": "https://voz.vn/t/myxterm-1-0-phan-mem-ssh-rdp-vnc-mien-phi-ma-nguon-mo-cho-macos-windows-va-linux.1314243/",
+   "source": "Voz Phần mềm",
+   "date": "2026-12-29T05:58:49.000Z"
   },
   {
    "title": "[iOS] PhotoWoven: Personal Lifetime Free (Was $14.99) - One Photo Timeline for iPhone, NAS and Cloud @ Apple App Store",
@@ -64,18 +72,6 @@
    "date": "2026-12-29T05:08:14.000Z"
   },
   {
-   "title": "KhanWebHost | Christmas & New Year 2027: Mega Deals from $5/Year",
-   "url": "https://lowendtalk.com/discussion/225679/khanwebhost-christmas-new-year-2027-mega-deals-from-5-year",
-   "source": "LowEndTalk",
-   "date": "2026-12-29T04:58:45.000Z"
-  },
-  {
-   "title": "★ RoboVPS® offers: Full h/w KVM VPS, AMD Ryzen 9 9950X based plans; Russia, USA, Europe locations ★",
-   "url": "https://lowendtalk.com/discussion/225678/robovps-offers-full-h-w-kvm-vps-amd-ryzen-9-9950x-based-plans-russia-usa-europe-locations",
-   "source": "LowEndTalk",
-   "date": "2026-12-29T04:55:09.000Z"
-  },
-  {
    "title": "[iOS] SignalNZB Pro Usenet Downloader – 12 Months Free for 500 New Subscribers (No Auto-Renewal) @ Apple App Store",
    "url": "https://www.ozbargain.com.au/node/991002",
    "source": "OzBargain",
@@ -94,34 +90,22 @@
    "date": "2026-12-29T04:49:34.000Z"
   },
   {
+   "title": "Mình tự làm web tarot + tứ trụ + Thổ Đình Bí Quyết, xem miễn phí không cần đăng ký — nhờ anh em góp ý",
+   "url": "https://voz.vn/t/minh-tu-lam-web-tarot-tu-tru-tho-dinh-bi-quyet-xem-mien-phi-khong-can-dang-ky-nho-anh-em-gop-y.1310532/",
+   "source": "Voz App di động",
+   "date": "2026-12-29T04:19:15.000Z"
+  },
+  {
    "title": "Giveaway – AOMEI FoneTool Pro v4: Free 1-year License Key | Full Version – for Windows",
    "url": "https://thesoftware.shop/aomei-mbackupper-pro-key-giveaway/",
    "source": "The Software Shop",
    "date": "2026-12-29T04:04:55.000Z"
   },
   {
-   "title": "muse新号两个免费送，最高4B",
-   "url": "https://linux.do/t/topic/3448142",
-   "source": "linux.do",
-   "date": "2026-12-29T03:59:05.000Z"
-  },
-  {
    "title": "68% Off – AOMEI FoneTool Professional: Lifetime License | The Best iPhone Data Transfer, Backup, and Restore Tool – for Windows",
    "url": "https://thesoftware.shop/aomei-fonetool-professional-review-discount-key-giveaway/",
    "source": "The Software Shop",
    "date": "2026-12-29T03:56:06.000Z"
-  },
-  {
-   "title": "花了半年做了个浏览器本地编辑 PDF 的工具，送 20 个终身 License",
-   "url": "https://www.v2ex.com/t/1268435",
-   "source": "V2EX",
-   "date": "2026-12-29T03:45:26.000Z"
-  },
-  {
-   "title": "🦘免费升杯券18张",
-   "url": "https://linux.do/t/topic/3448036",
-   "source": "linux.do",
-   "date": "2026-12-29T03:42:48.000Z"
   },
   {
    "title": "《我享云》国内专线性价机场，免费试用，元旦期间优惠",
@@ -136,12 +120,6 @@
    "date": "2026-12-29T03:38:01.000Z"
   },
   {
-   "title": "免费升杯券 18张",
-   "url": "https://linux.do/t/topic/3447999",
-   "source": "linux.do",
-   "date": "2026-12-29T03:38:00.000Z"
-  },
-  {
    "title": "GPT2.6生图free测高负载(6k张)",
    "url": "https://linux.do/t/topic/3447954",
    "source": "linux.do",
@@ -152,12 +130,6 @@
    "url": "https://linux.do/t/topic/3447902",
    "source": "linux.do",
    "date": "2026-12-29T03:26:33.000Z"
-  },
-  {
-   "title": "华为云突然毫无征兆地送了一张200元代金券",
-   "url": "https://linux.do/t/topic/3447899",
-   "source": "linux.do",
-   "date": "2026-12-29T03:26:17.000Z"
   },
   {
    "title": "免费薅云主机",
@@ -184,46 +156,10 @@
    "date": "2026-12-29T03:07:40.000Z"
   },
   {
-   "title": "做了一个归档管理 X/推特的插件，送会员码",
-   "url": "https://www.v2ex.com/t/1268412",
-   "source": "V2EX",
-   "date": "2026-12-29T02:59:33.000Z"
-  },
-  {
-   "title": "做了一个归档管理X/推特的插件，送会员码",
-   "url": "https://linux.do/t/topic/3447629",
-   "source": "linux.do",
-   "date": "2026-12-29T02:57:58.000Z"
-  },
-  {
    "title": "solare免费云服务器有新的余量，新加坡的刚开的，可以抢了",
    "url": "https://linux.do/t/topic/3447483",
    "source": "linux.do",
    "date": "2026-12-29T02:39:13.000Z"
-  },
-  {
-   "title": "分享一个美国虚拟号码的领取方法，Photon 赠金可养号约 7 个月",
-   "url": "https://linux.do/t/topic/3447369",
-   "source": "linux.do",
-   "date": "2026-12-29T02:26:29.000Z"
-  },
-  {
-   "title": "qq 音乐到期，求听歌 app 推荐，电脑，手机，要免费滴",
-   "url": "https://www.v2ex.com/t/1268394",
-   "source": "V2EX",
-   "date": "2026-12-29T02:23:00.000Z"
-  },
-  {
-   "title": "免费升杯券18张 12.29",
-   "url": "https://linux.do/t/topic/3447180",
-   "source": "linux.do",
-   "date": "2026-12-29T01:59:59.000Z"
-  },
-  {
-   "title": "移动周二送话费啦！人均1-9元充送券！黑号0.5元兑换券！",
-   "url": "https://linux.do/t/topic/3447062",
-   "source": "linux.do",
-   "date": "2026-12-29T01:40:58.000Z"
   },
   {
    "title": "Progress Watch Face (WearOS)",
@@ -232,40 +168,28 @@
    "date": "2026-12-29T00:06:21.000Z"
   },
   {
-   "title": "Waitrose Party Food 3 for 2 chilled & 4 for 3 frozen",
-   "url": "https://www.hotukdeals.com/deals/waitrose-party-food-3-for-2-chilled-4-for-3-frozen-until-31-dec-5076416",
-   "source": "HotUKDeals",
-   "date": "2026-12-28T21:55:27.000Z"
-  },
-  {
-   "title": "Ryzen 9 9950X KVM, 2 vCPU / 4 GB DDR5 / 100 GB NVMe - $79.05/yr",
-   "url": "https://lowendtalk.com/discussion/225671/ryzen-9-9950x-kvm-2-vcpu-4-gb-ddr5-100-gb-nvme-79-05-yr",
-   "source": "LowEndTalk",
-   "date": "2026-12-28T20:19:35.000Z"
-  },
-  {
    "title": "Antihost | KVM VPS from $23.88/yr | Ryzen 9950X3D NJ, Xeon & SSD Storage NL | Up to 30% off",
    "url": "https://lowendtalk.com/discussion/225669/antihost-kvm-vps-from-23-88-yr-ryzen-9950x3d-nj-xeon-ssd-storage-nl-up-to-30-off",
    "source": "LowEndTalk",
    "date": "2026-12-28T19:58:56.000Z"
   },
   {
-   "title": "Ashley McLeo - A Kingdom of Frost and Malice - Kindle Edition",
-   "url": "https://www.hotukdeals.com/deals/kindle-edition-a-kingdom-of-frost-and-malice-5076279",
-   "source": "HotUKDeals",
-   "date": "2026-12-28T18:24:14.000Z"
+   "title": "Lose yourself in the fog with Silent Hill games at up to 77% off on PC",
+   "url": "https://gg.deals/deal/lose-yourself-in-the-fog-with-silent-hill-games-at-up-to-77-off-on-pc/",
+   "source": "GG.deals",
+   "date": "2026-12-28T19:46:40.000Z"
   },
   {
-   "title": "Michael Anderle - Summoned (Free Judge Reborn Book 1) Kindle Edition",
-   "url": "https://www.hotukdeals.com/deals/michael-anderle-summoned-free-judge-reborn-book-1-kindle-edition-5076244",
-   "source": "HotUKDeals",
-   "date": "2026-12-28T16:52:29.000Z"
+   "title": "(Re)discover Cyrodiil with TES4: Oblivion Remastered Steam keys at up to 50% off",
+   "url": "https://gg.deals/deal/rediscover-cyrodiil-with-tes4-oblivion-remastered-steam-keys-at-up-to-50-off/",
+   "source": "GG.deals",
+   "date": "2026-12-28T17:49:41.000Z"
   },
   {
-   "title": "True Story - Doug Peterson - The Vanishing Woman (The North-South Series) - Kindle Edition",
-   "url": "https://www.hotukdeals.com/deals/true-story-doug-peterson-the-vanishing-woman-the-north-south-series-kindle-edition-5076239",
-   "source": "HotUKDeals",
-   "date": "2026-12-28T16:47:34.000Z"
+   "title": "Escape from Tarkov’s Winter Twitch Drops campaign delivers a pile of FREE loot containers",
+   "url": "https://gg.deals/freebie/escape-from-tarkovs-winter-twitch-drops-campaign-delivers-a-pile-of-free-loot-containers/",
+   "source": "GG.deals",
+   "date": "2026-12-28T16:49:00.000Z"
   },
   {
    "title": "Free SAP Certified Joule Studio Developer (C_JSD) AI Agent Development Certification Exam Voucher @ SAP Learning",
@@ -274,22 +198,10 @@
    "date": "2026-12-28T16:41:47.000Z"
   },
   {
-   "title": "Kathryn Le Veque - Warwolfe: Origins of the de Wolfe Pack - Kindle Edition",
-   "url": "https://www.hotukdeals.com/deals/kathryn-le-veque-warwolfe-origins-of-the-de-wolfe-pack-kindle-edition-5076235",
-   "source": "HotUKDeals",
-   "date": "2026-12-28T16:41:38.000Z"
-  },
-  {
    "title": "Free 1 Month ChatGPT Business [Standard Seat] - With Code",
    "url": "https://www.hotukdeals.com/deals/free-month-chatgpt-business-standard-seat-5076234",
    "source": "HotUKDeals",
    "date": "2026-12-28T16:41:07.000Z"
-  },
-  {
-   "title": "[US-NJ] Dual Xeon Gold 6134 $119/mo | Dual Xeon Gold 6246 $139/mo",
-   "url": "https://lowendtalk.com/discussion/225660/us-nj-dual-xeon-gold-6134-119-mo-dual-xeon-gold-6246-139-mo",
-   "source": "LowEndTalk",
-   "date": "2026-12-28T16:27:26.000Z"
   },
   {
    "title": "Alien: Isolation is FREE on Epic Games Store",
@@ -322,12 +234,6 @@
    "date": "2026-12-28T15:02:27.000Z"
   },
   {
-   "title": "KVM VPS in Paris, 4 GB RAM / 50 GB SSD: €39.19 ($41.91)/year, recurring",
-   "url": "https://lowendtalk.com/discussion/225651/kvm-vps-in-paris-4-gb-ram-50-gb-ssd-39-19-41-91-year-recurring",
-   "source": "LowEndTalk",
-   "date": "2026-12-28T14:53:52.000Z"
-  },
-  {
    "title": "2026 Giveaway #6 – Coolmuster GIF Animator: Free 1-year License Key | Animated GIF Creator – for Windows",
    "url": "https://thesoftware.shop/coolmuster-gif-animator-review-download-discount-coupon-giveaway/",
    "source": "The Software Shop",
@@ -344,6 +250,12 @@
    "url": "https://thesoftware.shop/wonderfox-dvd-ripper-pro-review-coupon/",
    "source": "The Software Shop",
    "date": "2026-12-28T14:45:23.000Z"
+  },
+  {
+   "title": "Mirror's Edge Catalyst is a steal at 95% off on Steam, Epic & EA's store",
+   "url": "https://gg.deals/deal/mirrors-edge-catalyst-is-a-steal-at-95-off-on-steam-epic-eas-store/",
+   "source": "GG.deals",
+   "date": "2026-12-28T14:40:00.000Z"
   },
   {
    "title": "[NEW KEY #31] Giveaway – Photo Watermark Software v8.3: Free License Key | Full Version – for Windows",
@@ -364,16 +276,34 @@
    "date": "2026-12-28T14:17:51.000Z"
   },
   {
-   "title": "Blinded By Sin by Kennedy Layne - Kindle Edition",
-   "url": "https://www.hotukdeals.com/deals/kindle-edition-blinded-by-sin-5076118",
-   "source": "HotUKDeals",
-   "date": "2026-12-28T13:40:33.000Z"
+   "title": "Grab your FREE Path of Exile 2 Conquerors of Wraeclast Mystery Box while you can!",
+   "url": "https://gg.deals/freebie/grab-your-free-path-of-exile-2-conquerors-of-wraeclast-mystery-box-while-you-can/",
+   "source": "GG.deals",
+   "date": "2026-12-28T13:38:52.000Z"
+  },
+  {
+   "title": "SnapID Mark (snapidmark.com) - App quay phim, chụp ảnh bằng chứng ghi dấu thời gian (có bản cho Doanh Nghiệp, tặng GIFT)",
+   "url": "https://voz.vn/t/snapid-mark-snapidmark-com-app-quay-phim-chup-anh-bang-chung-ghi-dau-thoi-gian-co-ban-cho-doanh-nghiep-tang-gift.1293149/",
+   "source": "Voz App di động",
+   "date": "2026-12-28T13:20:53.000Z"
   },
   {
    "title": "Free 90-Day cPanel Web Hosting Trial (2GB, Sydney Server, No Card Required) @ ForgeSite",
    "url": "https://www.ozbargain.com.au/node/990932",
    "source": "OzBargain",
    "date": "2026-12-28T13:19:50.000Z"
+  },
+  {
+   "title": "Five itch.io games are FREE to claim right now!",
+   "url": "https://gg.deals/freebie/five-itchio-freebies-are-up-for-grabs-right-now/",
+   "source": "GG.deals",
+   "date": "2026-12-28T12:45:00.000Z"
+  },
+  {
+   "title": "Alien: Isolation (Epic Games) Giveaway",
+   "url": "https://www.gamerpower.com/free-alien-isolation-epic-store",
+   "source": "GamerPower",
+   "date": "2026-12-28T11:03:09.000Z"
   },
   {
    "title": "PetroSky New Year Sale | 25% OFF KVM VPS | Canada & France | Starting at $5.24/mo",
@@ -394,10 +324,10 @@
    "date": "2026-12-28T10:23:24.000Z"
   },
   {
-   "title": "David Estes - The Moon Dwellers: A SciFi Dystopian Thriller (The Dwellers Saga Book 1) Kindle Edition",
-   "url": "https://www.hotukdeals.com/deals/david-estes-the-moon-dwellers-a-scifi-dystopian-thriller-the-dwellers-saga-book-1-kindle-edition-5075847",
-   "source": "HotUKDeals",
-   "date": "2026-12-28T08:44:39.000Z"
+   "title": "xKiro mở free usage 4 model GPT , anh em tranh thủ test",
+   "url": "https://voz.vn/t/xkiro-mo-free-usage-4-model-gpt-anh-em-tranh-thu-test.1314206/",
+   "source": "Voz AI",
+   "date": "2026-12-28T08:18:36.000Z"
   },
   {
    "title": "Microsoft Windows 11 Pro (94% discount)",
@@ -508,28 +438,16 @@
    "date": "2026-12-27T18:54:14.000Z"
   },
   {
+   "title": "Two Skateboards Driving Simulator (Epic Games) Giveaway",
+   "url": "https://www.gamerpower.com/two-skateboards-driving-simulator-epic-games-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-27T18:24:52.000Z"
+  },
+  {
    "title": "Monument Valley 3 Is FREE on Epic Games Store for 24 Hours!",
    "url": "https://www.indiegamebundles.com/monument-valley-3-is-free-on-epic-games-store/",
    "source": "IndieGameBundles",
    "date": "2026-12-27T17:55:32.000Z"
-  },
-  {
-   "title": "Vivian Porter - The Wishing Well (A Holly Well Springs Novel Book 1) - Kindle Edition",
-   "url": "https://www.hotukdeals.com/deals/vivian-porter-the-wishing-well-a-holly-well-springs-novel-book-1-kindle-edition-5075541",
-   "source": "HotUKDeals",
-   "date": "2026-12-27T17:21:20.000Z"
-  },
-  {
-   "title": "Fantasy - Sever Bronny - Whispers of Wrath (Arcane Legacy Book 1) - Kindle Edition",
-   "url": "https://www.hotukdeals.com/deals/fantasy-sever-bronny-whispers-of-wrath-arcane-legacy-book-1-kindle-edition-5075540",
-   "source": "HotUKDeals",
-   "date": "2026-12-27T17:18:48.000Z"
-  },
-  {
-   "title": "Jack Mars - Stealth Force (A Cole Hunter Action Thriller—Book 1) - Kindle Edition",
-   "url": "https://www.hotukdeals.com/deals/jack-mars-stealth-force-a-cole-hunter-action-thriller-book-1-kindle-edition-5075538",
-   "source": "HotUKDeals",
-   "date": "2026-12-27T17:15:06.000Z"
   },
   {
    "title": "[US] NEW YEAR 2027 | VPS $0.75/mo & $7/yr | FREE BGP | 30TB BW | LA Expansion",
@@ -544,18 +462,6 @@
    "date": "2026-12-27T16:00:02.000Z"
   },
   {
-   "title": "Free Stagecoach Reflective Wristband - Student Email Required",
-   "url": "https://www.hotukdeals.com/deals/free-stagecoach-reflective-wristband-5075483",
-   "source": "HotUKDeals",
-   "date": "2026-12-27T15:46:42.000Z"
-  },
-  {
-   "title": "Freenet 1.0 Launches as a Server-Free Web for Apps, but It Does Not Promise Anonymity",
-   "url": "https://www.ghacks.net/2026/12/27/freenet-1-0-decentralized-web-apps-anonymity/",
-   "source": "gHacks",
-   "date": "2026-12-27T15:31:12.000Z"
-  },
-  {
    "title": "[PC, Epic] Free - Monument Valley 3 @ Epic Games",
    "url": "https://www.ozbargain.com.au/node/990810",
    "source": "OzBargain",
@@ -568,22 +474,16 @@
    "date": "2026-12-27T12:11:57.000Z"
   },
   {
-   "title": "Love and Ghosts: A Crescent City Ghost Tours Romance, Kindle Edition",
-   "url": "https://www.hotukdeals.com/deals/amazon-kindle-edition-love-and-ghosts-a-crescent-city-ghost-tours-romance-5075360",
-   "source": "HotUKDeals",
-   "date": "2026-12-27T11:37:52.000Z"
+   "title": "App xem Youtube/Phim/Nhạc không quảng cáo 3 in 1 - có tặng key",
+   "url": "https://voz.vn/t/app-xem-youtube-phim-nhac-khong-quang-cao-3-in-1-co-tang-key.1287398/",
+   "source": "Voz App di động",
+   "date": "2026-12-27T11:46:39.000Z"
   },
   {
    "title": "[Android, WearOS] DADAM45: Graphic Watch Face Free / 5 Discounted Watch Faces $0.15-$0.17 Each @ Google Play",
    "url": "https://www.ozbargain.com.au/node/990783",
    "source": "OzBargain",
    "date": "2026-12-27T09:24:34.000Z"
-  },
-  {
-   "title": "Free Electricity 10pm-11pm & 11pm-6am - EDF Power Perks",
-   "url": "https://www.hotukdeals.com/deals/free-electricity-tonight-5074731",
-   "source": "HotUKDeals",
-   "date": "2026-12-27T09:08:42.000Z"
   },
   {
    "title": "Password Boss Premium lifetime subscription [5 Devices] (66% discount)",
@@ -628,6 +528,12 @@
    "date": "2026-12-27T03:58:45.000Z"
   },
   {
+   "title": "4D Block Puzzle: game xếp gạch rơi từ 4 hướng, miễn phí, chơi offline trên Android và iPhone",
+   "url": "https://voz.vn/t/4d-block-puzzle-game-xep-gach-roi-tu-4-huong-mien-phi-choi-offline-tren-android-va-iphone.1314018/",
+   "source": "Voz App di động",
+   "date": "2026-12-27T03:39:41.000Z"
+  },
+  {
    "title": "[Android, iOS] Free: Dungeon Landlord: Roguelike (Was $5.99) @ Google Play & Apple App Store",
    "url": "https://www.ozbargain.com.au/node/990714",
    "source": "OzBargain",
@@ -646,34 +552,16 @@
    "date": "2026-12-26T21:39:01.000Z"
   },
   {
-   "title": "VPS.TC | Istanbul, Frankfurt, New York | NVMe KVM VPS from $2.79/mo or $26.78/yr | 20TB traffic",
-   "url": "https://lowendtalk.com/discussion/225586/vps-tc-istanbul-frankfurt-new-york-nvme-kvm-vps-from-2-79-mo-or-26-78-yr-20tb-traffic",
-   "source": "LowEndTalk",
-   "date": "2026-12-26T20:06:31.000Z"
-  },
-  {
    "title": "UNBEATABLE is FREE on Epic Games Store for 24 hours",
    "url": "https://www.indiegamebundles.com/unbeatable-is-free-on-epic-games-store-for-24-hours/",
    "source": "IndieGameBundles",
    "date": "2026-12-26T20:04:20.000Z"
   },
   {
-   "title": "Sci-Fi Thriller - R.D. Brady - Extinction Threshold (The Vostok Virus Series Book 1) Kindle Edition",
-   "url": "https://www.hotukdeals.com/deals/sci-fi-thriller-rd-brady-extinction-threshold-the-vostok-virus-series-book-1-kindle-edition-5074898",
+   "title": "[PC] UNBEATABLE - Free to Keep (Epic Games)",
+   "url": "https://www.hotukdeals.com/deals/pc-unbeatable-free-to-keep-epic-games-5074783",
    "source": "HotUKDeals",
-   "date": "2026-12-26T18:44:19.000Z"
-  },
-  {
-   "title": "Ghost Story - Skylar Finn - The Silver Creek Haunting: A Haunted House Mystery - Kindle Edition",
-   "url": "https://www.hotukdeals.com/deals/ghost-story-skylar-finn-the-silver-creek-haunting-a-haunted-house-mystery-kindle-edition-5074893",
-   "source": "HotUKDeals",
-   "date": "2026-12-26T18:35:21.000Z"
-  },
-  {
-   "title": "Crime Thriller - Daniel Hurst - The Perfect Nurse: A totally addictive and unputdownable psychological thriller Kindle Edition",
-   "url": "https://www.hotukdeals.com/deals/crime-thriller-daniel-hurst-the-perfect-nurse-a-totally-addictive-and-unputdownable-psychological-thriller-kindle-edition-5074891",
-   "source": "HotUKDeals",
-   "date": "2026-12-26T18:31:53.000Z"
+   "date": "2026-12-26T16:00:02.000Z"
   },
   {
    "title": "[PC, Epic] Free - UNBEATABLE @ Epic Games",
@@ -688,10 +576,22 @@
    "date": "2026-12-26T14:30:28.000Z"
   },
   {
+   "title": "PDF Reader & Editor Pro (Android App)",
+   "url": "https://www.hotukdeals.com/deals/pdf-reader-editor-pro-android-app-5074549",
+   "source": "HotUKDeals",
+   "date": "2026-12-26T11:31:04.000Z"
+  },
+  {
    "title": "[PC, Epic] Together After Dark Free @ Epic Games Store",
    "url": "https://www.ozbargain.com.au/node/990679",
    "source": "OzBargain",
    "date": "2026-12-26T11:30:01.000Z"
+  },
+  {
+   "title": "New FREE games this weekend (December 26-27, 2026): your comprehensive roundup",
+   "url": "https://gg.deals/freebie/new-free-games-this-weekend-december-26-27-2026-your-comprehensive-roundup/",
+   "source": "GG.deals",
+   "date": "2026-12-26T09:45:00.000Z"
   },
   {
    "title": "Free Hungry Jack's Cheeseburger (In-Store or via Drive-Thru) or with $1 Minimum Spend Online (NBL27 Round 14) @Hungry Jack's App",
@@ -784,6 +684,12 @@
    "date": "2026-12-25T21:35:16.000Z"
   },
   {
+   "title": "Together After Dark (Epic Games) Giveaway",
+   "url": "https://www.gamerpower.com/together-after-dark-epic-games-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-25T21:16:39.000Z"
+  },
+  {
    "title": "INET.WS – KVM VPS | 14 locations USA/CA/EU | from $3/mo | 25% off 3 months | Paris NEW",
    "url": "https://lowendtalk.com/discussion/225545/inet-ws-kvm-vps-14-locations-usa-ca-eu-from-3-mo-25-off-3-months-paris-new",
    "source": "LowEndTalk",
@@ -814,10 +720,22 @@
    "date": "2026-12-25T17:27:26.000Z"
   },
   {
-   "title": "Santa Got You Socks Again? PureVoltage Has You Covered! Win an Apple Watch SE 3!",
-   "url": "https://lowendtalk.com/discussion/225540/santa-got-you-socks-again-purevoltage-has-you-covered-win-an-apple-watch-se-3",
-   "source": "LowEndTalk",
-   "date": "2026-12-25T17:16:35.000Z"
+   "title": "The Seven Enchantments (Epic Games) Giveaway",
+   "url": "https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-25T17:02:30.000Z"
+  },
+  {
+   "title": "The latest GOG Winter Sale 2026 free game is now available to claim!",
+   "url": "https://gg.deals/freebie/the-latest-gog-winter-sale-2026-free-game-is-now-available-to-claim/",
+   "source": "GG.deals",
+   "date": "2026-12-25T17:00:00.000Z"
+  },
+  {
+   "title": "Tặng VIP trọn đời app học từ vựng tiếng Anh có AI nghe và sửa phát âm – anh em góp ý giúp mình",
+   "url": "https://voz.vn/t/tang-vip-tron-doi-app-hoc-tu-vung-tieng-anh-co-ai-nghe-va-sua-phat-am-anh-em-gop-y-giup-minh.1294994/",
+   "source": "Voz App di động",
+   "date": "2026-12-25T15:41:35.000Z"
   },
   {
    "title": "[PC, Epic] Free - DEATHLOOP @ Epic Games",
@@ -832,12 +750,6 @@
    "date": "2026-12-25T14:33:04.000Z"
   },
   {
-   "title": "Infrawire – KVM VPS with static residential ISP IP (12 countries) – $9.07/month with code LOWENDTALK",
-   "url": "https://lowendtalk.com/discussion/225532/infrawire-kvm-vps-with-static-residential-isp-ip-12-countries-9-07-month-with-code-lowendtalk",
-   "source": "LowEndTalk",
-   "date": "2026-12-25T13:39:14.000Z"
-  },
-  {
    "title": "[VIC, QLD, TAS] Rent a Free Ball for 25+ Minutes a Week for 4 Weeks & Get a $30 Decathlon or $20 Prezzee Gift Card @ SportsBox",
    "url": "https://www.ozbargain.com.au/node/990438",
    "source": "OzBargain",
@@ -848,6 +760,30 @@
    "url": "https://www.ozbargain.com.au/node/990434",
    "source": "OzBargain",
    "date": "2026-12-25T10:33:10.000Z"
+  },
+  {
+   "title": "Hotdog Killer (Itch.io) Giveaway",
+   "url": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-25T09:37:18.000Z"
+  },
+  {
+   "title": "Labyrinthine Dreams (Itch.io) Giveaway",
+   "url": "https://www.gamerpower.com/labyrinthine-dreams-itch-io-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-25T09:37:18.000Z"
+  },
+  {
+   "title": "What Happened to Squad 7 (Itch.io) Giveaway",
+   "url": "https://www.gamerpower.com/what-happened-to-squad-7-itch-io-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-25T08:37:00.000Z"
+  },
+  {
+   "title": "Exit Limbo: Opening (IndieGala) Giveaway",
+   "url": "https://www.gamerpower.com/exit-limbo-opening-pc",
+   "source": "GamerPower",
+   "date": "2026-12-25T08:36:43.000Z"
   },
   {
    "title": "Christmas Elf 3.6",
@@ -872,12 +808,6 @@
    "url": "https://www.ozbargain.com.au/node/990391",
    "source": "OzBargain",
    "date": "2026-12-25T02:26:40.000Z"
-  },
-  {
-   "title": "🎄 NaranjaTech CHRISTMAS 2026 FLASH SALES THREAD",
-   "url": "https://lowendtalk.com/discussion/225515/naranjatech-christmas-2026-flash-sales-thread",
-   "source": "LowEndTalk",
-   "date": "2026-12-25T00:42:36.000Z"
   },
   {
    "title": "Giveaway: Franzis CutOut 10 Pro (Lifetime) – The Cutting-Out Software for Professionals",
@@ -922,6 +852,12 @@
    "date": "2026-12-24T13:08:01.000Z"
   },
   {
+   "title": "Calico (Mobile) Giveaway",
+   "url": "https://www.gamerpower.com/calico-mobile-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-24T11:13:22.000Z"
+  },
+  {
    "title": "SnippyText 1.0.44",
    "url": "https://www.giveawayoftheday.com/snippytext/",
    "source": "Giveaway of the Day",
@@ -946,10 +882,22 @@
    "date": "2026-12-23T16:08:15.000Z"
   },
   {
-   "title": "AVSISP - Christmas & New Years Discounts",
-   "url": "https://lowendtalk.com/discussion/225437/avsisp-christmas-new-years-discounts",
-   "source": "LowEndTalk",
-   "date": "2026-12-23T14:07:50.000Z"
+   "title": "NIGHTBELL (Itch.io) Giveaway",
+   "url": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-23T15:49:40.000Z"
+  },
+  {
+   "title": "Dire Echo (itchio) Giveaway",
+   "url": "https://www.gamerpower.com/dire-echo-itchio-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-23T14:53:19.000Z"
+  },
+  {
+   "title": "Liminal Lane (itch.io) Giveaway",
+   "url": "https://www.gamerpower.com/liminal-lane-itch-io-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-23T14:20:40.000Z"
   },
   {
    "title": "Epiture | Korea KVM $20/Yr (First 10 $12) | Downstream BGP VPS $4.40/Mo | $300 Giveaway | AS401450",
@@ -958,16 +906,46 @@
    "date": "2026-12-23T10:11:26.000Z"
   },
   {
-   "title": "[MailBig] Santa Brought Lifetime Email Hosting for $14.99",
-   "url": "https://lowendtalk.com/discussion/225431/mailbig-santa-brought-lifetime-email-hosting-for-14-99",
-   "source": "LowEndTalk",
-   "date": "2026-12-23T10:02:01.000Z"
+   "title": "Easy as Pi (Itch.io) Giveaway",
+   "url": "https://www.gamerpower.com/easy-as-pi-itch-io-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-23T09:42:34.000Z"
+  },
+  {
+   "title": "Assassin at Crimson Keep (itch.io) Giveaway",
+   "url": "https://www.gamerpower.com/assassin-at-crimson-keep",
+   "source": "GamerPower",
+   "date": "2026-12-23T09:20:43.000Z"
+  },
+  {
+   "title": "Liminal Space Holiday (Itch.io) Giveaway",
+   "url": "https://www.gamerpower.com/liminal-space-holiday-itch-io-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-23T09:13:46.000Z"
   },
   {
    "title": "Just the Links, a Free EFF Extension, Removes AI Overviews From Google and Bing Search Results",
    "url": "https://www.ghacks.net/2026/12/23/just-the-links-eff-ai-overviews-google-bing/",
    "source": "gHacks",
    "date": "2026-12-23T09:12:55.000Z"
+  },
+  {
+   "title": "Madness Inside (itch.io) Giveaway",
+   "url": "https://www.gamerpower.com/madness-inside-itch-io-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-23T09:03:43.000Z"
+  },
+  {
+   "title": "The Lost Painter (itchio) Giveaway",
+   "url": "https://www.gamerpower.com/the-lost-painter-itchio-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-23T08:07:10.000Z"
+  },
+  {
+   "title": "Maze Burrow (itch.io) Giveaway",
+   "url": "https://www.gamerpower.com/maze-burrow-itch-io-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-23T08:01:47.000Z"
   },
   {
    "title": "Ashampoo COLOR #8",
@@ -982,28 +960,40 @@
    "date": "2026-12-23T08:00:00.000Z"
   },
   {
-   "title": "vpslayer.net | New Services, Hetzner Auctions & Small Yearly KVM VPS Restock",
-   "url": "https://lowendtalk.com/discussion/225400/vpslayer-net-new-services-hetzner-auctions-small-yearly-kvm-vps-restock",
-   "source": "LowEndTalk",
-   "date": "2026-12-22T22:28:25.000Z"
-  },
-  {
-   "title": "Gatewaysentry DDoS Mitigation via XDP & GCORE!",
-   "url": "https://lowendtalk.com/discussion/225393/gatewaysentry-ddos-mitigation-via-xdp-gcore",
-   "source": "LowEndTalk",
-   "date": "2026-12-22T18:48:10.000Z"
-  },
-  {
    "title": "Dungeon Clawler is FREE on Epic Games Store",
    "url": "https://www.indiegamebundles.com/dungeon-clawler-is-free-on-epic-games-store/",
    "source": "IndieGameBundles",
    "date": "2026-12-22T16:17:55.000Z"
   },
   {
+   "title": "Christmas Sale | $11.11 VPS | 10 x $10 giveaway | Double RAM, Bandwidth | Discount Coupons!",
+   "url": "https://lowendtalk.com/discussion/225379/christmas-sale-11-11-vps-10-x-10-giveaway-double-ram-bandwidth-discount-coupons",
+   "source": "LowEndTalk",
+   "date": "2026-12-22T14:54:59.000Z"
+  },
+  {
+   "title": "[Xmas/NY] SMTPDog Transactional Email: 20% OFF + 1,500 Bonus | 1,000 Domains, SMTP/API | From $3.99",
+   "url": "https://lowendtalk.com/discussion/225377/xmas-ny-smtpdog-transactional-email-20-off-1-500-bonus-1-000-domains-smtp-api-from-3-99",
+   "source": "LowEndTalk",
+   "date": "2026-12-22T14:23:34.000Z"
+  },
+  {
+   "title": "Godlike.host | KVM VPS from $2 | EPYC 75F3 & Ryzen 9950X3D | 50% off",
+   "url": "https://lowendtalk.com/discussion/225376/godlike-host-kvm-vps-from-2-epyc-75f3-ryzen-9950x3d-50-off",
+   "source": "LowEndTalk",
+   "date": "2026-12-22T13:39:09.000Z"
+  },
+  {
    "title": "Amazon Prime Members Can Claim 8 Free PC Games on Luna, and Two Expire December 23",
    "url": "https://www.ghacks.net/2026/12/22/amazon-prime-free-pc-games-luna-december/",
    "source": "gHacks",
    "date": "2026-12-22T12:53:28.000Z"
+  },
+  {
+   "title": "Host Mayo | KVM VPS USA & NL | 1Gbit Unmetered or 10Gbps | 20% Off Recurring | From $4/mo",
+   "url": "https://lowendtalk.com/discussion/225359/host-mayo-kvm-vps-usa-nl-1gbit-unmetered-or-10gbps-20-off-recurring-from-4-mo",
+   "source": "LowEndTalk",
+   "date": "2026-12-22T11:46:39.000Z"
   },
   {
    "title": "Christmas 2026 Giveaway Party",
