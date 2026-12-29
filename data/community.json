@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T06:49:46.531Z",
+ "updated": "2026-12-29T07:10:10.228Z",
  "status": {
   "OzBargain": 30,
   "The Software Shop": 15,
-  "Keyslo": 10,
+  "Keyslo": "lỗi",
   "SharewareOnSale": 20,
   "Giveaway of the Day": 9,
   "HotUKDeals": 11,
@@ -20,9 +20,53 @@
   "GG.deals": 8,
   "Voz Phần mềm": 1,
   "Voz App di động": 5,
-  "Voz AI": 1
+  "Voz AI": 1,
+  "Revesery": 52
  },
+ "active": [
+  "Alien: Isolation (Epic Games) Giveaway",
+  "Two Skateboards Driving Simulator (Epic Games) Giveaway",
+  "Together After Dark (Epic Games) Giveaway",
+  "The Seven Enchantments (Epic Games) Giveaway",
+  "Hotdog Killer (Itch.io) Giveaway",
+  "Labyrinthine Dreams (Itch.io) Giveaway",
+  "What Happened to Squad 7 (Itch.io) Giveaway",
+  "Exit Limbo: Opening (IndieGala) Giveaway",
+  "Calico (Mobile) Giveaway",
+  "NIGHTBELL (Itch.io) Giveaway",
+  "Dire Echo (itchio) Giveaway",
+  "Liminal Lane (itch.io) Giveaway",
+  "Easy as Pi (Itch.io) Giveaway",
+  "Assassin at Crimson Keep (itch.io) Giveaway",
+  "Liminal Space Holiday (Itch.io) Giveaway",
+  "Madness Inside (itch.io) Giveaway",
+  "The Lost Painter (itchio) Giveaway",
+  "Maze Burrow (itch.io) Giveaway",
+  "Courier of the Dead (Epic Games) Giveaway",
+  "Bunnyhop (Epic Games) Giveaway",
+  "Will Glow the Wisp (itchio) Giveaway",
+  "PInlody Midnight Gold (Epic Games) Giveaway",
+  "Wondering Heart (Epic Games) Giveaway",
+  "Rulebound (itch.io) Giveaway",
+  "Mysterious House (IndieGala) Giveaway",
+  "My Darkest Witch (IndieGala) Giveaway",
+  "ANCIENT EVIL (IndieGala) Giveaway",
+  "Last Room (IndieGala) Giveaway",
+  "Best Plumber (IndieGala) Giveaway",
+  "Battle Ram (IndieGala) Giveaway",
+  "Dwarven Realms (Steam) Key Giveaway",
+  "Sleep Demon (Itchio) Giveaway",
+  "GigaBash (Stove) Giveaway",
+  "Sharknado VR (Rift) Giveaway",
+  "Dual Chroma: Academy Carols (itch.io) Giveaway"
+ ],
  "items": [
+  {
+   "title": "以下中奖名单 最晚领取1-1 23.59",
+   "url": "https://www.nodeseek.com/post-1165667-1",
+   "source": "NodeSeek",
+   "date": "2026-12-29T07:09:43.000Z"
+  },
   {
    "title": "[NQ+TQ]学长网络 香港免费机",
    "url": "https://www.nodeseek.com/post-1165619-1",
@@ -168,6 +212,18 @@
    "date": "2026-12-29T00:06:21.000Z"
   },
   {
+   "title": "How to get 2 months of Google AI Pro free",
+   "url": "https://revesery.com/@alex/how-to-get-2-months-of-google-ai-pro-free-my7vt922",
+   "source": "Revesery",
+   "date": "2026-12-28T23:01:45.584Z"
+  },
+  {
+   "title": "ElevenLabs creator plan early access gives 121k credits",
+   "url": "https://revesery.com/@calvin/elevenlabs-creator-plan-early-access-gives-121k-credits-my7vsxaa",
+   "source": "Revesery",
+   "date": "2026-12-28T23:01:30.343Z"
+  },
+  {
    "title": "Antihost | KVM VPS from $23.88/yr | Ryzen 9950X3D NJ, Xeon & SSD Storage NL | Up to 30% off",
    "url": "https://lowendtalk.com/discussion/225669/antihost-kvm-vps-from-23-88-yr-ryzen-9950x3d-nj-xeon-ssd-storage-nl-up-to-30-off",
    "source": "LowEndTalk",
@@ -303,7 +359,8 @@
    "title": "Alien: Isolation (Epic Games) Giveaway",
    "url": "https://www.gamerpower.com/free-alien-isolation-epic-store",
    "source": "GamerPower",
-   "date": "2026-12-28T11:03:09.000Z"
+   "date": "2026-12-28T11:03:09.000Z",
+   "end": "2026-12-29T23:59:00.000Z"
   },
   {
    "title": "PetroSky New Year Sale | 25% OFF KVM VPS | Canada & France | Starting at $5.24/mo",
@@ -426,6 +483,18 @@
    "date": "2026-12-27T23:02:27.000Z"
   },
   {
+   "title": "How to get 300 free credits on Sumus",
+   "url": "https://revesery.com/@calvin/how-to-get-300-free-credits-on-sumus-my6gdf3g",
+   "source": "Revesery",
+   "date": "2026-12-27T23:01:39.612Z"
+  },
+  {
+   "title": "How to join telkomsels GoPay balance giveaway",
+   "url": "https://revesery.com/@gican/how-to-join-telkomsels-gopay-balance-giveaway-my6gcyug",
+   "source": "Revesery",
+   "date": "2026-12-27T23:01:25.447Z"
+  },
+  {
    "title": "Hostishere | PICK YOUR FREE UPGRADE | Ryzen 9950X · 9950X3D · 7950X3D | From €3.49/mo | Frankfurt",
    "url": "https://lowendtalk.com/discussion/225625/hostishere-pick-your-free-upgrade-ryzen-9950x-9950x3d-7950x3d-from-3-49-mo-frankfurt",
    "source": "LowEndTalk",
@@ -441,7 +510,8 @@
    "title": "Two Skateboards Driving Simulator (Epic Games) Giveaway",
    "url": "https://www.gamerpower.com/two-skateboards-driving-simulator-epic-games-giveaway",
    "source": "GamerPower",
-   "date": "2026-12-27T18:24:52.000Z"
+   "date": "2026-12-27T18:24:52.000Z",
+   "end": "2027-01-10T23:59:00.000Z"
   },
   {
    "title": "Monument Valley 3 Is FREE on Epic Games Store for 24 Hours!",
@@ -538,6 +608,18 @@
    "url": "https://www.ozbargain.com.au/node/990714",
    "source": "OzBargain",
    "date": "2026-12-26T23:15:23.000Z"
+  },
+  {
+   "title": "How to claim a free runs ondev subdomain",
+   "url": "https://revesery.com/@jen/how-to-claim-a-free-runs-ondev-subdomain-my50yoe6",
+   "source": "Revesery",
+   "date": "2026-12-26T23:02:31.112Z"
+  },
+  {
+   "title": "How to claim a free month of Perplexity Pro",
+   "url": "https://revesery.com/@alex/how-to-claim-a-free-month-of-perplexity-pro-my50xzsi",
+   "source": "Revesery",
+   "date": "2026-12-26T23:02:06.420Z"
   },
   {
    "title": "Giveaway: HT Parental Controls (6-Month) – All-in-One Parental Control App to Safeguard Your Family",
@@ -687,7 +769,8 @@
    "title": "Together After Dark (Epic Games) Giveaway",
    "url": "https://www.gamerpower.com/together-after-dark-epic-games-giveaway",
    "source": "GamerPower",
-   "date": "2026-12-25T21:16:39.000Z"
+   "date": "2026-12-25T21:16:39.000Z",
+   "end": "2027-01-02T23:59:00.000Z"
   },
   {
    "title": "INET.WS – KVM VPS | 14 locations USA/CA/EU | from $3/mo | 25% off 3 months | Paris NEW",
@@ -723,7 +806,8 @@
    "title": "The Seven Enchantments (Epic Games) Giveaway",
    "url": "https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway",
    "source": "GamerPower",
-   "date": "2026-12-25T17:02:30.000Z"
+   "date": "2026-12-25T17:02:30.000Z",
+   "end": "2026-12-29T23:59:00.000Z"
   },
   {
    "title": "The latest GOG Winter Sale 2026 free game is now available to claim!",
@@ -756,6 +840,18 @@
    "date": "2026-12-25T11:11:41.000Z"
   },
   {
+   "title": "How to claim a free runs ondev subdomain",
+   "url": "https://revesery.com/@alex/how-to-claim-a-free-runs-ondev-subdomain-my2vs6da",
+   "source": "Revesery",
+   "date": "2026-12-25T11:01:59.256Z"
+  },
+  {
+   "title": "How to claim 250 free diamond Mobile Legends with Visa",
+   "url": "https://revesery.com/@calvin/how-to-claim-250-free-diamond-mobile-legends-with-visa-my2vrrlj",
+   "source": "Revesery",
+   "date": "2026-12-25T11:01:34.264Z"
+  },
+  {
    "title": "[VIC] Free Breakfast Muffin from 7-11am Saturday & Sunday (26/12 & 27/12) @ The Underdog (Carnegie)",
    "url": "https://www.ozbargain.com.au/node/990434",
    "source": "OzBargain",
@@ -765,19 +861,22 @@
    "title": "Hotdog Killer (Itch.io) Giveaway",
    "url": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
    "source": "GamerPower",
-   "date": "2026-12-25T09:37:18.000Z"
+   "date": "2026-12-25T09:37:18.000Z",
+   "end": "2027-01-01T23:59:00.000Z"
   },
   {
    "title": "Labyrinthine Dreams (Itch.io) Giveaway",
    "url": "https://www.gamerpower.com/labyrinthine-dreams-itch-io-giveaway",
    "source": "GamerPower",
-   "date": "2026-12-25T09:37:18.000Z"
+   "date": "2026-12-25T09:37:18.000Z",
+   "end": "2027-01-05T23:59:00.000Z"
   },
   {
    "title": "What Happened to Squad 7 (Itch.io) Giveaway",
    "url": "https://www.gamerpower.com/what-happened-to-squad-7-itch-io-giveaway",
    "source": "GamerPower",
-   "date": "2026-12-25T08:37:00.000Z"
+   "date": "2026-12-25T08:37:00.000Z",
+   "end": "2027-01-05T23:59:00.000Z"
   },
   {
    "title": "Exit Limbo: Opening (IndieGala) Giveaway",
@@ -798,6 +897,12 @@
    "date": "2026-12-25T07:36:37.000Z"
   },
   {
+   "title": "How to get ChatGPT Business free promo",
+   "url": "https://revesery.com/@revesery/how-to-get-chatgpt-business-free-promo-my2njpf2",
+   "source": "Revesery",
+   "date": "2026-12-25T07:11:34.200Z"
+  },
+  {
    "title": "[PC] TrayCade (10 Retro Arcade Game) - Free (Was $10.45) @ Microsoft Store",
    "url": "https://www.ozbargain.com.au/node/990400",
    "source": "OzBargain",
@@ -808,6 +913,18 @@
    "url": "https://www.ozbargain.com.au/node/990391",
    "source": "OzBargain",
    "date": "2026-12-25T02:26:40.000Z"
+  },
+  {
+   "title": "How to get free Claude Max and Claude Pro access",
+   "url": "https://revesery.com/@alex/how-to-get-free-claude-max-and-claude-pro-access-my262062",
+   "source": "Revesery",
+   "date": "2026-12-24T23:01:53.018Z"
+  },
+  {
+   "title": "How to get 6 months of Google AI Pro free",
+   "url": "https://revesery.com/@calvin/how-to-get-6-months-of-google-ai-pro-free-my261jdl",
+   "source": "Revesery",
+   "date": "2026-12-24T23:01:31.292Z"
   },
   {
    "title": "Giveaway: Franzis CutOut 10 Pro (Lifetime) – The Cutting-Out Software for Professionals",
@@ -855,7 +972,8 @@
    "title": "Calico (Mobile) Giveaway",
    "url": "https://www.gamerpower.com/calico-mobile-giveaway",
    "source": "GamerPower",
-   "date": "2026-12-24T11:13:22.000Z"
+   "date": "2026-12-24T11:13:22.000Z",
+   "end": "2026-12-31T23:59:00.000Z"
   },
   {
    "title": "SnippyText 1.0.44",
@@ -864,10 +982,22 @@
    "date": "2026-12-24T08:00:00.000Z"
   },
   {
+   "title": "How to use Qwen 38 27b free on openany",
+   "url": "https://revesery.com/@calvin/how-to-use-qwen-38-27b-free-on-openany-my0qm981",
+   "source": "Revesery",
+   "date": "2026-12-23T23:01:49.233Z"
+  },
+  {
    "title": "AskSia AI Study Assistant: 3,000 Free Credits for SAT Practice & Prep",
    "url": "https://keyslo.com/asksia-ai-study-assistant-3000-free-credits-for-sat-practice-prep/",
    "source": "Keyslo",
    "date": "2026-12-23T21:41:27.000Z"
+  },
+  {
+   "title": "How to get Claude Max or Pro free trials",
+   "url": "https://revesery.com/@revesery/how-to-get-claude-max-or-pro-free-trials-my0hntwd",
+   "source": "Revesery",
+   "date": "2026-12-23T18:51:42.679Z"
   },
   {
    "title": "NYC Location | Ryzen 9000 NVMe VPS | 50% OFF SALE | 2GB @ $4/mo | 4GB @ $8/mo | Unmetered Bandwidth",
@@ -885,19 +1015,52 @@
    "title": "NIGHTBELL (Itch.io) Giveaway",
    "url": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
    "source": "GamerPower",
-   "date": "2026-12-23T15:49:40.000Z"
+   "date": "2026-12-23T15:49:40.000Z",
+   "end": "2026-12-31T23:59:00.000Z"
   },
   {
    "title": "Dire Echo (itchio) Giveaway",
    "url": "https://www.gamerpower.com/dire-echo-itchio-giveaway",
    "source": "GamerPower",
-   "date": "2026-12-23T14:53:19.000Z"
+   "date": "2026-12-23T14:53:19.000Z",
+   "end": "2026-12-31T23:59:00.000Z"
   },
   {
    "title": "Liminal Lane (itch.io) Giveaway",
    "url": "https://www.gamerpower.com/liminal-lane-itch-io-giveaway",
    "source": "GamerPower",
-   "date": "2026-12-23T14:20:40.000Z"
+   "date": "2026-12-23T14:20:40.000Z",
+   "end": "2027-01-01T23:59:00.000Z"
+  },
+  {
+   "title": "How to get a free VPS with 4gb RAM Altare",
+   "url": "https://revesery.com/@revesery/how-to-get-a-free-vps-with-4gb-ram-altare-my07ld49",
+   "source": "Revesery",
+   "date": "2026-12-23T14:09:24.443Z"
+  },
+  {
+   "title": "How to get 50 free backlinks for your startup",
+   "url": "https://revesery.com/@revesery/how-to-get-50-free-backlinks-for-your-startup-my06xs71",
+   "source": "Revesery",
+   "date": "2026-12-23T13:51:05.543Z"
+  },
+  {
+   "title": "How to get free live wallpapers on windows with frame rust",
+   "url": "https://revesery.com/@alex/how-to-get-free-live-wallpapers-on-windows-with-frame-rust-my00xpif",
+   "source": "Revesery",
+   "date": "2026-12-23T11:03:02.217Z"
+  },
+  {
+   "title": "How to get a free 200 hour cloud server on Ghostdock",
+   "url": "https://revesery.com/@gican/how-to-get-a-free-200-hour-cloud-server-on-ghostdock-my00wikg",
+   "source": "Revesery",
+   "date": "2026-12-23T11:02:06.563Z"
+  },
+  {
+   "title": "How to join Cue by Manus without an invite code",
+   "url": "https://revesery.com/@jen/how-to-join-cue-by-manus-without-an-invite-code-my00w7mb",
+   "source": "Revesery",
+   "date": "2026-12-23T11:01:52.365Z"
   },
   {
    "title": "Epiture | Korea KVM $20/Yr (First 10 $12) | Downstream BGP VPS $4.40/Mo | $300 Giveaway | AS401450",
@@ -909,19 +1072,22 @@
    "title": "Easy as Pi (Itch.io) Giveaway",
    "url": "https://www.gamerpower.com/easy-as-pi-itch-io-giveaway",
    "source": "GamerPower",
-   "date": "2026-12-23T09:42:34.000Z"
+   "date": "2026-12-23T09:42:34.000Z",
+   "end": "2027-01-05T23:59:00.000Z"
   },
   {
    "title": "Assassin at Crimson Keep (itch.io) Giveaway",
    "url": "https://www.gamerpower.com/assassin-at-crimson-keep",
    "source": "GamerPower",
-   "date": "2026-12-23T09:20:43.000Z"
+   "date": "2026-12-23T09:20:43.000Z",
+   "end": "2027-01-05T23:59:59.000Z"
   },
   {
    "title": "Liminal Space Holiday (Itch.io) Giveaway",
    "url": "https://www.gamerpower.com/liminal-space-holiday-itch-io-giveaway",
    "source": "GamerPower",
-   "date": "2026-12-23T09:13:46.000Z"
+   "date": "2026-12-23T09:13:46.000Z",
+   "end": "2027-01-01T23:59:00.000Z"
   },
   {
    "title": "Just the Links, a Free EFF Extension, Removes AI Overviews From Google and Bing Search Results",
@@ -933,19 +1099,22 @@
    "title": "Madness Inside (itch.io) Giveaway",
    "url": "https://www.gamerpower.com/madness-inside-itch-io-giveaway",
    "source": "GamerPower",
-   "date": "2026-12-23T09:03:43.000Z"
+   "date": "2026-12-23T09:03:43.000Z",
+   "end": "2026-12-31T23:59:59.000Z"
   },
   {
    "title": "The Lost Painter (itchio) Giveaway",
    "url": "https://www.gamerpower.com/the-lost-painter-itchio-giveaway",
    "source": "GamerPower",
-   "date": "2026-12-23T08:07:10.000Z"
+   "date": "2026-12-23T08:07:10.000Z",
+   "end": "2027-01-01T23:59:00.000Z"
   },
   {
    "title": "Maze Burrow (itch.io) Giveaway",
    "url": "https://www.gamerpower.com/maze-burrow-itch-io-giveaway",
    "source": "GamerPower",
-   "date": "2026-12-23T08:01:47.000Z"
+   "date": "2026-12-23T08:01:47.000Z",
+   "end": "2027-01-05T23:59:00.000Z"
   },
   {
    "title": "Ashampoo COLOR #8",
@@ -958,6 +1127,12 @@
    "url": "https://www.giveawayoftheday.com/copyshelf/",
    "source": "Giveaway of the Day",
    "date": "2026-12-23T08:00:00.000Z"
+  },
+  {
+   "title": "How to claim free Grab transport vouchers in Dana",
+   "url": "https://revesery.com/@alex/how-to-claim-free-grab-transport-vouchers-in-dana-mxzb5ag4",
+   "source": "Revesery",
+   "date": "2026-12-22T23:01:05.908Z"
   },
   {
    "title": "Dungeon Clawler is FREE on Epic Games Store",
@@ -1006,6 +1181,204 @@
    "url": "https://www.giveawayoftheday.com/unhackme-19-0/",
    "source": "Giveaway of the Day",
    "date": "2026-12-22T08:00:00.000Z"
+  },
+  {
+   "title": "How to claim a free 16gb Lightning AI cloud PC",
+   "url": "https://revesery.com/@calvin/how-to-claim-a-free-16gb-lightning-ai-cloud-pc-mxxvq0lf",
+   "source": "Revesery",
+   "date": "2026-12-21T23:01:32.903Z"
+  },
+  {
+   "title": "How to claim up to 297500 free PixAI credits",
+   "url": "https://revesery.com/@gican/how-to-claim-up-to-297500-free-pixai-credits-mxxvpqnm",
+   "source": "Revesery",
+   "date": "2026-12-21T23:01:15.083Z"
+  },
+  {
+   "title": "How to claim a ShopeeFood day 100 discount voucher",
+   "url": "https://revesery.com/@alex/how-to-claim-a-shopeefood-day-100-discount-voucher-mxwg9t9w",
+   "source": "Revesery",
+   "date": "2026-12-20T23:01:16.460Z"
+  },
+  {
+   "title": "How to claim 6 months of free Notion Business",
+   "url": "https://revesery.com/@alex/how-to-claim-6-months-of-free-notion-business-mxvql1c2",
+   "source": "Revesery",
+   "date": "2026-12-20T11:02:10.157Z"
+  },
+  {
+   "title": "How to get 5 free muse skills for content creation",
+   "url": "https://revesery.com/@calvin/how-to-get-5-free-muse-skills-for-content-creation-mxvqkrsh",
+   "source": "Revesery",
+   "date": "2026-12-20T11:01:57.764Z"
+  },
+  {
+   "title": "How to get an OpenAI skydive alternative free freefall",
+   "url": "https://revesery.com/@revesery/how-to-get-an-openai-skydive-alternative-free-freefall-mxvhenox",
+   "source": "Revesery",
+   "date": "2026-12-20T06:45:17.662Z"
+  },
+  {
+   "title": "How to get 2 months of Replit Pro free",
+   "url": "https://revesery.com/@revesery/how-to-get-2-months-of-replit-pro-free-mxvh47ts",
+   "source": "Revesery",
+   "date": "2026-12-20T06:37:09.615Z"
+  },
+  {
+   "title": "How to try Gemini neon free",
+   "url": "https://revesery.com/@revesery/how-to-try-gemini-neon-free-mxvh28t3",
+   "source": "Revesery",
+   "date": "2026-12-20T06:35:37.787Z"
+  },
+  {
+   "title": "How to get Gemini Team Premium trial",
+   "url": "https://revesery.com/@revesery/how-to-get-gemini-team-premium-trial-mxvc3m23",
+   "source": "Revesery",
+   "date": "2026-12-20T04:16:43.709Z"
+  },
+  {
+   "title": "How to get free AI tokens every day with Inferway",
+   "url": "https://revesery.com/@revesery/how-to-get-free-ai-tokens-every-day-with-inferway-mxvbh447",
+   "source": "Revesery",
+   "date": "2026-12-20T03:59:13.831Z"
+  },
+  {
+   "title": "How to use Claude code with free Gemini Groq NVIDIA keys",
+   "url": "https://revesery.com/@revesery/how-to-use-claude-code-with-free-gemini-groq-nvidia-keys-mxvb10lz",
+   "source": "Revesery",
+   "date": "2026-12-20T03:46:42.590Z"
+  },
+  {
+   "title": "Free interactive rust course with 36 lessons and 36 coding games",
+   "url": "https://revesery.com/@alex/free-interactive-rust-course-with-36-lessons-and-36-coding-games-mxv0ub9v",
+   "source": "Revesery",
+   "date": "2026-12-19T23:01:32.919Z"
+  },
+  {
+   "title": "How to get a 30 day Gemini Team Premium trial",
+   "url": "https://revesery.com/@calvin/how-to-get-a-30-day-gemini-team-premium-trial-mxv0u0lq",
+   "source": "Revesery",
+   "date": "2026-12-19T23:01:14.062Z"
+  },
+  {
+   "title": "How to import your YouTube music library for free",
+   "url": "https://revesery.com/@gican/how-to-import-your-youtube-music-library-for-free-mxub3z39",
+   "source": "Revesery",
+   "date": "2026-12-19T11:01:13.658Z"
+  },
+  {
+   "title": "How to claim a free lifetime domain from Yunamo",
+   "url": "https://revesery.com/@jen/how-to-claim-a-free-lifetime-domain-from-yunamo-mxqqiiu8",
+   "source": "Revesery",
+   "date": "2026-12-16T23:01:15.876Z"
+  },
+  {
+   "title": "How to use Fugu Max from Sakana AI for free",
+   "url": "https://revesery.com/@alex/how-to-use-fugu-max-from-sakana-ai-for-free-mxqqi11k",
+   "source": "Revesery",
+   "date": "2026-12-16T23:00:58.913Z"
+  },
+  {
+   "title": "How to claim a free tech domain for one year",
+   "url": "https://revesery.com/@calvin/how-to-claim-a-free-tech-domain-for-one-year-mxpb3eby",
+   "source": "Revesery",
+   "date": "2026-12-15T23:01:55.870Z"
+  },
+  {
+   "title": "How to get a free tech domain for one year with a coupon code",
+   "url": "https://revesery.com/@revesery/how-to-get-a-free-tech-domain-for-one-year-with-a-coupon-code",
+   "source": "Revesery",
+   "date": "2026-12-15T16:12:27.919Z"
+  },
+  {
+   "title": "How to upload hd videos to TikTok for free",
+   "url": "https://revesery.com/@revesery/how-to-upload-hd-videos-to-tiktok-for-free",
+   "source": "Revesery",
+   "date": "2026-12-15T15:43:19.538Z"
+  },
+  {
+   "title": "How to get 7 free days of NuboBot",
+   "url": "https://revesery.com/@gican/how-to-get-7-free-days-of-nubobot-mxnvm6hv",
+   "source": "Revesery",
+   "date": "2026-12-14T23:00:52.160Z"
+  },
+  {
+   "title": "How to promote amazon affiliate links on pinterest",
+   "url": "https://revesery.com/@jen/how-to-promote-amazon-affiliate-links-on-pinterest-mxn5x7nx",
+   "source": "Revesery",
+   "date": "2026-12-14T11:01:30.510Z"
+  },
+  {
+   "title": "How to get free GPT 62 astra API access via pirouter",
+   "url": "https://revesery.com/@calvin/how-to-get-free-gpt-62-astra-api-access-via-pirouter-mxl0qi6e",
+   "source": "Revesery",
+   "date": "2026-12-12T23:00:53.469Z"
+  },
+  {
+   "title": "How to get wdp vouchers for rp1 on Shopee",
+   "url": "https://revesery.com/@jen/how-to-get-wdp-vouchers-for-rp1-on-shopee-mxhg61x4",
+   "source": "Revesery",
+   "date": "2026-12-10T11:01:48.423Z"
+  },
+  {
+   "title": "How to get a free 92 day Avira Prime trial",
+   "url": "https://revesery.com/@calvin/how-to-get-a-free-92-day-avira-prime-trial-mxgqg8j3",
+   "source": "Revesery",
+   "date": "2026-12-09T23:01:38.174Z"
+  },
+  {
+   "title": "How to get 1 month of free Discord Nitro",
+   "url": "https://revesery.com/@gican/how-to-get-1-month-of-free-discord-nitro-mxgqfpda",
+   "source": "Revesery",
+   "date": "2026-12-09T23:01:22.719Z"
+  },
+  {
+   "title": "How to reverse engineer a competitors marketing for free",
+   "url": "https://revesery.com/@gican/how-to-reverse-engineer-a-competitors-marketing-for-free-mxdvlp1q",
+   "source": "Revesery",
+   "date": "2026-12-07T23:02:47.783Z"
+  },
+  {
+   "title": "Openaeo a free agent skill for AI search visibility",
+   "url": "https://revesery.com/@jen/openaeo-a-free-agent-skill-for-ai-search-visibility-mxdvkv0t",
+   "source": "Revesery",
+   "date": "2026-12-07T23:02:01.435Z"
+  },
+  {
+   "title": "How to get free x Ultra with Grok campus leads",
+   "url": "https://revesery.com/@calvin/how-to-get-free-x-ultra-with-grok-campus-leads-mxdvjves",
+   "source": "Revesery",
+   "date": "2026-12-07T23:01:22.659Z"
+  },
+  {
+   "title": "How to claim the Gemini offer on eligible Xiaomi phones",
+   "url": "https://revesery.com/@jen/how-to-claim-the-gemini-offer-on-eligible-xiaomi-phones-mxbqe0s7",
+   "source": "Revesery",
+   "date": "2026-12-06T11:01:19.262Z"
+  },
+  {
+   "title": "How to claim McDonalds promo codes in the app",
+   "url": "https://revesery.com/@calvin/how-to-claim-mcdonalds-promo-codes-in-the-app-mx9l7x0g",
+   "source": "Revesery",
+   "date": "2026-12-04T23:01:04.052Z"
+  },
+  {
+   "title": "How to use fish audio s3 Pro for free",
+   "url": "https://revesery.com/@jen/how-to-use-fish-audio-s3-pro-for-free-mx85sh10",
+   "source": "Revesery",
+   "date": "2026-12-03T23:01:23.093Z"
+  },
+  {
+   "title": "How to claim 100 cashback with SeaBank QRIS",
+   "url": "https://revesery.com/@alex/how-to-claim-100-cashback-with-seabank-qris-mx4l8z5j",
+   "source": "Revesery",
+   "date": "2026-12-01T11:03:02.611Z"
+  },
+  {
+   "title": "How to get 3 months of Gemini Pro for free",
+   "url": "https://revesery.com/@alex/how-to-get-3-months-of-gemini-pro-for-free-mx1qbam6",
+   "source": "Revesery",
+   "date": "2026-11-29T11:01:30.321Z"
   }
  ]
 }
