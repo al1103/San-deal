@@ -1,0 +1,37 @@
+name: Quét deal mỗi ngày
+on:
+  schedule:
+    - cron: '36 20 * * *' # 03:36 giờ Việt Nam
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/scan.yml', 'tools/**']
+permissions:
+  contents: write
+  pages: write
+concurrency: scan
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Ho_Chi_Minh
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cập nhật kho lớn
+        run: node tools/scrape.js data/catalog.json data/catalog.json
+        continue-on-error: true
+      - name: Quét cộng đồng
+        run: node tools/community.js
+      - name: Lưu và đẩy
+        run: |
+          git config user.name al1103
+          git config user.email phamtuan72az@gmail.com
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "Tự quét deal ngày $(date +%d/%m/%Y)"
+          git pull --rebase
+          git push
+      - name: Dựng lại trang web
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
