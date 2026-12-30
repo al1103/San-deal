@@ -1,33 +1,32 @@
 {
- "updated": "2026-12-29T07:10:10.228Z",
+ "updated": "2026-12-30T01:28:24.588Z",
  "status": {
   "OzBargain": 30,
   "The Software Shop": 15,
-  "Keyslo": "lỗi",
+  "Keyslo": 10,
   "SharewareOnSale": 20,
-  "Giveaway of the Day": 9,
-  "HotUKDeals": 11,
+  "Giveaway of the Day": 8,
+  "HotUKDeals": 12,
   "IndieGameBundles": 8,
-  "LowEndTalk": 16,
+  "LowEndTalk": 13,
   "LowEndBox": 0,
-  "gHacks": 4,
+  "gHacks": 3,
   "NodeSeek": 1,
-  "Appinn": 3,
-  "linux.do": 3,
+  "Appinn": 2,
+  "linux.do": 7,
   "V2EX": 1,
   "Hacker News": 0,
-  "GamerPower": 18,
-  "GG.deals": 8,
+  "GamerPower": 17,
+  "GG.deals": 9,
   "Voz Phần mềm": 1,
   "Voz App di động": 5,
   "Voz AI": 1,
   "Revesery": 52
  },
  "active": [
-  "Alien: Isolation (Epic Games) Giveaway",
+  "The Survivalists (Epic Games) Giveaway",
   "Two Skateboards Driving Simulator (Epic Games) Giveaway",
   "Together After Dark (Epic Games) Giveaway",
-  "The Seven Enchantments (Epic Games) Giveaway",
   "Hotdog Killer (Itch.io) Giveaway",
   "Labyrinthine Dreams (Itch.io) Giveaway",
   "What Happened to Squad 7 (Itch.io) Giveaway",
@@ -61,6 +60,181 @@
   "Dual Chroma: Academy Carols (itch.io) Giveaway"
  ],
  "items": [
+  {
+   "title": "用手机号注册免费得130元额度，模型随便选。",
+   "url": "https://www.nodeseek.com/post-1167357-1",
+   "source": "NodeSeek",
+   "date": "2026-12-30T01:23:46.000Z"
+  },
+  {
+   "title": "速维云 100M 三网CN2 9929 CMI免费",
+   "url": "https://linux.do/t/topic/3452499",
+   "source": "linux.do",
+   "date": "2026-12-30T00:31:02.000Z"
+  },
+  {
+   "title": "How to use hugging face zerogpu for free",
+   "url": "https://revesery.com/@gican/how-to-use-hugging-face-zerogpu-for-free-my9b8i09",
+   "source": "Revesery",
+   "date": "2026-12-29T23:01:11.446Z"
+  },
+  {
+   "title": "喜加一｜EPIC 圣诞限免（12.30）：「岛屿生存者」",
+   "url": "https://linux.do/t/topic/3452356",
+   "source": "linux.do",
+   "date": "2026-12-29T22:28:02.000Z"
+  },
+  {
+   "title": "[WORLDBUS] .GE $8.99 | .COM.GE & more $4.49 for the first year | Free DNSSEC & WHOIS Privacy",
+   "url": "https://lowendtalk.com/discussion/225720/worldbus-ge-8-99-com-ge-more-4-49-for-the-first-year-free-dnssec-whois-privacy",
+   "source": "LowEndTalk",
+   "date": "2026-12-29T21:24:14.000Z"
+  },
+  {
+   "title": "chatgpt 日本地区免费一个月，国内招商万事达卡 不能付款，咋搞啊！",
+   "url": "https://linux.do/t/topic/3452284",
+   "source": "linux.do",
+   "date": "2026-12-29T19:36:40.000Z"
+  },
+  {
+   "title": "Free Big Finish Doctor Who Short Trips Audiobook",
+   "url": "https://www.hotukdeals.com/deals/free-big-finish-doctor-who-short-trips-audiobook-5077028",
+   "source": "HotUKDeals",
+   "date": "2026-12-29T17:54:09.000Z"
+  },
+  {
+   "title": "EPIC喜+1 | 假日特卖第14款免费领取《岛屿生存者》【仅24小时】【截止至12月31日0点】",
+   "url": "https://linux.do/t/topic/3452131",
+   "source": "linux.do",
+   "date": "2026-12-29T17:05:21.000Z"
+  },
+  {
+   "title": "Jazz Fusion Album Download - Mark Wingfield - Shades Of Light (2027) - Free for a limited time",
+   "url": "https://www.hotukdeals.com/deals/jazz-fusion-album-download-mark-wingfield-shades-of-light-2027-free-for-a-limited-time-5077001",
+   "source": "HotUKDeals",
+   "date": "2026-12-29T16:56:27.000Z"
+  },
+  {
+   "title": "The Survivalists is FREE on Epic Games Store",
+   "url": "https://www.indiegamebundles.com/the-survivalists-is-free-on-epic-games-store/",
+   "source": "IndieGameBundles",
+   "date": "2026-12-29T16:08:55.000Z"
+  },
+  {
+   "title": "[PC] The Survivalists - Free to Keep",
+   "url": "https://www.hotukdeals.com/deals/pc-the-survivalists-free-to-keep-epic-games-5076926",
+   "source": "HotUKDeals",
+   "date": "2026-12-29T16:00:00.000Z"
+  },
+  {
+   "title": "[PC, Epic] Free - The Survivalists @ Epic Games",
+   "url": "https://www.ozbargain.com.au/node/991046",
+   "source": "OzBargain",
+   "date": "2026-12-29T15:02:41.000Z"
+  },
+  {
+   "title": "Seatingchartly：免费在线座位表，婚礼桌位和教室座位都能排",
+   "url": "https://www.v2ex.com/t/1268615",
+   "source": "V2EX",
+   "date": "2026-12-29T14:56:37.000Z"
+  },
+  {
+   "title": "国家超算中心每天领取3000万token",
+   "url": "https://linux.do/t/topic/3451530",
+   "source": "linux.do",
+   "date": "2026-12-29T14:34:22.000Z"
+  },
+  {
+   "title": "All Passengers Buckle Up's FREE Steam demo reaches new heights, with 325K concurrent players!",
+   "url": "https://gg.deals/freebie/all-passengers-buckle-ups-free-steam-demo-reaches-new-heights-with-325k-concurrent-players/",
+   "source": "GG.deals",
+   "date": "2026-12-29T14:25:00.000Z"
+  },
+  {
+   "title": "Giveaway – Macrorit Disk Scanner 8 Professional Edition: Free License Key | The Smart Disk Bad Sectors Scanning Tool – for Windows",
+   "url": "https://thesoftware.shop/macrorit-disk-scanner-pro-plus-review-download-discount-coupon/",
+   "source": "The Software Shop",
+   "date": "2026-12-29T13:45:52.000Z"
+  },
+  {
+   "title": "[NEW KEY #12] Giveaway – MobiKin Backup Manager for Android: Free 1-year License Code – Full Version for Windows",
+   "url": "https://thesoftware.shop/mobikin-backup-manager-for-android-free-license-key-giveaway/",
+   "source": "The Software Shop",
+   "date": "2026-12-29T13:35:30.000Z"
+  },
+  {
+   "title": "70% Off – MobiKin Backup Manager for Android: Lifetime License | An Easy-to-Use Android Backup Software – for Windows, macOS",
+   "url": "https://thesoftware.shop/mobikin-backup-manager-for-android-review-download-giveaway/",
+   "source": "The Software Shop",
+   "date": "2026-12-29T13:35:04.000Z"
+  },
+  {
+   "title": "[未验证]一些GPT Business(Team) 用户可领的Credit",
+   "url": "https://linux.do/t/topic/3450980",
+   "source": "linux.do",
+   "date": "2026-12-29T12:25:01.000Z"
+  },
+  {
+   "title": "Free Spider-Man Brand New Day PSN Avatars w/code (available to all members)",
+   "url": "https://www.hotukdeals.com/deals/free-spider-man-brand-new-day-psn-avatars-5076774",
+   "source": "HotUKDeals",
+   "date": "2026-12-29T11:12:41.000Z"
+  },
+  {
+   "title": "This brutal side-scrolling beat 'em up is now FREE to keep on IndieGala!",
+   "url": "https://gg.deals/freebie/this-brutal-side-scrolling-beat-em-up-is-now-free-to-keep-on-indiegala/",
+   "source": "GG.deals",
+   "date": "2026-12-29T11:09:44.000Z"
+  },
+  {
+   "title": "The Survivalists (Epic Games) Giveaway",
+   "url": "https://www.gamerpower.com/the-survivalists-epic-games-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-29T11:06:57.000Z",
+   "end": "2026-12-30T23:59:00.000Z"
+  },
+  {
+   "title": "用推荐码免费领取claude5000积分，实测可以多账号领取（无aff）",
+   "url": "https://linux.do/t/topic/3450249",
+   "source": "linux.do",
+   "date": "2026-12-29T09:29:34.000Z"
+  },
+  {
+   "title": "Gamesplanet's weekly sale offers up to 90% off Ubisoft games & more",
+   "url": "https://gg.deals/deal/gamesplanets-weekly-sale-offers-up-to-90-off-ubisoft-games-more/",
+   "source": "GG.deals",
+   "date": "2026-12-29T09:15:00.000Z"
+  },
+  {
+   "title": "SplashID Pro lifetime subscription (33% discount)",
+   "url": "https://sharewareonsale.com/s/splashid-pro-lifetime-subscription-80-discount",
+   "source": "SharewareOnSale",
+   "date": "2026-12-29T08:00:33.000Z"
+  },
+  {
+   "title": "Genie Timeline Pro 10 Backup Software lifetime subscription [5-Devices] (66% discount)",
+   "url": "https://sharewareonsale.com/s/genie-timeline-pro-10-backup-software-lifetime-subscription-49-discount",
+   "source": "SharewareOnSale",
+   "date": "2026-12-29T08:00:22.000Z"
+  },
+  {
+   "title": "TexTalky AI Text-to-Speech Converter lifetime subscription Deal (93% discount)",
+   "url": "https://sharewareonsale.com/s/textalky-ai-text-to-speech-lifetime-subscription-93-discount",
+   "source": "SharewareOnSale",
+   "date": "2026-12-29T08:00:16.000Z"
+  },
+  {
+   "title": "The Complete Introduction to Software Engineering Bundle (88% discount)",
+   "url": "https://sharewareonsale.com/s/the-complete-introduction-to-software-engineering-bundle-95-discount",
+   "source": "SharewareOnSale",
+   "date": "2026-12-29T08:00:07.000Z"
+  },
+  {
+   "title": "MobiKin Backup Manager for Android 3.0.15",
+   "url": "https://www.giveawayoftheday.com/mobikin-backup-manager-for-android-3-0-15/",
+   "source": "Giveaway of the Day",
+   "date": "2026-12-29T08:00:00.000Z"
+  },
   {
    "title": "以下中奖名单 最晚领取1-1 23.59",
    "url": "https://www.nodeseek.com/post-1165667-1",
@@ -945,12 +1119,6 @@
    "date": "2026-12-24T18:03:31.000Z"
   },
   {
-   "title": "[PC, Epic] Free - Sea of Stars: Sunset Edition @ Epic Games",
-   "url": "https://www.ozbargain.com.au/node/990349",
-   "source": "OzBargain",
-   "date": "2026-12-24T15:19:24.000Z"
-  },
-  {
    "title": "Dedicated Servers from $44.99/mo (Dallas, Amsterdam, Chicago) - 10% Off First Month - Promo: LET10",
    "url": "https://lowendtalk.com/discussion/225499/dedicated-servers-from-44-99-mo-dallas-amsterdam-chicago-10-off-first-month-promo-let10",
    "source": "LowEndTalk",
@@ -1133,54 +1301,6 @@
    "url": "https://revesery.com/@alex/how-to-claim-free-grab-transport-vouchers-in-dana-mxzb5ag4",
    "source": "Revesery",
    "date": "2026-12-22T23:01:05.908Z"
-  },
-  {
-   "title": "Dungeon Clawler is FREE on Epic Games Store",
-   "url": "https://www.indiegamebundles.com/dungeon-clawler-is-free-on-epic-games-store/",
-   "source": "IndieGameBundles",
-   "date": "2026-12-22T16:17:55.000Z"
-  },
-  {
-   "title": "Christmas Sale | $11.11 VPS | 10 x $10 giveaway | Double RAM, Bandwidth | Discount Coupons!",
-   "url": "https://lowendtalk.com/discussion/225379/christmas-sale-11-11-vps-10-x-10-giveaway-double-ram-bandwidth-discount-coupons",
-   "source": "LowEndTalk",
-   "date": "2026-12-22T14:54:59.000Z"
-  },
-  {
-   "title": "[Xmas/NY] SMTPDog Transactional Email: 20% OFF + 1,500 Bonus | 1,000 Domains, SMTP/API | From $3.99",
-   "url": "https://lowendtalk.com/discussion/225377/xmas-ny-smtpdog-transactional-email-20-off-1-500-bonus-1-000-domains-smtp-api-from-3-99",
-   "source": "LowEndTalk",
-   "date": "2026-12-22T14:23:34.000Z"
-  },
-  {
-   "title": "Godlike.host | KVM VPS from $2 | EPYC 75F3 & Ryzen 9950X3D | 50% off",
-   "url": "https://lowendtalk.com/discussion/225376/godlike-host-kvm-vps-from-2-epyc-75f3-ryzen-9950x3d-50-off",
-   "source": "LowEndTalk",
-   "date": "2026-12-22T13:39:09.000Z"
-  },
-  {
-   "title": "Amazon Prime Members Can Claim 8 Free PC Games on Luna, and Two Expire December 23",
-   "url": "https://www.ghacks.net/2026/12/22/amazon-prime-free-pc-games-luna-december/",
-   "source": "gHacks",
-   "date": "2026-12-22T12:53:28.000Z"
-  },
-  {
-   "title": "Host Mayo | KVM VPS USA & NL | 1Gbit Unmetered or 10Gbps | 20% Off Recurring | From $4/mo",
-   "url": "https://lowendtalk.com/discussion/225359/host-mayo-kvm-vps-usa-nl-1gbit-unmetered-or-10gbps-20-off-recurring-from-4-mo",
-   "source": "LowEndTalk",
-   "date": "2026-12-22T11:46:39.000Z"
-  },
-  {
-   "title": "Christmas 2026 Giveaway Party",
-   "url": "https://www.giveawayoftheday.com/christmas-2026-giveaway-party/",
-   "source": "Giveaway of the Day",
-   "date": "2026-12-22T08:00:00.000Z"
-  },
-  {
-   "title": "UnHackMe 19.0",
-   "url": "https://www.giveawayoftheday.com/unhackme-19-0/",
-   "source": "Giveaway of the Day",
-   "date": "2026-12-22T08:00:00.000Z"
   },
   {
    "title": "How to claim a free 16gb Lightning AI cloud PC",
@@ -1373,12 +1493,6 @@
    "url": "https://revesery.com/@alex/how-to-claim-100-cashback-with-seabank-qris-mx4l8z5j",
    "source": "Revesery",
    "date": "2026-12-01T11:03:02.611Z"
-  },
-  {
-   "title": "How to get 3 months of Gemini Pro for free",
-   "url": "https://revesery.com/@alex/how-to-get-3-months-of-gemini-pro-for-free-mx1qbam6",
-   "source": "Revesery",
-   "date": "2026-11-29T11:01:30.321Z"
   }
  ]
 }
