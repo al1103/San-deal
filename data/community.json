@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:16:12.582Z",
+ "updated": "2026-12-31T02:45:19.938Z",
  "status": {
   "OzBargain": 30,
   "The Software Shop": 15,
@@ -13,8 +13,8 @@
   "gHacks": 3,
   "NodeSeek": 0,
   "Appinn": 2,
-  "linux.do": "lỗi",
-  "V2EX": 2,
+  "linux.do": 4,
+  "V2EX": 1,
   "Hacker News": 0,
   "GamerPower": 9,
   "GG.deals": 7,
@@ -61,6 +61,38 @@
  ],
  "items": [
   {
+   "title": "家人不幸在电信营业厅内滑倒摔伤住院，要求电信赔偿终身免费 2000 兆宽带过分吧。",
+   "url": "https://www.v2ex.com/t/1268960",
+   "source": "V2EX",
+   "date": "2026-12-31T02:10:22.000Z"
+  },
+  {
+   "title": "One Free Article a Week - News Weekly",
+   "url": "https://www.ozbargain.com.au/node/991198",
+   "source": "OzBargain",
+   "date": "2026-12-31T02:07:53.000Z",
+   "link": "https://newsweekly.com.au/nw-freebie-sign-up-form/"
+  },
+  {
+   "title": "workbuddy中三个Flash模型限免了，速蹬！",
+   "url": "https://linux.do/t/topic/3458269",
+   "source": "linux.do",
+   "date": "2026-12-31T02:05:09.000Z"
+  },
+  {
+   "title": "Stream The 2027 Vienna Philharmonic New Year's Concert for Free @ Medici.tv (Free Account Required)",
+   "url": "https://www.ozbargain.com.au/node/991196",
+   "source": "OzBargain",
+   "date": "2026-12-31T01:58:50.000Z",
+   "link": "https://www.medici.tv/en/concerts/2027-vienna-philharmonic-new-years-concert-tugan-sokhiev"
+  },
+  {
+   "title": "库迪新品免费喝",
+   "url": "https://linux.do/t/topic/3458145",
+   "source": "linux.do",
+   "date": "2026-12-31T01:48:58.000Z"
+  },
+  {
    "title": "[限免 48h] 刚过备案上架国区：慢一格 BestStill 终身买断 ¥88 → ¥0（离线视频挑帧 + 杂志排版）",
    "url": "https://www.v2ex.com/t/1268928",
    "source": "V2EX",
@@ -71,6 +103,12 @@
    "url": "https://www.v2ex.com/t/1268921",
    "source": "V2EX",
    "date": "2026-12-31T00:21:06.000Z"
+  },
+  {
+   "title": "喜加一｜EPIC 圣诞限免（12.31）:「蟹蟹寻宝奇遇」",
+   "url": "https://linux.do/t/topic/3457832",
+   "source": "linux.do",
+   "date": "2026-12-30T23:02:05.000Z"
   },
   {
    "title": "Tactical Breach Wizards returns to its best-ever price on Steam! Grab the acclaimed strategy game at 50% off",
@@ -103,6 +141,12 @@
    "date": "2026-12-30T17:24:38.000Z"
   },
   {
+   "title": "EPIC喜+1 | 假日特卖第15款免费领取《蟹蟹寻宝奇遇》【仅24小时】【截止至1月1日0点】",
+   "url": "https://linux.do/t/topic/3457581",
+   "source": "linux.do",
+   "date": "2026-12-30T17:13:16.000Z"
+  },
+  {
    "title": "FREE Evoland 2 Steam key drop is now live on Lenovo Gaming",
    "url": "https://gg.deals/freebie/free-evoland-2-steam-key-drop-is-now-live-on-lenovo-gaming/",
    "source": "GG.deals",
@@ -124,7 +168,8 @@
    "title": "FriendsHouse - mình làm Web và bot Telegram chia sẻ Netflix miễn phí, nhờ các thím góp ý",
    "url": "https://voz.vn/t/friendshouse-minh-lam-web-va-bot-telegram-chia-se-netflix-mien-phi-nho-cac-thim-gop-y.1295271/",
    "source": "Voz Phần mềm",
-   "date": "2026-12-30T16:30:08.000Z"
+   "date": "2026-12-30T16:30:08.000Z",
+   "link": "https://friendshouse.io.vn/"
   },
   {
    "title": "Another Crab’s Treasure is FREE on Epic Games Store",
@@ -136,7 +181,8 @@
    "title": "Another Crab's Treasure (PC) - Free to Keep",
    "url": "https://www.hotukdeals.com/deals/another-crabs-treasure-pc-free-to-keep-epic-5077749",
    "source": "HotUKDeals",
-   "date": "2026-12-30T16:00:00.000Z"
+   "date": "2026-12-30T16:00:00.000Z",
+   "link": "https://store.epicgames.com/en-US/p/another-crabs-treasure-643c46"
   },
   {
    "title": "Free Barista-Made Drink for New App Users - With Code - No Min Spend - Dine-in or Takeaway",
@@ -148,7 +194,8 @@
    "title": "[PC, Epic] Free - Another Crab's Treasure @ Epic Games",
    "url": "https://www.ozbargain.com.au/node/991161",
    "source": "OzBargain",
-   "date": "2026-12-30T15:04:06.000Z"
+   "date": "2026-12-30T15:04:06.000Z",
+   "link": "https://store.epicgames.com/p/another-crabs-treasure-643c46"
   },
   {
    "title": "Anna's Quest is FREE to keep on GOG for a limited time!",
@@ -160,7 +207,8 @@
    "title": "[PC] Free - Anna's Quest @ GOG",
    "url": "https://www.ozbargain.com.au/node/991158",
    "source": "OzBargain",
-   "date": "2026-12-30T14:07:55.000Z"
+   "date": "2026-12-30T14:07:55.000Z",
+   "link": "https://www.gog.com/en/game/annas_quest"
   },
   {
    "title": "[GOG/PC] Anna's Quest - Free To Keep",
@@ -184,7 +232,8 @@
    "title": "[iOS] Free Lifetime Unlock: Squeeze Photo & Video Compressor (Was $49.99) @ Apple App Store",
    "url": "https://www.ozbargain.com.au/node/991154",
    "source": "OzBargain",
-   "date": "2026-12-30T13:06:03.000Z"
+   "date": "2026-12-30T13:06:03.000Z",
+   "link": "https://apps.apple.com/au/app/id6761681524"
   },
   {
    "title": "magpie 供应商目前一直用WorkBuddy ，还有什么免费供应商可以薅的Token",
@@ -196,7 +245,8 @@
    "title": "[iOS] Decadio: Guess the Song (Party Game) - Free Lifetime Unlock of All 64 Decks (Was $19.99) @ Apple App Store",
    "url": "https://www.ozbargain.com.au/node/991150",
    "source": "OzBargain",
-   "date": "2026-12-30T12:45:36.000Z"
+   "date": "2026-12-30T12:45:36.000Z",
+   "link": "https://apps.apple.com/au/app/decadio-guess-the-song/id6761669807"
   },
   {
    "title": "做了一套全自动维护、持续自我更新的边缘 HTML5 游戏平台 Bloop：71 款精品（23 款已自动迭代至百关），Cloudflare 免费栈月成本 $0",
@@ -208,7 +258,8 @@
    "title": "Steamletter Sends Alerts When Steam, Epic Games Store or GOG Games Become Free to Keep",
    "url": "https://www.ghacks.net/2026/12/30/steamletter-free-game-alerts-android/",
    "source": "gHacks",
-   "date": "2026-12-30T12:24:20.000Z"
+   "date": "2026-12-30T12:24:20.000Z",
+   "link": "https://play.google.com/store/apps/details?id=com.hedihadi.steamletter"
   },
   {
    "title": "Fanatical's Winter Sale 2026 brings Warner Bros. games at up to 90% off",
@@ -227,7 +278,8 @@
    "url": "https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway",
    "source": "GamerPower",
    "date": "2026-12-30T11:04:30.000Z",
-   "end": "2026-12-31T23:59:00.000Z"
+   "end": "2026-12-31T23:59:00.000Z",
+   "link": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway"
   },
   {
    "title": "How to get a free cv domain for a year",
@@ -300,7 +352,8 @@
    "url": "https://www.gamerpower.com/annas-quest-gog-giveaway",
    "source": "GamerPower",
    "date": "2026-12-30T09:12:17.000Z",
-   "end": "2027-01-02T23:59:00.000Z"
+   "end": "2027-01-02T23:59:00.000Z",
+   "link": "https://www.gamerpower.com/open/annas-quest-gog-giveaway"
   },
   {
    "title": "Giveaway – freeTunes 5: Free License Key | Universal Audio Converter and Streaming Music Recorder – for Windows",
@@ -360,7 +413,8 @@
    "title": "Deep Drift Signal Below - PC Steam - Free to Keep",
    "url": "https://www.hotukdeals.com/deals/deep-drift-signal-below-pc-steam-free-to-keep-5077361",
    "source": "HotUKDeals",
-   "date": "2026-12-30T07:49:27.000Z"
+   "date": "2026-12-30T07:49:27.000Z",
+   "link": "https://store.steampowered.com/app/5185880/Deep_Drift_Signal_Below_Marine_Eco_Package_1/"
   },
   {
    "title": "Free £5 Boots E-Gift Card - Selected EE One Up Customers Only",
@@ -378,19 +432,22 @@
    "title": "[iOS] Free: Cookie Keep Tower Defense Full Game (Was $4.99) @ Apple App Store",
    "url": "https://www.ozbargain.com.au/node/991116",
    "source": "OzBargain",
-   "date": "2026-12-30T07:17:13.000Z"
+   "date": "2026-12-30T07:17:13.000Z",
+   "link": "https://apps.apple.com/au/app/id6826952718"
   },
   {
    "title": "[iOS] Free NonTox Plus Plan: Healthier Swap Cosmetics Scanner (Normally Part of the $9.99/Month Plan) @ Apple App Store",
    "url": "https://www.ozbargain.com.au/node/991115",
    "source": "OzBargain",
-   "date": "2026-12-30T07:06:18.000Z"
+   "date": "2026-12-30T07:06:18.000Z",
+   "link": "https://apps.apple.com/au/app/id6840187419"
   },
   {
    "title": "Free Energy Drink Sample Delivered (Limit 1 Per Customer) @ Gamersupps",
    "url": "https://www.ozbargain.com.au/node/991072",
    "source": "OzBargain",
-   "date": "2026-12-30T01:31:11.000Z"
+   "date": "2026-12-30T01:31:11.000Z",
+   "link": "https://gamersupps.gg/collections/samples/products/free-trial-sample-packs"
   },
   {
    "title": "用手机号注册免费得130元额度，模型随便选。",
@@ -432,7 +489,8 @@
    "title": "Free Big Finish Doctor Who Short Trips Audiobook",
    "url": "https://www.hotukdeals.com/deals/free-big-finish-doctor-who-short-trips-audiobook-5077028",
    "source": "HotUKDeals",
-   "date": "2026-12-29T17:54:09.000Z"
+   "date": "2026-12-29T17:54:09.000Z",
+   "link": "https://www.bigfinish.com/ranges/v/doctor-who-short-trips"
   },
   {
    "title": "EPIC喜+1 | 假日特卖第14款免费领取《岛屿生存者》【仅24小时】【截止至12月31日0点】",
@@ -462,7 +520,8 @@
    "title": "[PC, Epic] Free - The Survivalists @ Epic Games",
    "url": "https://www.ozbargain.com.au/node/991046",
    "source": "OzBargain",
-   "date": "2026-12-29T15:02:41.000Z"
+   "date": "2026-12-29T15:02:41.000Z",
+   "link": "https://store.epicgames.com/p/the-survivalists-a43bfc"
   },
   {
    "title": "Seatingchartly：免费在线座位表，婚礼桌位和教室座位都能排",
@@ -607,7 +666,8 @@
    "title": "[iOS] PhotoWoven: Personal Lifetime Free (Was $14.99) - One Photo Timeline for iPhone, NAS and Cloud @ Apple App Store",
    "url": "https://www.ozbargain.com.au/node/991009",
    "source": "OzBargain",
-   "date": "2026-12-29T05:34:25.000Z"
+   "date": "2026-12-29T05:34:25.000Z",
+   "link": "https://apps.apple.com/us/app/photowoven-nas-photo-gallery/id6832548855"
   },
   {
    "title": "免费美国短信号码7个月",
@@ -625,7 +685,8 @@
    "title": "[iOS] SignalNZB Pro Usenet Downloader – 12 Months Free for 500 New Subscribers (No Auto-Renewal) @ Apple App Store",
    "url": "https://www.ozbargain.com.au/node/991002",
    "source": "OzBargain",
-   "date": "2026-12-29T04:54:55.000Z"
+   "date": "2026-12-29T04:54:55.000Z",
+   "link": "https://apps.apple.com/redeem?code=OZBARGAIN500&ctx=offercodes&id=6845446127"
   },
   {
    "title": "Giveaway – Cryptbox 2026: Free Full Version | Lifetime License – for Windows",
@@ -757,7 +818,8 @@
    "title": "Free SAP Certified Joule Studio Developer (C_JSD) AI Agent Development Certification Exam Voucher @ SAP Learning",
    "url": "https://www.ozbargain.com.au/node/990936",
    "source": "OzBargain",
-   "date": "2026-12-28T16:41:47.000Z"
+   "date": "2026-12-28T16:41:47.000Z",
+   "link": "https://learning.sap.com/joule-studio-certification"
   },
   {
    "title": "Free 1 Month ChatGPT Business [Standard Seat] - With Code",
@@ -793,7 +855,8 @@
    "title": "[PC, Epic] Free - Alien: Isolation @ Epic Games",
    "url": "https://www.ozbargain.com.au/node/990933",
    "source": "OzBargain",
-   "date": "2026-12-28T15:02:27.000Z"
+   "date": "2026-12-28T15:02:27.000Z",
+   "link": "https://store.epicgames.com/p/alien-isolation"
   },
   {
    "title": "2026 Giveaway #6 – Coolmuster GIF Animator: Free 1-year License Key | Animated GIF Creator – for Windows",
@@ -853,7 +916,8 @@
    "title": "Free 90-Day cPanel Web Hosting Trial (2GB, Sydney Server, No Card Required) @ ForgeSite",
    "url": "https://www.ozbargain.com.au/node/990932",
    "source": "OzBargain",
-   "date": "2026-12-28T13:19:50.000Z"
+   "date": "2026-12-28T13:19:50.000Z",
+   "link": "https://forgesite.net/free-cpanel-hosting-australia/"
   },
   {
    "title": "Five itch.io games are FREE to claim right now!",
@@ -968,7 +1032,8 @@
    "title": "[PC, Epic] Free - Two Skateboards Driving Simulator @ Epic Games",
    "url": "https://www.ozbargain.com.au/node/990864",
    "source": "OzBargain",
-   "date": "2026-12-28T04:38:25.000Z"
+   "date": "2026-12-28T04:38:25.000Z",
+   "link": "https://store.epicgames.com/p/two-skateboards-driving-simulator-c0ea1f"
   },
   {
    "title": "赛博领鸡蛋：Epic 免费送《纪念碑谷 3》，仅限 24 小时",
@@ -986,7 +1051,8 @@
    "title": "Free Printable Family Escape Room PDF @ Tidy Plan Sheets via Payhip",
    "url": "https://www.ozbargain.com.au/node/990826",
    "source": "OzBargain",
-   "date": "2026-12-27T23:02:27.000Z"
+   "date": "2026-12-27T23:02:27.000Z",
+   "link": "https://payhip.com/b/ZqI51"
   },
   {
    "title": "How to get 300 free credits on Sumus",
@@ -1023,7 +1089,8 @@
    "url": "https://www.gamerpower.com/two-skateboards-driving-simulator-epic-games-giveaway",
    "source": "GamerPower",
    "date": "2026-12-27T18:24:52.000Z",
-   "end": "2027-01-10T23:59:00.000Z"
+   "end": "2027-01-10T23:59:00.000Z",
+   "link": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway"
   },
   {
    "title": "Monument Valley 3 Is FREE on Epic Games Store for 24 Hours!",
@@ -1047,7 +1114,8 @@
    "title": "[PC, Epic] Free - Monument Valley 3 @ Epic Games",
    "url": "https://www.ozbargain.com.au/node/990810",
    "source": "OzBargain",
-   "date": "2026-12-27T15:23:17.000Z"
+   "date": "2026-12-27T15:23:17.000Z",
+   "link": "https://store.epicgames.com/p/monument-valley-3-e8f642"
   },
   {
    "title": "Defense Zone HD / 2 HD / 3 Ultra HD - Android Game App",
@@ -1065,7 +1133,8 @@
    "title": "[Android, WearOS] DADAM45: Graphic Watch Face Free / 5 Discounted Watch Faces $0.15-$0.17 Each @ Google Play",
    "url": "https://www.ozbargain.com.au/node/990783",
    "source": "OzBargain",
-   "date": "2026-12-27T09:24:34.000Z"
+   "date": "2026-12-27T09:24:34.000Z",
+   "link": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dadam45"
   },
   {
    "title": "Password Boss Premium lifetime subscription [5 Devices] (66% discount)",
@@ -1119,7 +1188,8 @@
    "title": "[Android, iOS] Free: Dungeon Landlord: Roguelike (Was $5.99) @ Google Play & Apple App Store",
    "url": "https://www.ozbargain.com.au/node/990714",
    "source": "OzBargain",
-   "date": "2026-12-26T23:15:23.000Z"
+   "date": "2026-12-26T23:15:23.000Z",
+   "link": "https://kheob.github.io/dungeon-landlord/"
   },
   {
    "title": "How to claim a free runs ondev subdomain",
@@ -1161,7 +1231,8 @@
    "title": "[PC, Epic] Free - UNBEATABLE @ Epic Games",
    "url": "https://www.ozbargain.com.au/node/990699",
    "source": "OzBargain",
-   "date": "2026-12-26T15:22:56.000Z"
+   "date": "2026-12-26T15:22:56.000Z",
+   "link": "https://store.epicgames.com/p/unbeatable-e0ea49"
   },
   {
    "title": "Nordic Sweater Watch Face (70% discount)",
@@ -1176,22 +1247,10 @@
    "date": "2026-12-26T11:31:04.000Z"
   },
   {
-   "title": "[PC, Epic] Together After Dark Free @ Epic Games Store",
-   "url": "https://www.ozbargain.com.au/node/990679",
-   "source": "OzBargain",
-   "date": "2026-12-26T11:30:01.000Z"
-  },
-  {
    "title": "New FREE games this weekend (December 26-27, 2026): your comprehensive roundup",
    "url": "https://gg.deals/freebie/new-free-games-this-weekend-december-26-27-2026-your-comprehensive-roundup/",
    "source": "GG.deals",
    "date": "2026-12-26T09:45:00.000Z"
-  },
-  {
-   "title": "Free Hungry Jack's Cheeseburger (In-Store or via Drive-Thru) or with $1 Minimum Spend Online (NBL27 Round 14) @Hungry Jack's App",
-   "url": "https://www.ozbargain.com.au/node/990660",
-   "source": "OzBargain",
-   "date": "2026-12-26T08:52:26.000Z"
   },
   {
    "title": "HT Parental Controls 26.10.28",
@@ -1246,7 +1305,8 @@
    "url": "https://www.gamerpower.com/together-after-dark-epic-games-giveaway",
    "source": "GamerPower",
    "date": "2026-12-25T21:16:39.000Z",
-   "end": "2027-01-02T23:59:00.000Z"
+   "end": "2027-01-02T23:59:00.000Z",
+   "link": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway"
   },
   {
    "title": "INET.WS – KVM VPS | 14 locations USA/CA/EU | from $3/mo | 25% off 3 months | Paris NEW",
@@ -1314,27 +1374,31 @@
    "url": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
    "source": "GamerPower",
    "date": "2026-12-25T09:37:18.000Z",
-   "end": "2027-01-01T23:59:00.000Z"
+   "end": "2027-01-01T23:59:00.000Z",
+   "link": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway"
   },
   {
    "title": "Labyrinthine Dreams (Itch.io) Giveaway",
    "url": "https://www.gamerpower.com/labyrinthine-dreams-itch-io-giveaway",
    "source": "GamerPower",
    "date": "2026-12-25T09:37:18.000Z",
-   "end": "2027-01-05T23:59:00.000Z"
+   "end": "2027-01-05T23:59:00.000Z",
+   "link": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway"
   },
   {
    "title": "What Happened to Squad 7 (Itch.io) Giveaway",
    "url": "https://www.gamerpower.com/what-happened-to-squad-7-itch-io-giveaway",
    "source": "GamerPower",
    "date": "2026-12-25T08:37:00.000Z",
-   "end": "2027-01-05T23:59:00.000Z"
+   "end": "2027-01-05T23:59:00.000Z",
+   "link": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway"
   },
   {
    "title": "Exit Limbo: Opening (IndieGala) Giveaway",
    "url": "https://www.gamerpower.com/exit-limbo-opening-pc",
    "source": "GamerPower",
-   "date": "2026-12-25T08:36:43.000Z"
+   "date": "2026-12-25T08:36:43.000Z",
+   "link": "https://www.gamerpower.com/open/exit-limbo-opening-pc"
   },
   {
    "title": "Christmas Elf 3.6",
@@ -1401,7 +1465,8 @@
    "url": "https://www.gamerpower.com/calico-mobile-giveaway",
    "source": "GamerPower",
    "date": "2026-12-24T11:13:22.000Z",
-   "end": "2026-12-31T23:59:00.000Z"
+   "end": "2026-12-31T23:59:00.000Z",
+   "link": "https://www.gamerpower.com/open/calico-mobile-giveaway"
   },
   {
    "title": "SnippyText 1.0.44",
