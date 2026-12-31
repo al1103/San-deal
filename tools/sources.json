@@ -1,10 +1,10 @@
 [
  {"ten":"OzBargain","url":"https://www.ozbargain.com.au/freebies/feed","lay":"het","mac":"free","vung":"Úc"},
- {"ten":"The Software Shop","url":"https://thesoftware.shop/feed/","lay":"het","g":"work"},
- {"ten":"Keyslo","url":"https://keyslo.com/feed/","lay":"het","g":"work"},
+ {"ten":"The Software Shop","url":"https://thesoftware.shop/feed/","lay":"het","g":"work","link":"tn"},
+ {"ten":"Keyslo","url":"https://keyslo.com/feed/","lay":"het","g":"work","link":"tn","cho":10},
  {"ten":"SharewareOnSale","url":"https://sharewareonsale.com/feed","lay":"het","g":"work"},
- {"ten":"Giveaway of the Day","url":"https://feeds.feedburner.com/giveawayoftheday/feed","lay":"het","g":"work","mac":"gift","han":24},
- {"ten":"HotUKDeals","url":"https://www.hotukdeals.com/rss/tag/freebies","lay":"het","bo":"kindle|waitrose|tesco|asda|sainsbury|aldi|lidl|greggs|wristband|electricity|parsnip|bet builder|casino","mac":"free","vung":"Anh"},
+ {"ten":"Giveaway of the Day","url":"https://feeds.feedburner.com/giveawayoftheday/feed","lay":"het","g":"work","mac":"gift","han":24,"link":"tn","doc":0},
+ {"ten":"HotUKDeals","url":"https://www.hotukdeals.com/rss/tag/freebies","lay":"het","bo":"kindle|waitrose|tesco|asda|sainsbury|aldi|lidl|greggs|wristband|electricity|parsnip|bet builder|casino","mac":"free","vung":"Anh","link":"khong"},
  {"ten":"IndieGameBundles","url":"https://www.indiegamebundles.com/feed/","lay":"loc","g":"game"},
  {"ten":"LowEndTalk","url":"https://lowendtalk.com/categories/offers/feed.rss","lay":"loc","g":"dev","the":"giam"},
  {"ten":"LowEndBox","url":"https://lowendbox.com/feed/","lay":"loc","g":"dev","the":"giam"},
@@ -12,12 +12,12 @@
  {"ten":"NodeSeek","url":"https://rss.nodeseek.com/","lay":"loc","g":"dev","the":"so"},
  {"ten":"Appinn","url":"https://www.appinn.com/feed/","lay":"loc"},
  {"ten":"linux.do","url":"https://linux.do/c/welfare/36.rss","lay":"loc","bo":"升杯|麦当劳|话费|充送","the":"so"},
- {"ten":"V2EX","url":"https://www.v2ex.com/api/topics/latest.json","kieu":"v2ex","lay":"loc","bo":"求.*推荐","the":"so"},
+ {"ten":"V2EX","url":"https://www.v2ex.com/api/topics/latest.json","kieu":"v2ex","lay":"loc","bo":"求.*推荐","the":"so","link":"mot"},
  {"ten":"Hacker News","url":"https://hn.algolia.com/api/v1/search_by_date?tags=story&query=free%20credits","kieu":"hn","lay":"loc","the":"so"},
  {"ten":"GamerPower","url":"https://www.gamerpower.com/api/giveaways?type=game&sort-by=date","kieu":"gamerpower","lay":"het","g":"game","mac":"gift"},
- {"ten":"GG.deals","url":"https://gg.deals/us/news/feed/","lay":"loc","g":"game"},
+ {"ten":"GG.deals","url":"https://gg.deals/us/news/feed/","lay":"loc","g":"game","link":"khong"},
  {"ten":"Voz Phần mềm","url":"https://voz.vn/f/phan-mem.13/index.rss","lay":"loc","g":"work","the":"so"},
  {"ten":"Voz App di động","url":"https://voz.vn/f/app-di-dong.21/index.rss","lay":"loc","g":"work","the":"so"},
  {"ten":"Voz AI","url":"https://voz.vn/f/ai.42/index.rss","lay":"loc","bo":"khảo sát","g":"ai","the":"so"},
- {"ten":"Revesery","url":"https://revesery.com/sitemap.xml","kieu":"sitemap","lay":"loc","them":"\\bclaim\\b|cashback|promo|invite code","bo":"^hi im |refund trick|multiple .*accounts|leaked|stolen|shared account","ngay":30,"max":60,"g":"oth","the":"nhan"}
+ {"ten":"Revesery","url":"https://revesery.com/sitemap.xml","kieu":"sitemap","lay":"loc","them":"\\bclaim\\b|cashback|promo|invite code","bo":"^hi im |refund trick|multiple .*accounts|leaked|stolen|shared account","ngay":30,"max":60,"g":"oth","the":"nhan","link":"mot"}
 ]
