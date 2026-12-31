@@ -1,30 +1,31 @@
 {
- "updated": "2026-12-30T13:05:54.223Z",
+ "updated": "2026-12-31T01:16:12.582Z",
  "status": {
   "OzBargain": 30,
   "The Software Shop": 15,
-  "Keyslo": 10,
+  "Keyslo": 9,
   "SharewareOnSale": 20,
   "Giveaway of the Day": 7,
   "HotUKDeals": 14,
-  "IndieGameBundles": 8,
-  "LowEndTalk": 12,
+  "IndieGameBundles": 9,
+  "LowEndTalk": 11,
   "LowEndBox": 0,
   "gHacks": 3,
-  "NodeSeek": 1,
+  "NodeSeek": 0,
   "Appinn": 2,
-  "linux.do": 6,
+  "linux.do": "lỗi",
   "V2EX": 2,
   "Hacker News": 0,
-  "GamerPower": 11,
-  "GG.deals": 6,
-  "Voz Phần mềm": 1,
-  "Voz App di động": 5,
+  "GamerPower": 9,
+  "GG.deals": 7,
+  "Voz Phần mềm": 2,
+  "Voz App di động": 4,
   "Voz AI": 1,
   "Revesery": 54
  },
  "active": [
-  "The Survivalists (Epic Games) Giveaway",
+  "Another Crab's Treasure (Epic Games) Giveaway",
+  "Anna's Quest (GOG) Giveaway",
   "Two Skateboards Driving Simulator (Epic Games) Giveaway",
   "Together After Dark (Epic Games) Giveaway",
   "Hotdog Killer (Itch.io) Giveaway",
@@ -53,13 +54,138 @@
   "Last Room (IndieGala) Giveaway",
   "Best Plumber (IndieGala) Giveaway",
   "Battle Ram (IndieGala) Giveaway",
-  "Dwarven Realms (Steam) Key Giveaway",
   "Sleep Demon (Itchio) Giveaway",
   "GigaBash (Stove) Giveaway",
   "Sharknado VR (Rift) Giveaway",
   "Dual Chroma: Academy Carols (itch.io) Giveaway"
  ],
  "items": [
+  {
+   "title": "[限免 48h] 刚过备案上架国区：慢一格 BestStill 终身买断 ¥88 → ¥0（离线视频挑帧 + 杂志排版）",
+   "url": "https://www.v2ex.com/t/1268928",
+   "source": "V2EX",
+   "date": "2026-12-31T00:52:39.000Z"
+  },
+  {
+   "title": "什么值得看（smzdk）更新了：150+外媒早晚报、跨天事件时间线，顺便开了免费 RSS/TG [送码]",
+   "url": "https://www.v2ex.com/t/1268921",
+   "source": "V2EX",
+   "date": "2026-12-31T00:21:06.000Z"
+  },
+  {
+   "title": "Tactical Breach Wizards returns to its best-ever price on Steam! Grab the acclaimed strategy game at 50% off",
+   "url": "https://gg.deals/deal/tactical-breach-wizards-returns-to-its-best-ever-price-on-steam-grab-the-acclaimed-strategy-game-at-50-off/",
+   "source": "GG.deals",
+   "date": "2026-12-30T20:30:00.000Z"
+  },
+  {
+   "title": "[iOS] $0 Lifetime Unlocks: Wantless (No Spend Tracker, Was $34.99), Sevro (Was $39.99), Booth 77 (Was $4.99) @ Apple App Store",
+   "url": "https://www.ozbargain.com.au/node/991164",
+   "source": "OzBargain",
+   "date": "2026-12-30T20:15:40.000Z"
+  },
+  {
+   "title": "Two monster racing games are getting DELISTED TOMORROW: both are 92% off right now!",
+   "url": "https://gg.deals/gaming-news/two-monster-racing-games-are-getting-delisted-tomorrow-both-are-92-off-right-now/",
+   "source": "GG.deals",
+   "date": "2026-12-30T20:01:31.000Z"
+  },
+  {
+   "title": "Free Daffodil Bulbs - Instore Redhill",
+   "url": "https://www.hotukdeals.com/deals/free-daffodil-bulbs-in-store-only-bq-redhill-5077916",
+   "source": "HotUKDeals",
+   "date": "2026-12-30T18:09:18.000Z"
+  },
+  {
+   "title": "Frontier 2 Watch Face (WearOS) App",
+   "url": "https://www.hotukdeals.com/deals/frontier-2-watch-face-wearos-5077893",
+   "source": "HotUKDeals",
+   "date": "2026-12-30T17:24:38.000Z"
+  },
+  {
+   "title": "FREE Evoland 2 Steam key drop is now live on Lenovo Gaming",
+   "url": "https://gg.deals/freebie/free-evoland-2-steam-key-drop-is-now-live-on-lenovo-gaming/",
+   "source": "GG.deals",
+   "date": "2026-12-30T17:00:09.000Z"
+  },
+  {
+   "title": "Evoland 2 (PC, Steam key) free key drop 30 December 5pm",
+   "url": "https://www.hotukdeals.com/deals/evoland-2-pc-steam-key-free-key-drop-30-december-5pm-5071914",
+   "source": "HotUKDeals",
+   "date": "2026-12-30T17:00:01.000Z"
+  },
+  {
+   "title": "Grab a FREE DRM-Free Copy of Anna’s Quest on GOG",
+   "url": "https://www.indiegamebundles.com/grab-a-free-drm-free-copy-of-annas-quest-on-gog/",
+   "source": "IndieGameBundles",
+   "date": "2026-12-30T16:34:40.000Z"
+  },
+  {
+   "title": "FriendsHouse - mình làm Web và bot Telegram chia sẻ Netflix miễn phí, nhờ các thím góp ý",
+   "url": "https://voz.vn/t/friendshouse-minh-lam-web-va-bot-telegram-chia-se-netflix-mien-phi-nho-cac-thim-gop-y.1295271/",
+   "source": "Voz Phần mềm",
+   "date": "2026-12-30T16:30:08.000Z"
+  },
+  {
+   "title": "Another Crab’s Treasure is FREE on Epic Games Store",
+   "url": "https://www.indiegamebundles.com/another-crabs-treasure-is-free-on-epic-games-store/",
+   "source": "IndieGameBundles",
+   "date": "2026-12-30T16:25:47.000Z"
+  },
+  {
+   "title": "Another Crab's Treasure (PC) - Free to Keep",
+   "url": "https://www.hotukdeals.com/deals/another-crabs-treasure-pc-free-to-keep-epic-5077749",
+   "source": "HotUKDeals",
+   "date": "2026-12-30T16:00:00.000Z"
+  },
+  {
+   "title": "Free Barista-Made Drink for New App Users - With Code - No Min Spend - Dine-in or Takeaway",
+   "url": "https://www.hotukdeals.com/deals/free-barista-made-drink-at-coffee1-5077788",
+   "source": "HotUKDeals",
+   "date": "2026-12-30T15:47:29.000Z"
+  },
+  {
+   "title": "[PC, Epic] Free - Another Crab's Treasure @ Epic Games",
+   "url": "https://www.ozbargain.com.au/node/991161",
+   "source": "OzBargain",
+   "date": "2026-12-30T15:04:06.000Z"
+  },
+  {
+   "title": "Anna's Quest is FREE to keep on GOG for a limited time!",
+   "url": "https://gg.deals/freebie/annas-quest-is-free-to-keep-on-gog-for-a-limited-time/",
+   "source": "GG.deals",
+   "date": "2026-12-30T14:36:00.000Z"
+  },
+  {
+   "title": "[PC] Free - Anna's Quest @ GOG",
+   "url": "https://www.ozbargain.com.au/node/991158",
+   "source": "OzBargain",
+   "date": "2026-12-30T14:07:55.000Z"
+  },
+  {
+   "title": "[GOG/PC] Anna's Quest - Free To Keep",
+   "url": "https://www.hotukdeals.com/deals/pc-annas-quest-free-to-keep-5077700",
+   "source": "HotUKDeals",
+   "date": "2026-12-30T14:04:21.000Z"
+  },
+  {
+   "title": "FREE Dave the Diver Godzilla Content Pack is back! Grab it while you can (updated)",
+   "url": "https://gg.deals/freebie/free-dave-the-diver-godzilla-content-pack-is-back/",
+   "source": "GG.deals",
+   "date": "2026-12-30T13:19:49.000Z"
+  },
+  {
+   "title": "Deep Drift Signal Below is currently FREE to keep on Steam, but that's about to change",
+   "url": "https://gg.deals/freebie/deep-drift-signal-below-is-currently-free-to-keep-on-steam-but-thats-about-to-change/",
+   "source": "GG.deals",
+   "date": "2026-12-30T13:14:00.000Z"
+  },
+  {
+   "title": "[iOS] Free Lifetime Unlock: Squeeze Photo & Video Compressor (Was $49.99) @ Apple App Store",
+   "url": "https://www.ozbargain.com.au/node/991154",
+   "source": "OzBargain",
+   "date": "2026-12-30T13:06:03.000Z"
+  },
   {
    "title": "magpie 供应商目前一直用WorkBuddy ，还有什么免费供应商可以薅的Token",
    "url": "https://www.nodeseek.com/post-1169063-1",
@@ -95,6 +221,13 @@
    "url": "https://linux.do/t/topic/3456314",
    "source": "linux.do",
    "date": "2026-12-30T11:25:20.000Z"
+  },
+  {
+   "title": "Another Crab's Treasure (Epic Games) Giveaway",
+   "url": "https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-30T11:04:30.000Z",
+   "end": "2026-12-31T23:59:00.000Z"
   },
   {
    "title": "How to get a free cv domain for a year",
@@ -161,6 +294,13 @@
    "url": "https://thesoftware.shop/asterisk-password-recovery-pro-review-discount-sale/",
    "source": "The Software Shop",
    "date": "2026-12-30T09:16:10.000Z"
+  },
+  {
+   "title": "Anna's Quest (GOG) Giveaway",
+   "url": "https://www.gamerpower.com/annas-quest-gog-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-30T09:12:17.000Z",
+   "end": "2027-01-02T23:59:00.000Z"
   },
   {
    "title": "Giveaway – freeTunes 5: Free License Key | Universal Audio Converter and Streaming Music Recorder – for Windows",
@@ -1066,22 +1206,10 @@
    "date": "2026-12-26T07:26:01.000Z"
   },
   {
-   "title": "Free $0.26 Cashback for Hotel Click at Trivago (1 Transaction Every 7 Days Per Member) @ TopCashback AU",
-   "url": "https://www.ozbargain.com.au/node/990542",
-   "source": "OzBargain",
-   "date": "2026-12-26T01:41:33.000Z"
-  },
-  {
    "title": "[CHRISTMAS SALE] EnderHost | NY KVM VPS | 4GB $29.38/YR | 59.2% OFF Recurring | FREE Offsite Backups",
    "url": "https://lowendtalk.com/discussion/225555/christmas-sale-enderhost-ny-kvm-vps-4gb-29-38-yr-59-2-off-recurring-free-offsite-backups",
    "source": "LowEndTalk",
    "date": "2026-12-25T23:28:20.000Z"
-  },
-  {
-   "title": "[iOS, Android, Web] Momentum Premium: Free Lifetime (50, OOS) or 12 Months (200, OOS) (Usually $49.99/yr) @ Momentum",
-   "url": "https://www.ozbargain.com.au/node/990482",
-   "source": "OzBargain",
-   "date": "2026-12-25T21:56:35.000Z"
   },
   {
    "title": "Giveaway: ASCOMP LeakCheck (Lifetime) – Check Passwords & Detect Data Breaches",
@@ -1168,18 +1296,6 @@
    "url": "https://voz.vn/t/tang-vip-tron-doi-app-hoc-tu-vung-tieng-anh-co-ai-nghe-va-sua-phat-am-anh-em-gop-y-giup-minh.1294994/",
    "source": "Voz App di động",
    "date": "2026-12-25T15:41:35.000Z"
-  },
-  {
-   "title": "[PC, Epic] Free - DEATHLOOP @ Epic Games",
-   "url": "https://www.ozbargain.com.au/node/990462",
-   "source": "OzBargain",
-   "date": "2026-12-25T15:04:21.000Z"
-  },
-  {
-   "title": "[PC] Free - The Dark Eye: Memoria @ GOG",
-   "url": "https://www.ozbargain.com.au/node/990460",
-   "source": "OzBargain",
-   "date": "2026-12-25T14:33:04.000Z"
   },
   {
    "title": "How to claim a free runs ondev subdomain",
@@ -1300,49 +1416,10 @@
    "date": "2026-12-23T23:01:49.233Z"
   },
   {
-   "title": "AskSia AI Study Assistant: 3,000 Free Credits for SAT Practice & Prep",
-   "url": "https://keyslo.com/asksia-ai-study-assistant-3000-free-credits-for-sat-practice-prep/",
-   "source": "Keyslo",
-   "date": "2026-12-23T21:41:27.000Z"
-  },
-  {
    "title": "How to get Claude Max or Pro free trials",
    "url": "https://revesery.com/@revesery/how-to-get-claude-max-or-pro-free-trials-my0hntwd",
    "source": "Revesery",
    "date": "2026-12-23T18:51:42.679Z"
-  },
-  {
-   "title": "NYC Location | Ryzen 9000 NVMe VPS | 50% OFF SALE | 2GB @ $4/mo | 4GB @ $8/mo | Unmetered Bandwidth",
-   "url": "https://lowendtalk.com/discussion/225449/nyc-location-ryzen-9000-nvme-vps-50-off-sale-2gb-4-mo-4gb-8-mo-unmetered-bandwidth",
-   "source": "LowEndTalk",
-   "date": "2026-12-23T17:14:33.000Z"
-  },
-  {
-   "title": "Fortune Seller is FREE on Epic Games Store for 24 hours",
-   "url": "https://www.indiegamebundles.com/fortune-seller-is-free-on-epic-games-store-for-24-hours/",
-   "source": "IndieGameBundles",
-   "date": "2026-12-23T16:08:15.000Z"
-  },
-  {
-   "title": "NIGHTBELL (Itch.io) Giveaway",
-   "url": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
-   "source": "GamerPower",
-   "date": "2026-12-23T15:49:40.000Z",
-   "end": "2026-12-31T23:59:00.000Z"
-  },
-  {
-   "title": "Dire Echo (itchio) Giveaway",
-   "url": "https://www.gamerpower.com/dire-echo-itchio-giveaway",
-   "source": "GamerPower",
-   "date": "2026-12-23T14:53:19.000Z",
-   "end": "2026-12-31T23:59:00.000Z"
-  },
-  {
-   "title": "Liminal Lane (itch.io) Giveaway",
-   "url": "https://www.gamerpower.com/liminal-lane-itch-io-giveaway",
-   "source": "GamerPower",
-   "date": "2026-12-23T14:20:40.000Z",
-   "end": "2027-01-01T23:59:00.000Z"
   },
   {
    "title": "How to get a free VPS with 4gb RAM Altare",
