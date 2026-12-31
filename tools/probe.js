@@ -1,0 +1,5 @@
+const {execFile}=require('child_process'),{pick,anchors,safe}=require('./links.js');
+const U=['https://lowendtalk.com/discussion/225555/christmas-sale-enderhost-ny-kvm-vps-4gb-29-38-yr-59-2-off-recurring-free-offsite-backups','https://www.indiegamebundles.com/the-dark-eye-memoria-is-free-to-keep-on-gog/','https://thesoftware.shop/vidmore-video-editor-review-download-key-giveaway/','https://www.v2ex.com/t/1268486'];
+(async()=>{for(const u of U)await new Promise(r=>execFile('curl',['-sSL','--proto','=https','--proto-redir','=https','-m','20','-A','san-deal-bot/1.0 (+https://github.com/al1103/San-deal)','-f',u],{maxBuffer:16e6},(e,o)=>{o=String(o);console.log('@@',u.slice(0,60),e&&[e.code,e.killed,e.signal,String(e.message).slice(-200)],o.length,anchors(o).length);
+ const h=o.replace(/<(script|style|nav|header|footer|aside)\b[\s\S]*?<\/\1>/gi,' ');const A=anchors(h);console.log('@@ sau lọc',h.length,A.length,A.map(a=>safe(a.u,new URL(u).hostname.replace('www.',''))).filter(Boolean).slice(0,12).join(' '));
+ const t=u.split('/').filter(Boolean).pop().replace(/-/g,' ');console.log('@@ pick',pick(t,A,{own:new URL(u).hostname.replace('www.','')}));r()}))})();
