@@ -138,7 +138,7 @@ html{scroll-padding-top:0}#info,.c a,.c button{scroll-margin-top:128px}
 </style>
 <style>#com{padding-bottom:28px}#com h2{margin:0;font-size:22px}#com p{margin:4px 0 8px;color:var(--mute);font-size:14px}#com ul{list-style:none;margin:0;padding:0}#com li{border-top:1px solid var(--line)}#com a{display:block;padding:11px 0;min-height:44px;overflow-wrap:anywhere;text-decoration:none}#com small{display:block;color:var(--mute)}</style>
 <footer class="end"><div class="in">
-<section><h2>Trước khi dùng mã</h2><p>Trang này không tự thử mã. Phiếu ghi "Quét tự động" do máy lấy từ bài đăng công khai mỗi ngày, chưa ai kiểm tra. Các phiếu khác ghi rõ thông tin lấy từ trang của hãng hay từ trang tổng hợp, kèm link nguồn và ngày xem nguồn gần nhất. Xem lại giá ở bước thanh toán.</p><p>Gói dùng thử thường tự gia hạn. Đặt nhắc huỷ trước ngày hết hạn.</p></section>
+<section><h2>Trước khi dùng mã</h2><p>Trang này không tự thử mã. Phiếu ghi "Quét tự động" do máy lấy từ bài đăng công khai mỗi ngày, chưa ai kiểm tra. Nút "Nhận deal" mở thẳng trang nhận deal, nút "Xem bài" mở bài đăng khi chưa tìm được link đó. Các phiếu khác ghi rõ thông tin lấy từ trang của hãng hay từ trang tổng hợp, kèm link nguồn và ngày xem nguồn gần nhất. Xem lại giá ở bước thanh toán.</p><p>Gói dùng thử thường tự gia hạn. Đặt nhắc huỷ trước ngày hết hạn.</p></section>
 </div></footer>
 
 <script>
@@ -162,7 +162,7 @@ const nocode=r=>r.h&&r.k==='sale'&&!r.code&&!r.xc?'<span class="nom">Không cầ
 const card=r=>`<article class="c"><header><div class="big">${esc(r.v)}</div><button class="sv" data-save="${esc(r.id)}" aria-pressed="${saved.has(r.id)}">${saved.has(r.id)?'Đã lưu':'Lưu'}</button></header>
 <div class="m">${esc(GR[r.g]||'Khác')}, ${(KD[r.k]||'Ưu đãi').toLowerCase()}</div><h3>${esc(r.n)}${r.t&&r.t===upd?'<span class="new">Mới</span>':''}</h3>${price(r)}<p>${esc(r.d)}</p>
 <div class="m">${r.e?`<b>${left(r)}</b>, tới ${dm(r.e)}. `:''}${r.auto?`Quét tự động, chưa kiểm chứng. Theo ${esc(r.sn)} (<a href="${web(r.su)}" target="_blank" rel="noopener nofollow">xem bài gốc</a>), thấy ngày ${dm(r.t)}.`:r.h?(r.o?'Theo trang của hãng.':`Theo ${esc(r.sn)} (<a href="${web(r.su)}" target="_blank" rel="noopener">xem nguồn</a>).`)+(r.c?` Xem nguồn ngày ${dm(r.c)}.`:' Chưa rõ ngày xem nguồn.'):[r.nc?'Không cần thẻ.':'',r.nv?'Không cần gọi vốn.':'',r.c?'Kiểm tra '+dm(r.c)+'.':'Chưa rõ ngày kiểm tra.'].join(' ')}</div>
-<footer>${code(r)||nocode(r)}<a class="go" href="${web(r.u)}" target="_blank" rel="noopener${r.auto?' nofollow':''}">${r.auto?'Xem bài':'Nhận deal'}</a><button class="sh" data-share="${esc(r.id)}" aria-label="${canShare?'Chia sẻ':'Chép link'} deal ${esc(r.n)}">${canShare?'Chia sẻ':'Chép link'}</button></footer></article>`;
+<footer>${code(r)||nocode(r)}<a class="go" href="${web(r.u)}" target="_blank" rel="noopener${r.auto?' nofollow':''}">${r.su&&r.u===r.su&&!r.tn?'Xem bài':'Nhận deal'}</a><button class="sh" data-share="${esc(r.id)}" aria-label="${canShare?'Chia sẻ':'Chép link'} deal ${esc(r.n)}">${canShare?'Chia sẻ':'Chép link'}</button></footer></article>`;
 // Ưu tiên: 0 đồng hoặc miễn phí có thời hạn, rồi credit tặng, rồi giảm giá và chương trình startup
 const tier=r=>(/^(free|gift|trial)$/.test(r.k)&&!/^[^\d]*\$\s*[1-9]/.test(r.v))||/^(\$0|0đ|miễn phí)/i.test(r.v)?0:r.k==='credit'&&r.a!=='s'?1:2;
 const inG=(r,g)=>!g||(g==='saved'?saved.has(r.id):g==='new'?!!r.t&&r.t===upd:g==='tok'?!!r.tk:r.g===g);
@@ -226,7 +226,7 @@ const start=async d=>{
  S.only=fromHash();
  try{const load=f=>fetch(f,{cache:'no-cache'}).then(x=>x.ok?x.json():null).catch(()=>null),[m,au]=await Promise.all([load('data/hot.json'),load('data/auto.json')]);
   // hot.json là thẻ viết tay, auto.json là thẻ do lần quét mỗi ngày tự tạo. Ngày và dòng giới thiệu lấy theo lần quét
-  meta=au&&au.updated>=m.updated?au:m;upd=meta.updated;const auto=au?.items||[];carded=new Set(auto.map(x=>x.u));
+  meta=au&&au.updated>=m.updated?au:m;upd=meta.updated;const auto=au?.items||[];carded=new Set(auto.map(x=>x.su));
   const top0=r=>r.auto?r.t===upd&&r.g==='ai'?0:2:1;hot=prep(m.items.concat(auto),1).sort((a,b)=>tier(a)-tier(b)||top0(a)-top0(b));
   $('when').textContent=`Cập nhật ${dm(upd)}. ${meta.note||''}`;drawCom();top()}
  catch{$('lead').innerHTML='<div><h2>Không tải được deal. Tải lại trang để thử lại.</h2></div>'}

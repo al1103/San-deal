@@ -1,9 +1,9 @@
 [
  {"ten":"OzBargain","url":"https://www.ozbargain.com.au/freebies/feed","lay":"het","mac":"free","vung":"Úc"},
- {"ten":"The Software Shop","url":"https://thesoftware.shop/feed/","lay":"het","g":"work"},
- {"ten":"Keyslo","url":"https://keyslo.com/feed/","lay":"het","g":"work"},
+ {"ten":"The Software Shop","url":"https://thesoftware.shop/feed/","lay":"het","g":"work","link":"tn"},
+ {"ten":"Keyslo","url":"https://keyslo.com/feed/","lay":"het","g":"work","link":"tn","cho":10},
  {"ten":"SharewareOnSale","url":"https://sharewareonsale.com/feed","lay":"het","g":"work"},
- {"ten":"Giveaway of the Day","url":"https://feeds.feedburner.com/giveawayoftheday/feed","lay":"het","g":"work","mac":"gift","han":24,"link":"tn"},
+ {"ten":"Giveaway of the Day","url":"https://feeds.feedburner.com/giveawayoftheday/feed","lay":"het","g":"work","mac":"gift","han":24,"link":"tn","doc":0},
  {"ten":"HotUKDeals","url":"https://www.hotukdeals.com/rss/tag/freebies","lay":"het","bo":"kindle|waitrose|tesco|asda|sainsbury|aldi|lidl|greggs|wristband|electricity|parsnip|bet builder|casino","mac":"free","vung":"Anh","link":"khong"},
  {"ten":"IndieGameBundles","url":"https://www.indiegamebundles.com/feed/","lay":"loc","g":"game"},
  {"ten":"LowEndTalk","url":"https://lowendtalk.com/categories/offers/feed.rss","lay":"loc","g":"dev","the":"giam"},

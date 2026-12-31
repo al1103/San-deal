@@ -5,7 +5,7 @@
 // tools/bo-qua.json: bài không đưa lên thẻ, kèm lý do (đã hết hạn hoặc đã có thẻ viết tay).
 //   link = cách tìm link deal, xem tools/community.js và tools/links.js
 //   mac = loại mặc định khi cả nguồn là đồ miễn phí, g = nhóm mặc định, han = số giờ deal còn hiệu lực, vung = nước mà nguồn viết cho
-const fs = require('fs'), { execFileSync } = require('child_process'), { safe, pick, anchors } = require('./links.js');
+const fs = require('fs'), { execFile } = require('child_process'), { safe, pick, anchors } = require('./links.js');
 const read = (f, d) => { try { return JSON.parse(fs.readFileSync(f)); } catch { return d; } };
 const OUT = 'data/auto.json', PER_SOURCE = 20, now = Date.now();
 const vn = t => new Date(+new Date(t) + 7 * 36e5).toISOString().slice(0, 10), today = vn(now);
@@ -115,42 +115,47 @@ function build({ items, active }, sources, hot, old, skip = {}) {
 }
 
 // Bài chưa có link deal: đọc trang bài đúng một lần, nhớ kết quả trong "links" để lần sau không đọc lại
-const UA = 'san-deal-bot/1.0 (+https://github.com/al1103/San-deal)', MAX_READ = 60;
-const curl = (u, ...a) => execFileSync('curl', ['-sSL', '--proto', '=https', '--proto-redir', '=https', '-m', '20', '-A', UA, ...a, u], { maxBuffer: 16e6, stdio: ['ignore', 'pipe', 'pipe'] }).toString();
+const UA = 'san-deal-bot/1.0 (+https://github.com/al1103/San-deal)', MAX_READ = 150;
+const wait = ms => new Promise(ok => setTimeout(ok, ms));
+const curl = (u, ...a) => new Promise((ok, no) => execFile('curl', ['-sSL', '--proto', '=https', '--proto-redir', '=https', '-m', '20', '-A', UA, ...a, u], { maxBuffer: 16e6 }, (e, out) => e ? no(e) : ok(String(out))));
 // chỉ loại link khi trang báo không tồn tại; nhiều cửa hàng chặn máy (403) nhưng người vẫn mở được
-const dead = u => { try { return /^(404|410)$/.test(curl(u, '-o', '/dev/null', '-w', '%{http_code}')); } catch (e) { return e.status === 6 || e.status === 60; } };
-function link(cards, sources, old = {}) {
-  const SRC = new Map(sources.map(s => [s.ten, s])), mem = {}; let left = MAX_READ;
-  for (const c of cards) {
-    const s = SRC.get(c.sn), m = old[c.su], host = new URL(c.su).hostname.replace(/^www\./, '');
-    if (s.link === 'tn') { c.tn = 1; continue; }
-    if (c.u !== c.su) { // link có sẵn trong nguồn: chỉ cần thử một lần
-      const api = /gamerpower\.com\/open\//.test(c.u);
-      if (!(m && m.u === c.u) && !api && dead(c.u)) { mem[c.su] = { u: '', n: 9 }; c.u = c.su; continue; }
-      mem[c.su] = { u: c.u }; continue;
+const gone = u => curl(u, '-o', '/dev/null', '-w', '%{http_code}').then(c => /^(404|410)$/.test(c), e => e.code === 6 || e.code === 60);
+async function link(cards, sources, old = {}) {
+  const SRC = new Map(sources.map(s => [s.ten, s])), mem = {}, host = u => new URL(u).hostname.replace(/^www\./, ''), queue = {};
+  let left = MAX_READ;
+  async function one(c) {
+    const s = SRC.get(c.sn), m = old[c.su];
+    if (c.u !== c.su) { // link có sẵn trong nguồn: chỉ cần thử một lần. Link /open/ của GamerPower dành cho người bấm, máy không mở
+      if ((m && m.u === c.u) || /gamerpower\.com\/open\//.test(c.u) || !await gone(c.u)) { mem[c.su] = { u: c.u }; return; }
+      mem[c.su] = { u: '', n: 9 }; c.u = c.su; return;
     }
-    if (m && (m.u || m.n >= 2)) { mem[c.su] = m; if (m.u) c.u = m.u; continue; }
-    if (s.link === 'khong' || left-- <= 0) continue;
+    if (m && (m.u || m.n >= 2)) { mem[c.su] = m; if (m.u) c.u = m.u; return; }
+    if (s.link === 'khong' || s.doc === 0 || left-- <= 0) return;
     let u = '';
     try {
-      execFileSync('sleep', ['1']);
-      let h = curl(c.su, '-f').replace(/<(script|style|nav|header|footer|aside)\b[\s\S]*?<\/\1>/gi, ' ');
-      u = pick(c.n + ' ' + (c.su.split('/').pop() || '').replace(/-/g, ' '), anchors(h), { own: host, solo: s.link === 'mot' });
-      if (u && dead(u)) u = '';
+      await wait((s.cho || 1) * 1000);
+      const h = (await curl(c.su, '-f')).replace(/<(script|style|nav|header|footer|aside)\b[\s\S]*?<\/\1>/gi, ' ');
+      u = pick(c.n + ' ' + (c.su.split('/').pop() || '').replace(/-/g, ' '), anchors(h), { own: host(c.su), solo: s.link === 'mot' });
+      if (u && await gone(u)) u = '';
     } catch {}
     mem[c.su] = u ? { u } : { u: '', n: (m?.n || 0) + 1 };
     if (u) c.u = u;
   }
+  // các trang khác nhau chạy song song, cùng một trang thì lần lượt để không làm phiền
+  for (const c of cards) (queue[c.sn] ??= []).push(c);
+  await Promise.all(Object.values(queue).map(async q => { for (const c of q) await one(c); }));
+  // nguồn đăng luôn key hoặc nút nhận trong bài: trang bài chính là nơi nhận deal
+  for (const c of cards) if (c.u === c.su && SRC.get(c.sn).link === 'tn') c.tn = 1;
   return mem;
 }
 module.exports = { link, value, group, name, words, same, build };
 
-if (require.main === module) {
+if (require.main === module) (async () => {
   const com = read('data/community.json', null), hot = read('data/hot.json', null);
   if (!com?.items || !hot?.items) { console.error('Thiếu dữ liệu, giữ thẻ cũ'); process.exit(1); }
   const r = build(com, read(__dirname + '/sources.json', []), hot.items, read(OUT, {}), read(__dirname + '/bo-qua.json', {}));
-  const links = link(r.items, read(__dirname + '/sources.json', []), read(OUT, {}).links);
+  const links = await link(r.items, read(__dirname + '/sources.json', []), read(OUT, {}).links);
   fs.writeFileSync(OUT, '{"updated":' + JSON.stringify(r.updated) + ',"at":' + JSON.stringify(r.at) + ',"note":' + JSON.stringify(r.note) + ',\n"items":[\n' + r.items.map(x => JSON.stringify(x)).join(',\n') + '\n],\n"seen":' + JSON.stringify(r.seen) + ',\n"links":' + JSON.stringify(links) + '}\n');
   console.log('Đi thẳng tới trang deal:', r.items.filter(x => x.u !== x.su).length, '| nhận tại trang nguồn:', r.items.filter(x => x.tn).length);
   console.log(r.note, r.items.length, 'thẻ', r.items.reduce((a, x) => (a[x.sn] = (a[x.sn] || 0) + 1, a), {}));
-}
+})();

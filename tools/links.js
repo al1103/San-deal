@@ -11,7 +11,7 @@ function safe(raw, own = '') {
   if (own && (h === own || (h.endsWith('.' + own) && !STORE.test(h)))) return '';
   if (/\.(exe|msi|dmg|pkg|zip|rar|7z|apk|iso|png|jpe?g|gif|webp|svg|mp4)$/i.test(x.pathname) || /\/(ref|refer|referral|invite|aff|affiliate|r)\/[^/]+/i.test(x.pathname)) return '';
   // bỏ mã theo dõi và mã giới thiệu của người đăng, giữ lại mã giảm giá
-  for (const k of [...x.searchParams.keys()]) if (/^(utm_.*|aff.*|af_.*|ref.*|a|via|partner.*|kwd|invite.*|inviter|referr.*|irclickid|gclid|fbclid|msclkid|mc_[ce]id|cmpid|source|src|tag|tap_[as]|fpr|rfsn)$/i.test(k)) x.searchParams.delete(k);
+  for (const k of [...x.searchParams.keys()]) if (/^(utm_.*|aff.*|af_.*|ref.*|a|via|partner.*|kwd|invite.*|inviter|referr.*|irclickid|gclid|fbclid|msclkid|mc_[ce]id|cmpid|source|src|tag|tap_[as]|fpr|rfsn|itsct|itscg)$/i.test(k) || (/apple\.com$/.test(h) && /^(at|ct|pt|mt)$/.test(k))) x.searchParams.delete(k);
   if ([...x.searchParams.values()].some(v => /^https?:/i.test(v))) return ''; // link chuyển hướng
   return x.href.length > 400 ? '' : x.href;
 }
@@ -22,7 +22,7 @@ const anchors = html => [...String(html).matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g
 const COMMON = new Set('free full version license licence giveaway giveaways month months year years lifetime with from your this that game games store epic steam deal deals subscription sale premium christmas special personal android windows software photo video music online limited time keep grab copy plan offer offers'.split(' '));
 const toks = s => [...new Set(s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’]/g, '').match(/[a-z0-9]{3,}/g) || [])].filter(w => !COMMON.has(w));
 
-// Chọn link hợp với tên deal nhất. solo = nguồn chỉ đặt link của deal trong bài, nên một tên miền duy nhất là đủ tin
+// Chọn link hợp với tên deal nhất. solo = nguồn chỉ đặt link của deal trong bài, nên khi cả bài có đúng một link thì tin được
 function pick(title, list, { own = '', solo = false } = {}) {
   const T = toks(title), seen = new Map();
   list.forEach((a, i) => {
@@ -37,6 +37,8 @@ function pick(title, list, { own = '', solo = false } = {}) {
   });
   const L = [...seen.values()].sort((a, b) => b.s - a.s || a.i - b.i); if (!L.length) return '';
   if (L[0].s >= 4) return L[0].u;
-  return solo && new Set(L.map(x => x.h)).size === 1 ? L[0].u : '';
+  return solo && L.length === 1 ? L[0].u : '';
 }
-module.exports = { safe, pick, anchors, STORE };
+// Đường dẫn cửa hàng có thêm chữ lạ so với tên game thì có thể là DLC hay gói khác, không mượn link đó
+const exact = (title, u) => { const T = new Set(title.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’]/g, '').match(/[a-z0-9]+/g) || []); return (decodeURIComponent(new URL(u).pathname).toLowerCase().split('/').filter(Boolean).pop() || '').replace(/-[0-9a-f]{6}$/, '').split(/[^a-z0-9]+/).filter(x => x && !/^(the|a|of|giveaway|free|epic|games|steam|gog|itch|io|store|pc|\d{5,})$/.test(x)).every(x => T.has(x)); };
+module.exports = { exact, safe, pick, anchors, STORE };

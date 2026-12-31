@@ -20,7 +20,8 @@ const feed = xml => (xml.match(/<(item|entry)[\s>][\s\S]*?<\/\1>/g) || []).map(b
 //   lay "het" = lấy mọi bài, "loc" = chỉ lấy bài có từ khoá deal (WANT). kieu: bỏ trống là RSS/Atom.
 //   Không bắt buộc: bo = mẫu tiêu đề cần bỏ, them = từ khoá deal thêm cho riêng nguồn đó,
 //   ngay = giữ bài trong bao nhiêu ngày (mặc định 7), max = giữ tối đa bao nhiêu bài (mặc định 25).
-//   link: cách tìm link deal. "mot" = bài chỉ có link của deal, "tn" = nhận ngay trên trang nguồn, "khong" = trang nguồn chặn máy đọc link.
+//   link: cách tìm link deal. "mot" = bài chỉ có link của deal, "tn" = key hoặc nút nhận nằm ngay trên trang nguồn, "khong" = trang nguồn không cho máy đọc link.
+//   cho = số giây nghỉ giữa hai lần đọc trang (theo robots.txt), doc 0 = không cần đọc trang bài.
 //   Các mục the, mac, g, han, vung dùng cho tools/cards.js, xem giải thích ở đầu file đó.
 const SOURCES = JSON.parse(fs.readFileSync(__dirname + '/sources.json'));
 // Nguồn không có RSS: dựng tiêu đề từ đường dẫn bài, bỏ mã bài ở cuối
