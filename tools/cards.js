@@ -136,8 +136,8 @@ async function link(cards, sources, old = {}) {
       await wait((s.cho || 1) * 1000);
       const h = (await curl(c.su, '-f')).replace(/<(script|style|nav|header|footer|aside)\b[\s\S]*?<\/\1>/gi, ' ');
       u = pick(c.n + ' ' + (c.su.split('/').pop() || '').replace(/-/g, ' '), anchors(h), { own: host(c.su), solo: s.link === 'mot' });
-      if (u && await gone(u)) u = '';
-    } catch {}
+      if (u && await gone(u)) { console.log('Link không còn:', u.slice(0, 120)); u = ''; }
+    } catch (e) { console.log('Không đọc được bài:', c.su.slice(0, 90), String(e.message).trim().split('\n').pop().slice(0, 120)); }
     mem[c.su] = u ? { u } : { u: '', n: (m?.n || 0) + 1 };
     if (u) c.u = u;
   }

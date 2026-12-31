@@ -30,6 +30,7 @@ function pick(title, list, { own = '', solo = false } = {}) {
     const x = new URL(u), h = x.hostname.replace(/^www\./, ''), lab = h.split('.').slice(0, -1).join(''), root = x.pathname.length < 2 && !x.search && !/giveaway/.test(x.hash);
     const path = decodeURIComponent(x.pathname + x.search).toLowerCase(), hit = T.filter(w => path.replace(/[^a-z0-9]/g, '').includes(w)).length, brand = T.some(w => w.length > 3 && lab.replace(/-/g, '').includes(w)) || (lab.length > 3 && title.toLowerCase().replace(/[^a-z0-9]/g, '').includes(lab.replace(/[.-]/g, '')));
     let s = (brand ? 3 : 0) + (STORE.test(h) ? 1 : 0) + (STORE.test(h) && !root && hit ? 2 : 0) + Math.min(hit, 2) + (!root ? 1 : 0) + (/\b(get|claim|redeem|order|buy|activate|giveaway)\b|领取|领|nhận/i.test(a.t) ? 1 : 0);
+    if (brand && root) s++; // trang chủ của đúng hãng có tên trong tiêu đề
     if (STORE.test(h) && root) s = 0; // trang chủ cửa hàng không phải trang deal
     if (STORE.test(h) && /giveaway/.test(x.hash + x.pathname)) s += 3;
     if (/privacy|terms|\/blog|\/login|looking-?glass|\/lg\/|knowledgebase|\/about/.test(path)) s -= 3;
