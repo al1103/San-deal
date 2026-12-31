@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-31T02:53:41.368Z",
+ "updated": "2026-12-31T13:26:21.081Z",
  "status": {
   "OzBargain": 30,
-  "The Software Shop": 15,
+  "The Software Shop": "lỗi",
   "Keyslo": "lỗi",
   "SharewareOnSale": 20,
   "Giveaway of the Day": 7,
-  "HotUKDeals": 14,
-  "IndieGameBundles": 9,
+  "HotUKDeals": 18,
+  "IndieGameBundles": "lỗi",
   "LowEndTalk": 11,
-  "LowEndBox": 0,
-  "gHacks": 3,
+  "LowEndBox": 1,
+  "gHacks": 1,
   "NodeSeek": 0,
-  "Appinn": 2,
+  "Appinn": 1,
   "linux.do": 4,
-  "V2EX": 1,
+  "V2EX": 3,
   "Hacker News": 0,
-  "GamerPower": 9,
-  "GG.deals": 7,
+  "GamerPower": 8,
+  "GG.deals": 8,
   "Voz Phần mềm": 2,
   "Voz App di động": 4,
-  "Voz AI": 1,
-  "Revesery": 54
+  "Voz AI": 2,
+  "Revesery": 58
  },
  "active": [
   "Another Crab's Treasure (Epic Games) Giveaway",
@@ -60,6 +60,192 @@
   "Dual Chroma: Academy Carols (itch.io) Giveaway"
  ],
  "items": [
+  {
+   "title": "Zcode 已经可以领鸡蛋了",
+   "url": "https://linux.do/t/topic/3461814",
+   "source": "linux.do",
+   "date": "2026-12-31T13:10:27.000Z"
+  },
+  {
+   "title": "Free 1GB Global Data eSIM, No expiry, Works in 120+ countries (inc. Egypt) No credit card required w/Code",
+   "url": "https://www.hotukdeals.com/deals/free-1gb-global-data-esim-no-expiry-works-in-120-countries-inc-egypt-no-credit-card-required-wcode-5078559",
+   "source": "HotUKDeals",
+   "date": "2026-12-31T13:08:43.000Z"
+  },
+  {
+   "title": "I Missed the Apocalypse (PC) - Free to Play - PC Steam",
+   "url": "https://www.hotukdeals.com/deals/i-missed-the-apocalypse-pc-free-to-keep-on-steam-until-12-jan-5078535",
+   "source": "HotUKDeals",
+   "date": "2026-12-31T12:40:46.000Z"
+  },
+  {
+   "title": "Strip the planet bare in this new free Steam demo, playable solo or in co-op",
+   "url": "https://gg.deals/freebie/strip-the-planet-until-its-gone-with-this-new-free-steam-demo-playable-solo-or-in-co-op/",
+   "source": "GG.deals",
+   "date": "2026-12-31T12:23:00.000Z"
+  },
+  {
+   "title": "Free Beginning Zentangle - Eight-Week Course",
+   "url": "https://www.hotukdeals.com/deals/free-beginning-zentangle-eight-week-course-5078506",
+   "source": "HotUKDeals",
+   "date": "2026-12-31T12:19:08.000Z"
+  },
+  {
+   "title": "Widgets Watch Face (WearOS) - Andriod App",
+   "url": "https://www.hotukdeals.com/deals/widgets-watch-face-wearos-5078494",
+   "source": "HotUKDeals",
+   "date": "2026-12-31T12:04:44.000Z"
+  },
+  {
+   "title": "[LAST CALL] RackNerd’s December Giveaway Ends Tonight – Get a 1GB VPS for Only $21.99/YEAR!",
+   "url": "https://lowendbox.com/blog/last-call-racknerds-december-giveaway-ends-tonight-get-a-1gb-vps-for-only-21-99-year/",
+   "source": "LowEndBox",
+   "date": "2026-12-31T12:00:59.000Z",
+   "link": "https://www.racknerd.com/specials"
+  },
+  {
+   "title": "How to get free AI videos every day with Google",
+   "url": "https://revesery.com/@calvin/how-to-get-free-ai-videos-every-day-with-google-mybggsbj",
+   "source": "Revesery",
+   "date": "2026-12-31T11:03:14.504Z"
+  },
+  {
+   "title": "How to get free Perplexity Pro and 1000 credits",
+   "url": "https://revesery.com/@gican/how-to-get-free-perplexity-pro-and-1000-credits-mybgget9",
+   "source": "Revesery",
+   "date": "2026-12-31T11:02:52.862Z"
+  },
+  {
+   "title": "How to claim 100 in free e2b credits",
+   "url": "https://revesery.com/@jen/how-to-claim-100-in-free-e2b-credits-mybgg1dk",
+   "source": "Revesery",
+   "date": "2026-12-31T11:02:34.994Z"
+  },
+  {
+   "title": "How to get 400 in free databricks trial credits",
+   "url": "https://revesery.com/@alex/how-to-get-400-in-free-databricks-trial-credits-mybgfb7k",
+   "source": "Revesery",
+   "date": "2026-12-31T11:02:01.096Z"
+  },
+  {
+   "title": "How to get cancut a free open source video editor",
+   "url": "https://revesery.com/@calvin/how-to-get-cancut-a-free-open-source-video-editor-mybgeymv",
+   "source": "Revesery",
+   "date": "2026-12-31T11:01:42.605Z"
+  },
+  {
+   "title": "给自家孩子做了一个无广告、低饱和的网页益智小游戏站：慢木思维馆（50 款 / 免费免登录）",
+   "url": "https://www.v2ex.com/t/1269138",
+   "source": "V2EX",
+   "date": "2026-12-31T10:04:34.000Z"
+  },
+  {
+   "title": "[iOS] FormClub Workout Tracker – Free Lifetime Ad Removal (Normally $2.99, First 1,000) @ Apple App Store",
+   "url": "https://www.ozbargain.com.au/node/991235",
+   "source": "OzBargain",
+   "date": "2026-12-31T09:50:50.000Z",
+   "link": "https://apps.apple.com/au/app/formclub/id6847107621"
+  },
+  {
+   "title": "500MB Global Data eSIM - Works in 120+ Countries (inc. Egypt). Data Has No Expiry Date (Not Just 24 Hours) No Card Required (W/code)",
+   "url": "https://www.hotukdeals.com/deals/500mb-global-data-esim-works-in-120-countries-inc-egypt-data-has-no-expiry-date-not-just-24-hours-no-card-required-wcode-5078310",
+   "source": "HotUKDeals",
+   "date": "2026-12-31T09:20:31.000Z"
+  },
+  {
+   "title": "做了个免费开源的 Mac 本地实时字幕翻译工具，手机麦克风、实时同步剪切板",
+   "url": "https://www.v2ex.com/t/1269118",
+   "source": "V2EX",
+   "date": "2026-12-31T08:51:57.000Z"
+  },
+  {
+   "title": "ChatGPT Plus 免费 1 个月优惠 支付验证过不了 求帮开",
+   "url": "https://www.v2ex.com/t/1269115",
+   "source": "V2EX",
+   "date": "2026-12-31T08:42:47.000Z"
+  },
+  {
+   "title": "Free Orbit Steps iOS App",
+   "url": "https://www.hotukdeals.com/deals/orbit-steps-ios-app-free-was-paid-at-app-store-5078268",
+   "source": "HotUKDeals",
+   "date": "2026-12-31T08:32:43.000Z"
+  },
+  {
+   "title": "Degoo Premium: Lifetime 1TB Backup Plan (62% discount)",
+   "url": "https://sharewareonsale.com/s/degoo-premium-lifetime-1tb-backup-plan-94-discount",
+   "source": "SharewareOnSale",
+   "date": "2026-12-31T08:00:28.000Z"
+  },
+  {
+   "title": "Mail Backup X Individual Edition Deal (80% discount)",
+   "url": "https://sharewareonsale.com/s/mail-backup-x-individual-edition-72-discount",
+   "source": "SharewareOnSale",
+   "date": "2026-12-31T08:00:24.000Z"
+  },
+  {
+   "title": "VPN.asia: 10-Year Subscription (92% discount)",
+   "url": "https://sharewareonsale.com/s/vpn-asia-10-year-subscription-92-discount",
+   "source": "SharewareOnSale",
+   "date": "2026-12-31T08:00:18.000Z"
+  },
+  {
+   "title": "The Ultimate Learn Unity Game Development Bundle (88% discount)",
+   "url": "https://sharewareonsale.com/s/the-ultimate-learn-unity-game-development-bundle-88-discount",
+   "source": "SharewareOnSale",
+   "date": "2026-12-31T08:00:14.000Z"
+  },
+  {
+   "title": "PDF Expert Premium Plan (50% discount)",
+   "url": "https://sharewareonsale.com/s/pdf-expert-premium-plan-50-discount",
+   "source": "SharewareOnSale",
+   "date": "2026-12-31T08:00:05.000Z"
+  },
+  {
+   "title": "免费的新年ldc彩票，还没有领的佬可以去领",
+   "url": "https://linux.do/t/topic/3460415",
+   "source": "linux.do",
+   "date": "2026-12-31T08:00:01.000Z"
+  },
+  {
+   "title": "iReaShare Data Wipe 2.0.32",
+   "url": "https://www.giveawayoftheday.com/ireashare-data-wipe-2-0-32-2/",
+   "source": "Giveaway of the Day",
+   "date": "2026-12-31T08:00:00.000Z"
+  },
+  {
+   "title": "【富可敌国】【9key多商户入驻的Token交易市场】每天送【2000万Token!!!】共释放【10000亿免费Token！！】另征集佬友们：哪些是你们更喜爱的模型？征集后增加大家更为喜爱模型的Token免费送！！！",
+   "url": "https://linux.do/t/topic/3460328",
+   "source": "linux.do",
+   "date": "2026-12-31T07:49:19.000Z",
+   "link": "https://9key.ai/"
+  },
+  {
+   "title": "workbuddy 国内版本的 dsv4.1f 也免费半个月了",
+   "url": "https://linux.do/t/topic/3460108",
+   "source": "linux.do",
+   "date": "2026-12-31T07:12:04.000Z"
+  },
+  {
+   "title": "Claim a Changi Transit Voucher (up to S$20) When You Travel with Singapore Airlines & Transit through Singapore @ Changi Airport",
+   "url": "https://www.ozbargain.com.au/node/991207",
+   "source": "OzBargain",
+   "date": "2026-12-31T03:53:35.000Z",
+   "link": "https://www.changiairport.com/au/en/prog/changi-privileges/ctp2609.html"
+  },
+  {
+   "title": "Cukie.AI - sản phẩm AI Agents của Việt Nam dùng miễn phí",
+   "url": "https://voz.vn/t/cukie-ai-san-pham-ai-agents-cua-viet-nam-dung-mien-phi.1315366/",
+   "source": "Voz AI",
+   "date": "2026-12-31T03:13:59.000Z",
+   "link": "https://cukie.ai/"
+  },
+  {
+   "title": "$5 Store Credit for Club Member (Activation Required) @ Supercheap Auto",
+   "url": "https://www.ozbargain.com.au/node/991204",
+   "source": "OzBargain",
+   "date": "2026-12-31T03:13:13.000Z",
+   "link": "https://www.supercheapauto.com.au/account/loyalty-credit"
+  },
   {
    "title": "家人不幸在电信营业厅内滑倒摔伤住院，要求电信赔偿终身免费 2000 兆宽带过分吧。",
    "url": "https://www.v2ex.com/t/1268960",
@@ -120,7 +306,8 @@
    "title": "[iOS] $0 Lifetime Unlocks: Wantless (No Spend Tracker, Was $34.99), Sevro (Was $39.99), Booth 77 (Was $4.99) @ Apple App Store",
    "url": "https://www.ozbargain.com.au/node/991164",
    "source": "OzBargain",
-   "date": "2026-12-30T20:15:40.000Z"
+   "date": "2026-12-30T20:15:40.000Z",
+   "link": "https://apps.apple.com/au/app/id6802766090"
   },
   {
    "title": "Two monster racing games are getting DELISTED TOMORROW: both are 92% off right now!",
@@ -767,12 +954,6 @@
    "date": "2026-12-29T03:07:40.000Z"
   },
   {
-   "title": "solare免费云服务器有新的余量，新加坡的刚开的，可以抢了",
-   "url": "https://linux.do/t/topic/3447483",
-   "source": "linux.do",
-   "date": "2026-12-29T02:39:13.000Z"
-  },
-  {
    "title": "Progress Watch Face (WearOS)",
    "url": "https://www.hotukdeals.com/deals/progress-watch-face-wearos-5076506",
    "source": "HotUKDeals",
@@ -1042,12 +1223,6 @@
    "date": "2026-12-28T02:55:46.000Z"
   },
   {
-   "title": "[PC] Two Skateboards Driving Simulator - Free to Keep (Epic Games)",
-   "url": "https://www.hotukdeals.com/deals/pc-two-skateboards-driving-simulator-free-to-keep-epic-games-5075674",
-   "source": "HotUKDeals",
-   "date": "2026-12-27T23:06:07.000Z"
-  },
-  {
    "title": "Free Printable Family Escape Room PDF @ Tidy Plan Sheets via Payhip",
    "url": "https://www.ozbargain.com.au/node/990826",
    "source": "OzBargain",
@@ -1105,23 +1280,11 @@
    "date": "2026-12-27T16:09:30.000Z"
   },
   {
-   "title": "Monument Valley 3 (PC) - Free to Keep (Epic Games)",
-   "url": "https://www.hotukdeals.com/deals/monument-valley-3-pc-free-to-keep-epic-games-5075463",
-   "source": "HotUKDeals",
-   "date": "2026-12-27T16:00:02.000Z"
-  },
-  {
    "title": "[PC, Epic] Free - Monument Valley 3 @ Epic Games",
    "url": "https://www.ozbargain.com.au/node/990810",
    "source": "OzBargain",
    "date": "2026-12-27T15:23:17.000Z",
    "link": "https://store.epicgames.com/p/monument-valley-3-e8f642"
-  },
-  {
-   "title": "Defense Zone HD / 2 HD / 3 Ultra HD - Android Game App",
-   "url": "https://www.hotukdeals.com/deals/defense-zone-2-hd-android-game-app-5075376",
-   "source": "HotUKDeals",
-   "date": "2026-12-27T12:11:57.000Z"
   },
   {
    "title": "App xem Youtube/Phim/Nhạc không quảng cáo 3 in 1 - có tặng key",
@@ -1143,53 +1306,16 @@
    "date": "2026-12-27T08:00:30.000Z"
   },
   {
-   "title": "RoboKiller Spam Call & Text Blocker Deal (49% discount)",
-   "url": "https://sharewareonsale.com/s/robokiller-spam-call-text-blocker-1-year-subscription-24-discount",
-   "source": "SharewareOnSale",
-   "date": "2026-12-27T08:00:25.000Z"
-  },
-  {
-   "title": "Clario All-in-One Privacy & Security App: 1-Yr Subscription (45% discount)",
-   "url": "https://sharewareonsale.com/s/clario-all-in-one-privacy-security-app-1-yr-subscription-45-discount",
-   "source": "SharewareOnSale",
-   "date": "2026-12-27T08:00:20.000Z"
-  },
-  {
-   "title": "An Entire MBA in 1 Course Ft. Chris Haroun [$14.99] (86% discount)",
-   "url": "https://sharewareonsale.com/s/an-entire-mba-in-1-course-ft-chris-haroun-14-99-92-discount",
-   "source": "SharewareOnSale",
-   "date": "2026-12-27T08:00:13.000Z"
-  },
-  {
-   "title": "Windscribe Pro VPN 3-Year Subscription Deal (61% discount)",
-   "url": "https://sharewareonsale.com/s/windscribe-vpn-pro-plan-3-yr-subscription-57-discount",
-   "source": "SharewareOnSale",
-   "date": "2026-12-27T08:00:05.000Z"
-  },
-  {
    "title": "Turbo Play 3.1014",
    "url": "https://www.giveawayoftheday.com/turbo-play-3-1014/",
    "source": "Giveaway of the Day",
    "date": "2026-12-27T08:00:00.000Z"
   },
   {
-   "title": "Constantine (2005) - Free to Stream with Ads @ YouTube Movies & TV Channel",
-   "url": "https://www.ozbargain.com.au/node/990746",
-   "source": "OzBargain",
-   "date": "2026-12-27T03:58:45.000Z"
-  },
-  {
    "title": "4D Block Puzzle: game xếp gạch rơi từ 4 hướng, miễn phí, chơi offline trên Android và iPhone",
    "url": "https://voz.vn/t/4d-block-puzzle-game-xep-gach-roi-tu-4-huong-mien-phi-choi-offline-tren-android-va-iphone.1314018/",
    "source": "Voz App di động",
    "date": "2026-12-27T03:39:41.000Z"
-  },
-  {
-   "title": "[Android, iOS] Free: Dungeon Landlord: Roguelike (Was $5.99) @ Google Play & Apple App Store",
-   "url": "https://www.ozbargain.com.au/node/990714",
-   "source": "OzBargain",
-   "date": "2026-12-26T23:15:23.000Z",
-   "link": "https://kheob.github.io/dungeon-landlord/"
   },
   {
    "title": "How to claim a free runs ondev subdomain",
@@ -1220,31 +1346,6 @@
    "url": "https://www.indiegamebundles.com/unbeatable-is-free-on-epic-games-store-for-24-hours/",
    "source": "IndieGameBundles",
    "date": "2026-12-26T20:04:20.000Z"
-  },
-  {
-   "title": "[PC] UNBEATABLE - Free to Keep (Epic Games)",
-   "url": "https://www.hotukdeals.com/deals/pc-unbeatable-free-to-keep-epic-games-5074783",
-   "source": "HotUKDeals",
-   "date": "2026-12-26T16:00:02.000Z"
-  },
-  {
-   "title": "[PC, Epic] Free - UNBEATABLE @ Epic Games",
-   "url": "https://www.ozbargain.com.au/node/990699",
-   "source": "OzBargain",
-   "date": "2026-12-26T15:22:56.000Z",
-   "link": "https://store.epicgames.com/p/unbeatable-e0ea49"
-  },
-  {
-   "title": "Nordic Sweater Watch Face (70% discount)",
-   "url": "https://sharewareonsale.com/s/nordic-sweater-watch-face",
-   "source": "SharewareOnSale",
-   "date": "2026-12-26T14:30:28.000Z"
-  },
-  {
-   "title": "PDF Reader & Editor Pro (Android App)",
-   "url": "https://www.hotukdeals.com/deals/pdf-reader-editor-pro-android-app-5074549",
-   "source": "HotUKDeals",
-   "date": "2026-12-26T11:31:04.000Z"
   },
   {
    "title": "New FREE games this weekend (December 26-27, 2026): your comprehensive roundup",
@@ -1447,32 +1548,6 @@
    "url": "https://lowendtalk.com/discussion/225499/dedicated-servers-from-44-99-mo-dallas-amsterdam-chicago-10-off-first-month-promo-let10",
    "source": "LowEndTalk",
    "date": "2026-12-24T14:11:14.000Z"
-  },
-  {
-   "title": "Proton Translate Is a Free, Private Translator for Text, Images and Documents in 75 Languages",
-   "url": "https://www.ghacks.net/2026/12/24/proton-translate-private-translator-75-languages/",
-   "source": "gHacks",
-   "date": "2026-12-24T13:23:36.000Z"
-  },
-  {
-   "title": "Hollow Knight: Silksong Gets Steelslayer, a Second Free Expansion, in 2027 After Sea of Sorrow",
-   "url": "https://www.ghacks.net/2026/12/24/silksong-steelslayer-second-free-expansion/",
-   "source": "gHacks",
-   "date": "2026-12-24T13:08:01.000Z"
-  },
-  {
-   "title": "Calico (Mobile) Giveaway",
-   "url": "https://www.gamerpower.com/calico-mobile-giveaway",
-   "source": "GamerPower",
-   "date": "2026-12-24T11:13:22.000Z",
-   "end": "2026-12-31T23:59:00.000Z",
-   "link": "https://www.gamerpower.com/open/calico-mobile-giveaway"
-  },
-  {
-   "title": "SnippyText 1.0.44",
-   "url": "https://www.giveawayoftheday.com/snippytext/",
-   "source": "Giveaway of the Day",
-   "date": "2026-12-24T08:00:00.000Z"
   },
   {
    "title": "How to use Qwen 38 27b free on openany",
@@ -1707,12 +1782,6 @@
    "url": "https://revesery.com/@jen/how-to-use-fish-audio-s3-pro-for-free-mx85sh10",
    "source": "Revesery",
    "date": "2026-12-03T23:01:23.093Z"
-  },
-  {
-   "title": "How to claim 100 cashback with SeaBank QRIS",
-   "url": "https://revesery.com/@alex/how-to-claim-100-cashback-with-seabank-qris-mx4l8z5j",
-   "source": "Revesery",
-   "date": "2026-12-01T11:03:02.611Z"
   }
  ]
 }
