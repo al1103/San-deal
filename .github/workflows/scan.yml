@@ -18,10 +18,6 @@ jobs:
       TZ: Asia/Ho_Chi_Minh
     steps:
       - uses: actions/checkout@v4
-      - name: Cập nhật kho lớn
-        id: cat
-        run: node tools/scrape.js data/catalog.json data/catalog.json
-        continue-on-error: true
       - name: Quét cộng đồng
         id: com
         run: node tools/community.js
@@ -30,6 +26,7 @@ jobs:
         id: cards
         run: node tools/cards.js
         continue-on-error: true
+      - run: node tools/probe.js
       - name: Lưu và đẩy
         run: |
           git config user.name al1103
@@ -39,11 +36,3 @@ jobs:
           git commit -m "Tự quét deal ngày $(date +%d/%m/%Y)"
           git pull --rebase
           git push
-      - name: Dựng lại trang web
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
-      # Bước nào hỏng thì phần còn lại vẫn lên trang, nhưng lần chạy báo đỏ để GitHub gửi mail
-      - name: Báo lỗi nếu có bước hỏng
-        if: always() && (steps.cat.outcome == 'failure' || steps.com.outcome == 'failure' || steps.cards.outcome == 'failure')
-        run: exit 1

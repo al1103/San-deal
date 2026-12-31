@@ -3,8 +3,9 @@
 // Các mục dùng trong tools/sources.json:
 //   the: "so" = chỉ lên thẻ khi tiêu đề có con số cụ thể, "giam" = chỉ khi có % giảm, "nhan" = chỉ khi là bài hướng dẫn nhận đồ miễn phí
 // tools/bo-qua.json: bài không đưa lên thẻ, kèm lý do (đã hết hạn hoặc đã có thẻ viết tay).
+//   link = cách tìm link deal, xem tools/community.js và tools/links.js
 //   mac = loại mặc định khi cả nguồn là đồ miễn phí, g = nhóm mặc định, han = số giờ deal còn hiệu lực, vung = nước mà nguồn viết cho
-const fs = require('fs');
+const fs = require('fs'), { execFileSync } = require('child_process'), { safe, pick, anchors } = require('./links.js');
 const read = (f, d) => { try { return JSON.parse(fs.readFileSync(f)); } catch { return d; } };
 const OUT = 'data/auto.json', PER_SOURCE = 20, now = Date.now();
 const vn = t => new Date(+new Date(t) + 7 * 36e5).toISOString().slice(0, 10), today = vn(now);
@@ -32,7 +33,7 @@ function value(t) { // trả về {v, k, so} hoặc null; so = có con số cụ
   }
   return null;
 }
-const FOOD = /burger|breakfast|coffee|pizza|parsnip|carrot|sprout|drive-thru|muffin|restaurant|sandwich|chicken/i;
+const FOOD = /burger|breakfast|coffee|pizza|parsnip|carrot|sprout|drive-thru|muffin|restaurant|barista|sandwich|chicken/i;
 const GROUP = [
   ['game', /\bgames?\b|\bepic\b|\bsteam\b|\bgog\b|itch\.?io|\bxbox\b|playstation|\bps[45]\b|nintendo|\bdlc\b|roguelike|simulator\b|mobile legends|twitch drops|游戏/i],
   ['work', /^\[(ios|android|wearos)|app store/i],
@@ -86,7 +87,7 @@ function build({ items, active }, sources, hot, old, skip = {}) {
     const code = (x.title.match(/\b(?:[Cc]ode|CODE|[Pp]romo|PROMO|[Cc]oupon)\s*:?\s+([A-Z][A-Z0-9]{3,19})\b/) || [])[1];
     const zh = /[\u4e00-\u9fff]{3}/.test(x.title), where = s.vung || (/telkomsel|gopay|\bdana\b|shopeefood|seabank|idwebhost|jago|shopee/i.test(x.title) ? 'Indonesia' : '');
     const d = [n.endsWith('…') ? cut(x.title, 160) + (/[.!]$/.test(x.title) ? '' : '.') : '', where ? `Dành cho người dùng ở ${where}.` : '', zh ? 'Bài tiếng Trung.' : '', 'Điều kiện và hạn xem trong bài gốc.'].filter(Boolean).join(' ');
-    all.push({ id: id(x.url), n, v: r.v, ...(code ? { code } : {}), ...(r.was ? { was: r.was } : {}), d, u: x.url, sn: x.source, su: x.url, g, k: code && r.k === 'sale' ? 'code' : r.k, a: g === 'dev' ? 'ds' : g === 'ai' ? 'pds' : 'p',
+    all.push({ id: id(x.url), n, v: r.v, ...(code ? { code } : {}), ...(r.was ? { was: r.was } : {}), d, u: x.link || x.url, sn: x.source, su: x.url, g, k: code && r.k === 'sale' ? 'code' : r.k, a: g === 'dev' ? 'ds' : g === 'ai' ? 'pds' : 'p',
       ...(r.tk ? { tk: 1 } : {}), ...(e ? { e } : {}), auto: 1, xc: 1, t: seenAt[x.url] || (first ? vn(x.date) : today), c: today, p: vn(x.date), w: words(n), epic: /\bepic\b/i.test(x.title), at: Date.parse(x.date) });
   }
   // Game đã hết hạn: bài có hạn đã qua, thẻ viết tay hết hạn, hoặc game Epic không còn trong danh sách đang phát của GamerPower
@@ -96,7 +97,12 @@ function build({ items, active }, sources, hot, old, skip = {}) {
   all.sort((a, b) => tier(a) - tier(b) || b.p.localeCompare(a.p));
   const hand = hot.filter(x => !over(x)).map(tag), out = [], count = {};
   for (const r of all) {
-    if (gone(r) || out.concat(hand).some(o => same(r, o))) continue;
+    if (gone(r)) continue;
+    const twin = out.concat(hand).find(o => same(r, o));
+    if (twin) { // cùng một game miễn phí ở nguồn khác: mượn link cửa hàng của bài đó
+      if (twin.auto && twin.u === twin.su && r.u !== r.su && r.g === 'game' && tier(r) === 0 && tier(twin) === 0 && r.w.size > 1) twin.u = r.u;
+      continue;
+    }
     if ((count[r.sn] = (count[r.sn] || 0) + 1) > (SRC.get(r.sn).max || PER_SOURCE)) continue;
     out.push(r);
   }
@@ -107,12 +113,44 @@ function build({ items, active }, sources, hot, old, skip = {}) {
   const seen = Object.fromEntries(items.map(x => [x.url, seenAt[x.url] || (first ? vn(x.date) : today)]));
   return { updated: today, at: new Date(now).toISOString(), note, items: out.map(({ w, p, epic, at, ...r }) => r), seen };
 }
-module.exports = { value, group, name, words, same, build };
+
+// Bài chưa có link deal: đọc trang bài đúng một lần, nhớ kết quả trong "links" để lần sau không đọc lại
+const UA = 'san-deal-bot/1.0 (+https://github.com/al1103/San-deal)', MAX_READ = 60;
+const curl = (u, ...a) => execFileSync('curl', ['-sSL', '--proto', '=https', '--proto-redir', '=https', '-m', '20', '-A', UA, ...a, u], { maxBuffer: 16e6, stdio: ['ignore', 'pipe', 'pipe'] }).toString();
+// chỉ loại link khi trang báo không tồn tại; nhiều cửa hàng chặn máy (403) nhưng người vẫn mở được
+const dead = u => { try { return /^(404|410)$/.test(curl(u, '-o', '/dev/null', '-w', '%{http_code}')); } catch (e) { return e.status === 6 || e.status === 60; } };
+function link(cards, sources, old = {}) {
+  const SRC = new Map(sources.map(s => [s.ten, s])), mem = {}; let left = MAX_READ;
+  for (const c of cards) {
+    const s = SRC.get(c.sn), m = old[c.su], host = new URL(c.su).hostname.replace(/^www\./, '');
+    if (s.link === 'tn') { c.tn = 1; continue; }
+    if (c.u !== c.su) { // link có sẵn trong nguồn: chỉ cần thử một lần
+      const api = /gamerpower\.com\/open\//.test(c.u);
+      if (!(m && m.u === c.u) && !api && dead(c.u)) { mem[c.su] = { u: '', n: 9 }; c.u = c.su; continue; }
+      mem[c.su] = { u: c.u }; continue;
+    }
+    if (m && (m.u || m.n >= 2)) { mem[c.su] = m; if (m.u) c.u = m.u; continue; }
+    if (s.link === 'khong' || left-- <= 0) continue;
+    let u = '';
+    try {
+      execFileSync('sleep', ['1']);
+      let h = curl(c.su, '-f').replace(/<(script|style|nav|header|footer|aside)\b[\s\S]*?<\/\1>/gi, ' ');
+      u = pick(c.n + ' ' + (c.su.split('/').pop() || '').replace(/-/g, ' '), anchors(h), { own: host, solo: s.link === 'mot' });
+      if (u && dead(u)) u = '';
+    } catch {}
+    mem[c.su] = u ? { u } : { u: '', n: (m?.n || 0) + 1 };
+    if (u) c.u = u;
+  }
+  return mem;
+}
+module.exports = { link, value, group, name, words, same, build };
 
 if (require.main === module) {
   const com = read('data/community.json', null), hot = read('data/hot.json', null);
   if (!com?.items || !hot?.items) { console.error('Thiếu dữ liệu, giữ thẻ cũ'); process.exit(1); }
   const r = build(com, read(__dirname + '/sources.json', []), hot.items, read(OUT, {}), read(__dirname + '/bo-qua.json', {}));
-  fs.writeFileSync(OUT, '{"updated":' + JSON.stringify(r.updated) + ',"at":' + JSON.stringify(r.at) + ',"note":' + JSON.stringify(r.note) + ',\n"items":[\n' + r.items.map(x => JSON.stringify(x)).join(',\n') + '\n],\n"seen":' + JSON.stringify(r.seen) + '}\n');
+  const links = link(r.items, read(__dirname + '/sources.json', []), read(OUT, {}).links);
+  fs.writeFileSync(OUT, '{"updated":' + JSON.stringify(r.updated) + ',"at":' + JSON.stringify(r.at) + ',"note":' + JSON.stringify(r.note) + ',\n"items":[\n' + r.items.map(x => JSON.stringify(x)).join(',\n') + '\n],\n"seen":' + JSON.stringify(r.seen) + ',\n"links":' + JSON.stringify(links) + '}\n');
+  console.log('Đi thẳng tới trang deal:', r.items.filter(x => x.u !== x.su).length, '| nhận tại trang nguồn:', r.items.filter(x => x.tn).length);
   console.log(r.note, r.items.length, 'thẻ', r.items.reduce((a, x) => (a[x.sn] = (a[x.sn] || 0) + 1, a), {}));
 }

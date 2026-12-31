@@ -1,5 +1,6 @@
 // Gom bài đăng công khai về deal từ các cộng đồng. Không cần API key. Chưa kiểm chứng.
 const fs = require('fs'), { execFileSync } = require('child_process');
+const { safe, pick, anchors } = require('./links.js');
 const OUT = 'data/community.json';
 const UA = 'san-deal-bot/1.0 (+https://github.com/al1103/San-deal)';
 const get = u => execFileSync('curl', ['-fsSL', '--retry', '2', '-m', '30', '-A', UA, u], { maxBuffer: 16e6, stdio: ['ignore', 'pipe', 'pipe'] }).toString();
@@ -12,11 +13,14 @@ const feed = xml => (xml.match(/<(item|entry)[\s>][\s\S]*?<\/\1>/g) || []).map(b
   title: tag(b, 'title'),
   url: tag(b, 'link') || dec((b.match(/<link[^>]*href="([^"]+)"/) || [])[1]),
   date: tag(b, 'pubDate') || tag(b, 'published') || tag(b, 'updated'),
+  to: dec((b.match(/<ozb:meta[^>]*\surl="([^"]+)"/) || [])[1]), // OzBargain ghi sẵn link của cửa hàng
+  html: ((b.match(/<content:encoded>([\s\S]*?)<\/content:encoded>/) || b.match(/<description>([\s\S]*?)<\/description>/) || [])[1] || '').replace(/^\s*<!\[CDATA\[|\]\]>\s*$/g, ''),
 }));
 // Thêm nguồn mới: thêm một dòng vào tools/sources.json.
 //   lay "het" = lấy mọi bài, "loc" = chỉ lấy bài có từ khoá deal (WANT). kieu: bỏ trống là RSS/Atom.
 //   Không bắt buộc: bo = mẫu tiêu đề cần bỏ, them = từ khoá deal thêm cho riêng nguồn đó,
 //   ngay = giữ bài trong bao nhiêu ngày (mặc định 7), max = giữ tối đa bao nhiêu bài (mặc định 25).
+//   link: cách tìm link deal. "mot" = bài chỉ có link của deal, "tn" = nhận ngay trên trang nguồn, "khong" = trang nguồn chặn máy đọc link.
 //   Các mục the, mac, g, han, vung dùng cho tools/cards.js, xem giải thích ở đầu file đó.
 const SOURCES = JSON.parse(fs.readFileSync(__dirname + '/sources.json'));
 // Nguồn không có RSS: dựng tiêu đề từ đường dẫn bài, bỏ mã bài ở cuối
@@ -25,8 +29,8 @@ const NAMES = new Map(NAME.map(w => [w.toLowerCase(), w]));
 const slug = u => { const w = u.split('/').pop().replace(/-(?:m[v-z]|[mn](?=[a-z]*\d))[a-z0-9]{6,7}$/, '').split('-').map(x => NAMES.get(x) || x).join(' '); return w[0].toUpperCase() + w.slice(1); };
 const PARSE = {
   rss: feed,
-  v2ex: t => JSON.parse(t).map(x => ({ title: x.title, url: x.url, date: x.created * 1000 })),
-  gamerpower: t => JSON.parse(t).map(x => ({ title: x.title, url: x.gamerpower_url, date: x.published_date.replace(' ', 'T') + 'Z', ...(/^\d{4}-/.test(x.end_date) ? { end: x.end_date.replace(' ', 'T') + 'Z' } : {}) })),
+  v2ex: t => JSON.parse(t).map(x => ({ title: x.title, url: x.url, date: x.created * 1000, html: x.content_rendered })),
+  gamerpower: t => JSON.parse(t).map(x => ({ title: x.title, url: x.gamerpower_url, to: x.open_giveaway_url, date: x.published_date.replace(' ', 'T') + 'Z', ...(/^\d{4}-/.test(x.end_date) ? { end: x.end_date.replace(' ', 'T') + 'Z' } : {}) })),
   sitemap: t => (t.match(/<url>[\s\S]*?<\/url>/g) || []).map(b => ({ url: tag(b, 'loc'), date: tag(b, 'lastmod') }))
     .filter(x => x.date && /\/@[^/]+\/[^/]+$/.test(x.url)).map(x => ({ ...x, title: slug(x.url) })),
   hn: t => JSON.parse(t).hits.map(x => ({ title: x.title, url: `https://news.ycombinator.com/item?id=${x.objectID}`, date: x.created_at })),
@@ -44,7 +48,7 @@ let old = { items: [] };
 try { old = JSON.parse(fs.readFileSync(OUT)); } catch {}
 const now = Date.now(), seen = new Map(old.items.map(x => [x.url, x])), status = {};
 let active = [];
-for (const { ten: name, url, kieu = 'rss' } of SOURCES) {
+for (const { ten: name, url, kieu = 'rss', link } of SOURCES) {
   try {
     let n = 0;
     const got = PARSE[kieu](get(url));
@@ -54,6 +58,9 @@ for (const { ten: name, url, kieu = 'rss' } of SOURCES) {
       if (!u || !title || !ok(name, title)) continue;
       const o = seen.get(u) || { title, url: u, source: name, date: (isNaN(t) ? new Date(now) : t).toISOString() };
       if (r.end && !isNaN(Date.parse(r.end))) o.end = new Date(r.end).toISOString();
+      // link tới thẳng nơi nhận deal, nếu nguồn có ghi ngay trong dữ liệu
+      const own = new URL(u).hostname.replace(/^www\./, ''), to = kieu === 'gamerpower' ? clean(r.to) : safe(r.to, own) || (link !== 'bai' && r.html ? pick(title, anchors(r.html), { own, solo: link === 'mot' }) : '');
+      if (to) o.link = to;
       seen.set(u, o);
       if (isNaN(t) || now - t < rule(name).age) n++; // chỉ đếm bài còn trong hạn giữ
     }
