@@ -5,7 +5,8 @@
 // tools/bo-qua.json: bài không đưa lên thẻ, kèm lý do (đã hết hạn hoặc đã có thẻ viết tay).
 //   link = cách tìm link deal, xem tools/community.js và tools/links.js
 //   mac = loại mặc định khi cả nguồn là đồ miễn phí, g = nhóm mặc định, han = số giờ deal còn hiệu lực, vung = nước mà nguồn viết cho
-const fs = require('fs'), { execFile } = require('child_process'), { safe, pick, anchors } = require('./links.js');
+const fs = require('fs'), { execFile } = require('child_process'), { exact, pick, anchors } = require('./links.js');
+const wrong = (g, title, u) => g === 'game' && /store\.steampowered\.com|gog\.com|store\.epicgames\.com/.test(u || '') && !/giveaway/.test(u) && !exact(title, u); // link cửa hàng trỏ sang DLC hay gói khác
 const read = (f, d) => { try { return JSON.parse(fs.readFileSync(f)); } catch { return d; } };
 const OUT = 'data/auto.json', PER_SOURCE = 20, now = Date.now();
 const vn = t => new Date(+new Date(t) + 7 * 36e5).toISOString().slice(0, 10), today = vn(now);
@@ -57,7 +58,7 @@ function name(t) {
   return cut(s[0].toUpperCase() + s.slice(1), 90);
 }
 // Bỏ trùng: so các từ chính của tên, không tính từ chung
-const STOP = new Set('free giveaway giveaways the a an to on of for in at with is and or by get claim your new now pc mac ios android windows epic games game store steam gog itchio itch io indiegala mobile keep was off discount deal license licence key code full version lifetime year years month months day days week 24 hours hour pro plus how use try join mien phi cho android app google play apple us my edition personal professional download software from up'.split(' '));
+const STOP = new Set('free giveaway giveaways the a an to on of for in at with is and or by get claim your new now pc mac ios android windows epic games game store steam gog itchio itch io indiegala mobile keep was off discount deal license licence key code full version lifetime year years month months day days week 24 hours hour pro plus how use try join mien phi cho android app google play apple us my edition personal professional download software from up grab copy drm limited drop'.split(' '));
 const words = s => new Set(s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/['’]/g, '').match(/[a-z0-9]+|[\u4e00-\u9fff]{2,}/g)?.filter(w => !STOP.has(w)) || []);
 const inside = (a, b) => a.size && [...a].every(x => b.has(x));
 const tier = r => /^(free|gift|trial)$/.test(r.k) ? 0 : r.k === 'credit' ? 1 : 2;
@@ -85,9 +86,10 @@ function build({ items, active }, sources, hot, old, skip = {}) {
     const g = s.the === 'nhan' && /mcdonald/i.test(x.title) ? s.g : group(x.title, s.g); if (!g) continue;
     const n = name(x.title), h = s.han || (/\b24 hours\b|24 小时/i.test(x.title) ? 24 : 0), e = x.end || (h && new Date(Date.parse(x.date) + h * 36e5).toISOString());
     const code = (x.title.match(/\b(?:[Cc]ode|CODE|[Pp]romo|PROMO|[Cc]oupon)\s*:?\s+([A-Z][A-Z0-9]{3,19})\b/) || [])[1];
+    const lk = wrong(g, x.title, x.link) ? '' : x.link;
     const zh = /[\u4e00-\u9fff]{3}/.test(x.title), where = s.vung || (/telkomsel|gopay|\bdana\b|shopeefood|seabank|idwebhost|jago|shopee/i.test(x.title) ? 'Indonesia' : '');
     const d = [n.endsWith('…') ? cut(x.title, 160) + (/[.!]$/.test(x.title) ? '' : '.') : '', where ? `Dành cho người dùng ở ${where}.` : '', zh ? 'Bài tiếng Trung.' : '', 'Điều kiện và hạn xem trong bài gốc.'].filter(Boolean).join(' ');
-    all.push({ id: id(x.url), n, v: r.v, ...(code ? { code } : {}), ...(r.was ? { was: r.was } : {}), d, u: x.link || x.url, sn: x.source, su: x.url, g, k: code && r.k === 'sale' ? 'code' : r.k, a: g === 'dev' ? 'ds' : g === 'ai' ? 'pds' : 'p',
+    all.push({ id: id(x.url), n, v: r.v, ...(code ? { code } : {}), ...(r.was ? { was: r.was } : {}), d, u: lk || x.url, sn: x.source, su: x.url, g, k: code && r.k === 'sale' ? 'code' : r.k, a: g === 'dev' ? 'ds' : g === 'ai' ? 'pds' : 'p',
       ...(r.tk ? { tk: 1 } : {}), ...(e ? { e } : {}), auto: 1, xc: 1, t: seenAt[x.url] || (first ? vn(x.date) : today), c: today, p: vn(x.date), w: words(n), epic: /\bepic\b/i.test(x.title), at: Date.parse(x.date) });
   }
   // Game đã hết hạn: bài có hạn đã qua, thẻ viết tay hết hạn, hoặc game Epic không còn trong danh sách đang phát của GamerPower
@@ -100,7 +102,7 @@ function build({ items, active }, sources, hot, old, skip = {}) {
     if (gone(r)) continue;
     const twin = out.concat(hand).find(o => same(r, o));
     if (twin) { // cùng một game miễn phí ở nguồn khác: mượn link cửa hàng của bài đó
-      if (twin.auto && twin.u === twin.su && r.u !== r.su && r.g === 'game' && tier(r) === 0 && tier(twin) === 0 && r.w.size > 1) twin.u = r.u;
+      if (twin.auto && twin.u === twin.su && r.u !== r.su && r.g === 'game' && tier(r) === 0 && tier(twin) === 0 && r.w.size > 1 && exact(twin.n, r.u)) twin.u = r.u;
       continue;
     }
     if ((count[r.sn] = (count[r.sn] || 0) + 1) > (SRC.get(r.sn).max || PER_SOURCE)) continue;
@@ -125,7 +127,7 @@ async function link(cards, sources, old = {}) {
   const SRC = new Map(sources.map(s => [s.ten, s])), mem = {}, host = u => new URL(u).hostname.replace(/^www\./, ''), queue = {};
   let left = MAX_READ;
   async function one(c) {
-    const s = SRC.get(c.sn), m = old[c.su];
+    const s = SRC.get(c.sn), m = wrong(c.g, c.n, old[c.su]?.u) ? undefined : old[c.su];
     if (c.u !== c.su) { // link có sẵn trong nguồn: chỉ cần thử một lần. Link /open/ của GamerPower dành cho người bấm, máy không mở
       if ((m && m.u === c.u) || /gamerpower\.com\/open\//.test(c.u) || !await gone(c.u)) { mem[c.su] = { u: c.u }; return; }
       mem[c.su] = { u: '', n: 9 }; c.u = c.su; return;
@@ -137,6 +139,7 @@ async function link(cards, sources, old = {}) {
       await wait((s.cho || 1) * 1000);
       const h = (await curl(c.su, '-f')).replace(/<(script|style|nav|header|footer|aside)\b[\s\S]*?<\/\1>/gi, ' ');
       u = pick(c.n + ' ' + (c.su.split('/').pop() || '').replace(/-/g, ' '), anchors(h), { own: host(c.su), solo: s.link === 'mot' });
+      if (wrong(c.g, c.n, u)) u = '';
       if (u && await gone(u)) { console.log('Link không còn:', u.slice(0, 120)); u = ''; }
     } catch (e) { console.log('Không đọc được bài:', c.su.slice(0, 90), String(e.message).trim().split('\n').pop().slice(0, 120)); return; } // lỗi mạng thì lần sau đọc lại
     mem[c.su] = u ? { u } : { u: '', n: (m?.n || 0) + 1 };
