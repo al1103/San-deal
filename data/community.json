@@ -1,30 +1,31 @@
 {
- "updated": "2026-12-31T13:26:21.081Z",
+ "updated": "2027-01-01T01:32:08.572Z",
  "status": {
   "OzBargain": 30,
-  "The Software Shop": "lỗi",
+  "The Software Shop": 15,
   "Keyslo": "lỗi",
   "SharewareOnSale": 20,
   "Giveaway of the Day": 7,
-  "HotUKDeals": 18,
-  "IndieGameBundles": "lỗi",
-  "LowEndTalk": 11,
+  "HotUKDeals": 17,
+  "IndieGameBundles": 9,
+  "LowEndTalk": 10,
   "LowEndBox": 1,
   "gHacks": 1,
   "NodeSeek": 0,
   "Appinn": 1,
-  "linux.do": 4,
-  "V2EX": 3,
-  "Hacker News": 0,
-  "GamerPower": 8,
-  "GG.deals": 8,
-  "Voz Phần mềm": 2,
+  "linux.do": 9,
+  "V2EX": 0,
+  "Hacker News": 1,
+  "GamerPower": 9,
+  "GG.deals": 4,
+  "Voz Phần mềm": 3,
   "Voz App di động": 4,
   "Voz AI": 2,
-  "Revesery": 58
+  "Revesery": 59
  },
  "active": [
-  "Another Crab's Treasure (Epic Games) Giveaway",
+  "Mark of the Deep (Mobile) Giveaway",
+  "PAYDAY 3 (Epic Games) Giveaway",
   "Anna's Quest (GOG) Giveaway",
   "Two Skateboards Driving Simulator (Epic Games) Giveaway",
   "Together After Dark (Epic Games) Giveaway",
@@ -32,9 +33,6 @@
   "Labyrinthine Dreams (Itch.io) Giveaway",
   "What Happened to Squad 7 (Itch.io) Giveaway",
   "Exit Limbo: Opening (IndieGala) Giveaway",
-  "Calico (Mobile) Giveaway",
-  "NIGHTBELL (Itch.io) Giveaway",
-  "Dire Echo (itchio) Giveaway",
   "Liminal Lane (itch.io) Giveaway",
   "Easy as Pi (Itch.io) Giveaway",
   "Assassin at Crimson Keep (itch.io) Giveaway",
@@ -43,11 +41,9 @@
   "The Lost Painter (itchio) Giveaway",
   "Maze Burrow (itch.io) Giveaway",
   "Courier of the Dead (Epic Games) Giveaway",
-  "Bunnyhop (Epic Games) Giveaway",
   "Will Glow the Wisp (itchio) Giveaway",
   "PInlody Midnight Gold (Epic Games) Giveaway",
   "Wondering Heart (Epic Games) Giveaway",
-  "Rulebound (itch.io) Giveaway",
   "Mysterious House (IndieGala) Giveaway",
   "My Darkest Witch (IndieGala) Giveaway",
   "ANCIENT EVIL (IndieGala) Giveaway",
@@ -60,6 +56,161 @@
   "Dual Chroma: Academy Carols (itch.io) Giveaway"
  ],
  "items": [
+  {
+   "title": "Shift Code for All Borderlands Franchise Games - 5 Golden/Skeleton Keys @ Gearbox Software",
+   "url": "https://www.ozbargain.com.au/node/991277",
+   "source": "OzBargain",
+   "date": "2027-01-01T01:27:07.000Z",
+   "link": "https://shift.gearboxsoftware.com/rewards"
+  },
+  {
+   "title": "Free bus travel 24/7 for Disabled Bus Pass holders - Southampton + Telford & Wrekin (ahead of England rollout)",
+   "url": "https://www.hotukdeals.com/deals/free-bus-travel-247-for-disabled-bus-pass-holders-southampton-telford-wrekin-ahead-of-england-rollout-5079013",
+   "source": "HotUKDeals",
+   "date": "2027-01-01T01:19:19.000Z",
+   "link": "https://newsroom.telford.gov.uk/news/council-to-lift-bus-travel-restrictions-for-disabled-passengers-ahead-of-national-rollout"
+  },
+  {
+   "title": "[iOS] Free Lifetime Unlock: Pivots, Color Match Puzzle (Was $22.99) @ Apple App Store",
+   "url": "https://www.ozbargain.com.au/node/991272",
+   "source": "OzBargain",
+   "date": "2027-01-01T00:36:54.000Z",
+   "link": "https://apps.apple.com/redeem?code=OZBARGAIN&ctx=offercodes&id=1662219433"
+  },
+  {
+   "title": "Free One Day Pass - Gym, Pool, Sauna & Steam Room (Over 18s onlly)",
+   "url": "https://www.hotukdeals.com/deals/free-one-day-pass-gym-pool-sauna-steam-room-over-18s-only-5078974",
+   "source": "HotUKDeals",
+   "date": "2027-01-01T00:12:56.000Z"
+  },
+  {
+   "title": "收个voxi优惠码",
+   "url": "https://linux.do/t/topic/3463245",
+   "source": "linux.do",
+   "date": "2027-01-01T00:11:22.000Z"
+  },
+  {
+   "title": "How to claim 10 billion free AI tokens a day",
+   "url": "https://revesery.com/@calvin/how-to-claim-10-billion-free-ai-tokens-a-day-myc64oa6",
+   "source": "Revesery",
+   "date": "2026-12-31T23:01:33.593Z"
+  },
+  {
+   "title": "Free 5k hosted training credits",
+   "url": "https://news.ycombinator.com/item?id=51139868",
+   "source": "Hacker News",
+   "date": "2026-12-31T22:54:34.000Z"
+  },
+  {
+   "title": "MNML Analog Warch Face (WearOS)",
+   "url": "https://www.hotukdeals.com/deals/mnml-analog-warch-face-wearos-5078924",
+   "source": "HotUKDeals",
+   "date": "2026-12-31T22:19:15.000Z"
+  },
+  {
+   "title": "[Chia sẻ] Phần mềm upscale video AI 480p/720p lên 4K không dính watermark miễn phí",
+   "url": "https://voz.vn/t/chia-se-phan-mem-upscale-video-ai-480p-720p-len-4k-khong-dinh-watermark-mien-phi.1295079/",
+   "source": "Voz Phần mềm",
+   "date": "2026-12-31T20:08:43.000Z"
+  },
+  {
+   "title": "Free Chocomel Chocolate Milk Drink 300ml / 750ml",
+   "url": "https://www.hotukdeals.com/deals/free-chocomel-chocolate-milk-drink-300ml-750ml-5078858",
+   "source": "HotUKDeals",
+   "date": "2026-12-31T20:05:39.000Z"
+  },
+  {
+   "title": "Teen Wolf (1985) - Free to Stream with Ads @ YouTube Movies & TV Channel",
+   "url": "https://www.ozbargain.com.au/node/991251",
+   "source": "OzBargain",
+   "date": "2026-12-31T19:23:53.000Z"
+  },
+  {
+   "title": "Free Calls From 90% of all BT Phone Boxes (100% Early 2027)",
+   "url": "https://www.hotukdeals.com/deals/free-calls-from-all-bt-phone-boxes-5078817",
+   "source": "HotUKDeals",
+   "date": "2026-12-31T19:18:29.000Z"
+  },
+  {
+   "title": "【抽奖】送一份 WorkBuddy 积分兑换码，新年快乐！",
+   "url": "https://linux.do/t/topic/3462959",
+   "source": "linux.do",
+   "date": "2026-12-31T18:24:56.000Z"
+  },
+  {
+   "title": "喜加一｜EPIC 限免（1.1）：「收获日 3」",
+   "url": "https://linux.do/t/topic/3462744",
+   "source": "linux.do",
+   "date": "2026-12-31T16:45:57.000Z"
+  },
+  {
+   "title": "EPIC喜+1 | 免费领取《收获日3》【截止至1月8日0点】",
+   "url": "https://linux.do/t/topic/3462718",
+   "source": "linux.do",
+   "date": "2026-12-31T16:37:06.000Z"
+  },
+  {
+   "title": "宝可梦机场之新一月免费兑换码之猜猜我是谁(2027年)",
+   "url": "https://linux.do/t/topic/3462713",
+   "source": "linux.do",
+   "date": "2026-12-31T16:34:13.000Z"
+  },
+  {
+   "title": "Stark Bodyweight - Android App (105 Bodyweight Exercises Presented In HD Video)",
+   "url": "https://www.hotukdeals.com/deals/stark-bodyweight-105-bodyweight-exercises-presented-in-hd-video-5078716",
+   "source": "HotUKDeals",
+   "date": "2026-12-31T16:31:44.000Z"
+  },
+  {
+   "title": "PAYDAY 3 is FREE on Epic Games Store THIS WEEK ONLY",
+   "url": "https://www.indiegamebundles.com/payday-3-is-free-on-epic-games-store-this-week-only/",
+   "source": "IndieGameBundles",
+   "date": "2026-12-31T16:13:49.000Z"
+  },
+  {
+   "title": "[PC] PAYDAY 3 - Free to Keep (Epic Games)",
+   "url": "https://www.hotukdeals.com/deals/pc-payday-3-free-to-keep-epic-games-5078678",
+   "source": "HotUKDeals",
+   "date": "2026-12-31T16:00:01.000Z"
+  },
+  {
+   "title": "Mark of the Deep (Android) - Free to Keep",
+   "url": "https://www.hotukdeals.com/deals/mark-of-the-deep-android-free-to-keep-5078684",
+   "source": "HotUKDeals",
+   "date": "2026-12-31T16:00:00.000Z"
+  },
+  {
+   "title": "[Android, Epic] Free - Mark of the Deep @ Epic Games",
+   "url": "https://www.ozbargain.com.au/node/991246",
+   "source": "OzBargain",
+   "date": "2026-12-31T15:18:52.000Z",
+   "link": "https://store.epicgames.com/p/mark-of-the-deep-android-ddf622"
+  },
+  {
+   "title": "[PC, Epic] Free - PAYDAY 3 @ Epic Games",
+   "url": "https://www.ozbargain.com.au/node/991245",
+   "source": "OzBargain",
+   "date": "2026-12-31T15:04:06.000Z",
+   "link": "https://store.epicgames.com/p/payday-3"
+  },
+  {
+   "title": "免费获取一个美国号码,可以使用7个月（需要绑卡，好像是虚拟卡也可以）",
+   "url": "https://linux.do/t/topic/3462251",
+   "source": "linux.do",
+   "date": "2026-12-31T14:58:16.000Z"
+  },
+  {
+   "title": "gpt business记得领12月份的credit活动",
+   "url": "https://linux.do/t/topic/3462143",
+   "source": "linux.do",
+   "date": "2026-12-31T14:32:50.000Z"
+  },
+  {
+   "title": "美区账号ios账号 一个月免费的Google AI Pro 免费试用",
+   "url": "https://linux.do/t/topic/3462072",
+   "source": "linux.do",
+   "date": "2026-12-31T14:15:01.000Z"
+  },
   {
    "title": "Zcode 已经可以领鸡蛋了",
    "url": "https://linux.do/t/topic/3461814",
@@ -102,6 +253,22 @@
    "source": "LowEndBox",
    "date": "2026-12-31T12:00:59.000Z",
    "link": "https://www.racknerd.com/specials"
+  },
+  {
+   "title": "Mark of the Deep (Mobile) Giveaway",
+   "url": "https://www.gamerpower.com/mark-of-the-deep-mobile-epic-games-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-31T11:35:48.000Z",
+   "end": "2027-01-07T23:59:00.000Z",
+   "link": "https://www.gamerpower.com/open/mark-of-the-deep-mobile-epic-games-giveaway"
+  },
+  {
+   "title": "PAYDAY 3 (Epic Games) Giveaway",
+   "url": "https://www.gamerpower.com/payday-3-epic-games-giveaway",
+   "source": "GamerPower",
+   "date": "2026-12-31T11:06:14.000Z",
+   "end": "2027-01-07T23:59:00.000Z",
+   "link": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway"
   },
   {
    "title": "How to get free AI videos every day with Google",
@@ -165,10 +332,35 @@
    "date": "2026-12-31T08:42:47.000Z"
   },
   {
+   "title": "[iOS, iPadOS] Verba: English Vocabulary, Lifetime Pro Free with Code (Was $59.99) @ Apple App Store",
+   "url": "https://www.ozbargain.com.au/node/991231",
+   "source": "OzBargain",
+   "date": "2026-12-31T08:35:22.000Z",
+   "link": "https://apps.apple.com/au/app/id6820494280"
+  },
+  {
    "title": "Free Orbit Steps iOS App",
    "url": "https://www.hotukdeals.com/deals/orbit-steps-ios-app-free-was-paid-at-app-store-5078268",
    "source": "HotUKDeals",
    "date": "2026-12-31T08:32:43.000Z"
+  },
+  {
+   "title": "Giveaway – Aiseesoft Screen Recorder: Free 1-year License Code – Full Version for Windows",
+   "url": "https://thesoftware.shop/aiseesoft-screen-recorder-full-version-freebie/",
+   "source": "The Software Shop",
+   "date": "2026-12-31T08:30:58.000Z"
+  },
+  {
+   "title": "Giveaway #2 – Simply Good Pictures 7: Free Serial Number | Automatic Photo Optimization Tool – for Windows",
+   "url": "https://thesoftware.shop/simply-good-pictures-5-review-full-version-key/",
+   "source": "The Software Shop",
+   "date": "2026-12-31T08:11:59.000Z"
+  },
+  {
+   "title": "Giveaway – iReaShare Data Wipe: Free License Key | Secure File Shredder & Hard Drive Eraser Software – for Windows",
+   "url": "https://thesoftware.shop/ireashare-data-wipe-review-download-sale-giveaway/",
+   "source": "The Software Shop",
+   "date": "2026-12-31T08:05:30.000Z"
   },
   {
    "title": "Degoo Premium: Lifetime 1TB Backup Plan (62% discount)",
@@ -213,6 +405,18 @@
    "date": "2026-12-31T08:00:00.000Z"
   },
   {
+   "title": "Giveaway #1 – Vov Sticky Notes 11: Free License Key | Lifetime Full Version for Windows",
+   "url": "https://thesoftware.shop/vov-sticky-notes-license-key-giveaway/",
+   "source": "The Software Shop",
+   "date": "2026-12-31T07:58:03.000Z"
+  },
+  {
+   "title": "Up to 81% Off – Vov Sticky Notes: Lifetime License | Digital Stickers & Reminders Creator – for Windows",
+   "url": "https://thesoftware.shop/vov-sticky-notes-review-download-discount-coupon-giveaway/",
+   "source": "The Software Shop",
+   "date": "2026-12-31T07:56:01.000Z"
+  },
+  {
    "title": "【富可敌国】【9key多商户入驻的Token交易市场】每天送【2000万Token!!!】共释放【10000亿免费Token！！】另征集佬友们：哪些是你们更喜爱的模型？征集后增加大家更为喜爱模型的Token免费送！！！",
    "url": "https://linux.do/t/topic/3460328",
    "source": "linux.do",
@@ -224,6 +428,12 @@
    "url": "https://linux.do/t/topic/3460108",
    "source": "linux.do",
    "date": "2026-12-31T07:12:04.000Z"
+  },
+  {
+   "title": "Giveaway – Geekersoft Compressor VIP: Free 1-year License Key | Image & Video Compression Tool – for Windows",
+   "url": "https://thesoftware.shop/geekersoft-compressor-review-download-free-key-giveaway/",
+   "source": "The Software Shop",
+   "date": "2026-12-31T06:53:08.000Z"
   },
   {
    "title": "Claim a Changi Transit Voucher (up to S$20) When You Travel with Singapore Airlines & Transit through Singapore @ Changi Airport",
@@ -680,12 +890,6 @@
    "link": "https://www.bigfinish.com/ranges/v/doctor-who-short-trips"
   },
   {
-   "title": "EPIC喜+1 | 假日特卖第14款免费领取《岛屿生存者》【仅24小时】【截止至12月31日0点】",
-   "url": "https://linux.do/t/topic/3452131",
-   "source": "linux.do",
-   "date": "2026-12-29T17:05:21.000Z"
-  },
-  {
    "title": "Jazz Fusion Album Download - Mark Wingfield - Shades Of Light (2027) - Free for a limited time",
    "url": "https://www.hotukdeals.com/deals/jazz-fusion-album-download-mark-wingfield-shades-of-light-2027-free-for-a-limited-time-5077001",
    "source": "HotUKDeals",
@@ -696,12 +900,6 @@
    "url": "https://www.indiegamebundles.com/the-survivalists-is-free-on-epic-games-store/",
    "source": "IndieGameBundles",
    "date": "2026-12-29T16:08:55.000Z"
-  },
-  {
-   "title": "[PC] The Survivalists - Free to Keep",
-   "url": "https://www.hotukdeals.com/deals/pc-the-survivalists-free-to-keep-epic-games-5076926",
-   "source": "HotUKDeals",
-   "date": "2026-12-29T16:00:00.000Z"
   },
   {
    "title": "[PC, Epic] Free - The Survivalists @ Epic Games",
@@ -715,12 +913,6 @@
    "url": "https://www.v2ex.com/t/1268615",
    "source": "V2EX",
    "date": "2026-12-29T14:56:37.000Z"
-  },
-  {
-   "title": "国家超算中心每天领取3000万token",
-   "url": "https://linux.do/t/topic/3451530",
-   "source": "linux.do",
-   "date": "2026-12-29T14:34:22.000Z"
   },
   {
    "title": "All Passengers Buckle Up's FREE Steam demo reaches new heights, with 325K concurrent players!",
@@ -747,18 +939,6 @@
    "date": "2026-12-29T13:35:04.000Z"
   },
   {
-   "title": "[未验证]一些GPT Business(Team) 用户可领的Credit",
-   "url": "https://linux.do/t/topic/3450980",
-   "source": "linux.do",
-   "date": "2026-12-29T12:25:01.000Z"
-  },
-  {
-   "title": "Free Spider-Man Brand New Day PSN Avatars w/code (available to all members)",
-   "url": "https://www.hotukdeals.com/deals/free-spider-man-brand-new-day-psn-avatars-5076774",
-   "source": "HotUKDeals",
-   "date": "2026-12-29T11:12:41.000Z"
-  },
-  {
    "title": "This brutal side-scrolling beat 'em up is now FREE to keep on IndieGala!",
    "url": "https://gg.deals/freebie/this-brutal-side-scrolling-beat-em-up-is-now-free-to-keep-on-indiegala/",
    "source": "GG.deals",
@@ -770,12 +950,6 @@
    "source": "GamerPower",
    "date": "2026-12-29T11:06:57.000Z",
    "end": "2026-12-30T23:59:00.000Z"
-  },
-  {
-   "title": "用推荐码免费领取claude5000积分，实测可以多账号领取（无aff）",
-   "url": "https://linux.do/t/topic/3450249",
-   "source": "linux.do",
-   "date": "2026-12-29T09:29:34.000Z"
   },
   {
    "title": "Gamesplanet's weekly sale offers up to 90% off Ubisoft games & more",
@@ -857,12 +1031,6 @@
    "link": "https://apps.apple.com/us/app/photowoven-nas-photo-gallery/id6832548855"
   },
   {
-   "title": "免费美国短信号码7个月",
-   "url": "https://linux.do/t/topic/3448506",
-   "source": "linux.do",
-   "date": "2026-12-29T05:09:50.000Z"
-  },
-  {
    "title": "Giveaway #2 – Picture Doctor 4: Free License Key | A Damaged-Photo Repair Software – for Windows",
    "url": "https://thesoftware.shop/softorbits-picture-doctor-review-donwload-discount-coupon/",
    "source": "The Software Shop",
@@ -918,24 +1086,6 @@
    "date": "2026-12-29T03:38:01.000Z"
   },
   {
-   "title": "GPT2.6生图free测高负载(6k张)",
-   "url": "https://linux.do/t/topic/3447954",
-   "source": "linux.do",
-   "date": "2026-12-29T03:33:06.000Z"
-  },
-  {
-   "title": "Solare 免费机——好消息抢到了，坏消息被墙了",
-   "url": "https://linux.do/t/topic/3447902",
-   "source": "linux.do",
-   "date": "2026-12-29T03:26:33.000Z"
-  },
-  {
-   "title": "免费薅云主机",
-   "url": "https://linux.do/t/topic/3447888",
-   "source": "linux.do",
-   "date": "2026-12-29T03:25:08.000Z"
-  },
-  {
    "title": "9HTTP 海外代理 IP✅ 注册即可免费试用 500M✅ 动态静态 7 折优惠",
    "url": "https://www.v2ex.com/t/1268427",
    "source": "V2EX",
@@ -952,12 +1102,6 @@
    "url": "https://thesoftware.shop/coolmuster-heic-converter-review-download-discount-giveaway/",
    "source": "The Software Shop",
    "date": "2026-12-29T03:07:40.000Z"
-  },
-  {
-   "title": "Progress Watch Face (WearOS)",
-   "url": "https://www.hotukdeals.com/deals/progress-watch-face-wearos-5076506",
-   "source": "HotUKDeals",
-   "date": "2026-12-29T00:06:21.000Z"
   },
   {
    "title": "How to get 2 months of Google AI Pro free",
@@ -1003,28 +1147,10 @@
    "link": "https://learning.sap.com/joule-studio-certification"
   },
   {
-   "title": "Free 1 Month ChatGPT Business [Standard Seat] - With Code",
-   "url": "https://www.hotukdeals.com/deals/free-month-chatgpt-business-standard-seat-5076234",
-   "source": "HotUKDeals",
-   "date": "2026-12-28T16:41:07.000Z"
-  },
-  {
    "title": "Alien: Isolation is FREE on Epic Games Store",
    "url": "https://www.indiegamebundles.com/alien-isolation-is-free-on-epic-games-store-2/",
    "source": "IndieGameBundles",
    "date": "2026-12-28T16:08:17.000Z"
-  },
-  {
-   "title": "[PC] Alien: Isolation - Free to Keep (Epic)",
-   "url": "https://www.hotukdeals.com/deals/pc-alien-isolation-free-to-keep-epic-games-5076172",
-   "source": "HotUKDeals",
-   "date": "2026-12-28T16:00:36.000Z"
-  },
-  {
-   "title": "List of Free Courses: Cisco, Copilot, Claude, SketchUp, Airtable, Angular, n8n, Hermes AI, C++, PHP, Python, Shopify & More",
-   "url": "https://www.hotukdeals.com/deals/list-of-free-courses-cisco-copilot-claude-sketchup-airtable-angular-n8n-hermes-ai-c-php-python-shopify-more-5076200",
-   "source": "HotUKDeals",
-   "date": "2026-12-28T15:43:04.000Z"
   },
   {
    "title": "Giveaway #3 – Privacy Protector for Windows 11 v14.0: Free License Key | All Microsoft Tracking Services Disabler – for Windows 11/10",
@@ -1052,34 +1178,10 @@
    "date": "2026-12-28T14:45:43.000Z"
   },
   {
-   "title": "83% Off – WonderFox DVD Ripper Pro: Lifetime License | The Real No. 1 Speed Smart DVD Ripping Software – for Windows",
-   "url": "https://thesoftware.shop/wonderfox-dvd-ripper-pro-review-coupon/",
-   "source": "The Software Shop",
-   "date": "2026-12-28T14:45:23.000Z"
-  },
-  {
    "title": "Mirror's Edge Catalyst is a steal at 95% off on Steam, Epic & EA's store",
    "url": "https://gg.deals/deal/mirrors-edge-catalyst-is-a-steal-at-95-off-on-steam-epic-eas-store/",
    "source": "GG.deals",
    "date": "2026-12-28T14:40:00.000Z"
-  },
-  {
-   "title": "[NEW KEY #31] Giveaway – Photo Watermark Software v8.3: Free License Key | Full Version – for Windows",
-   "url": "https://thesoftware.shop/photo-watermark-software-key-giveaway/",
-   "source": "The Software Shop",
-   "date": "2026-12-28T14:33:15.000Z"
-  },
-  {
-   "title": "50% Off – Photo Watermark Software: Lifetime License | Easy-to-use Photo Watermark Software – for Windows",
-   "url": "https://thesoftware.shop/photo-watermark-software-key-review-coupon/",
-   "source": "The Software Shop",
-   "date": "2026-12-28T14:30:43.000Z"
-  },
-  {
-   "title": "Giveaway – Vovsoft HTTP Requester 6.7: Free License Key | An Easy-to-Use Requester for POST and GET Queries – for Windows",
-   "url": "https://thesoftware.shop/vovsoft-http-requester-review-download-sale-giveaway/",
-   "source": "The Software Shop",
-   "date": "2026-12-28T14:17:51.000Z"
   },
   {
    "title": "Grab your FREE Path of Exile 2 Conquerors of Wraeclast Mystery Box while you can!",
@@ -1118,18 +1220,6 @@
    "url": "https://lowendtalk.com/discussion/225642/petrosky-new-year-sale-25-off-kvm-vps-canada-france-starting-at-5-24-mo",
    "source": "LowEndTalk",
    "date": "2026-12-28T10:38:56.000Z"
-  },
-  {
-   "title": "FREE Canva Pro (Canva for Nonprofits) - Up to 50 Users for Registered UK Charities & Nonprofits",
-   "url": "https://www.hotukdeals.com/deals/free-canva-pro-canva-for-nonprofits-up-to-50-users-for-registered-uk-charities-nonprofits-5075953",
-   "source": "HotUKDeals",
-   "date": "2026-12-28T10:32:27.000Z"
-  },
-  {
-   "title": "FREE 25 AI Videos in Google Vids [For All Personal Google Accounts]",
-   "url": "https://www.hotukdeals.com/deals/free-25-ai-videos-in-google-vids-for-all-personal-google-accounts-5075934",
-   "source": "HotUKDeals",
-   "date": "2026-12-28T10:23:24.000Z"
   },
   {
    "title": "xKiro mở free usage 4 model GPT , anh em tranh thủ test",
@@ -1204,30 +1294,10 @@
    "date": "2026-12-28T08:00:00.000Z"
   },
   {
-   "title": "Missing Link (2019) - Free to Stream with Ads @ YouTube Movies & TV Channel",
-   "url": "https://www.ozbargain.com.au/node/990870",
-   "source": "OzBargain",
-   "date": "2026-12-28T05:11:04.000Z"
-  },
-  {
-   "title": "[PC, Epic] Free - Two Skateboards Driving Simulator @ Epic Games",
-   "url": "https://www.ozbargain.com.au/node/990864",
-   "source": "OzBargain",
-   "date": "2026-12-28T04:38:25.000Z",
-   "link": "https://store.epicgames.com/p/two-skateboards-driving-simulator-c0ea1f"
-  },
-  {
    "title": "赛博领鸡蛋：Epic 免费送《纪念碑谷 3》，仅限 24 小时",
    "url": "https://www.appinn.com/epic-monument-valley-3-free/",
    "source": "Appinn",
    "date": "2026-12-28T02:55:46.000Z"
-  },
-  {
-   "title": "Free Printable Family Escape Room PDF @ Tidy Plan Sheets via Payhip",
-   "url": "https://www.ozbargain.com.au/node/990826",
-   "source": "OzBargain",
-   "date": "2026-12-27T23:02:27.000Z",
-   "link": "https://payhip.com/b/ZqI51"
   },
   {
    "title": "How to get 300 free credits on Sumus",
@@ -1254,12 +1324,6 @@
    "date": "2026-12-27T18:54:14.000Z"
   },
   {
-   "title": "1 Free Value Pizza @ Domino's",
-   "url": "https://www.ozbargain.com.au/node/990814",
-   "source": "OzBargain",
-   "date": "2026-12-27T18:47:09.000Z"
-  },
-  {
    "title": "Two Skateboards Driving Simulator (Epic Games) Giveaway",
    "url": "https://www.gamerpower.com/two-skateboards-driving-simulator-epic-games-giveaway",
    "source": "GamerPower",
@@ -1280,24 +1344,10 @@
    "date": "2026-12-27T16:09:30.000Z"
   },
   {
-   "title": "[PC, Epic] Free - Monument Valley 3 @ Epic Games",
-   "url": "https://www.ozbargain.com.au/node/990810",
-   "source": "OzBargain",
-   "date": "2026-12-27T15:23:17.000Z",
-   "link": "https://store.epicgames.com/p/monument-valley-3-e8f642"
-  },
-  {
    "title": "App xem Youtube/Phim/Nhạc không quảng cáo 3 in 1 - có tặng key",
    "url": "https://voz.vn/t/app-xem-youtube-phim-nhac-khong-quang-cao-3-in-1-co-tang-key.1287398/",
    "source": "Voz App di động",
    "date": "2026-12-27T11:46:39.000Z"
-  },
-  {
-   "title": "[Android, WearOS] DADAM45: Graphic Watch Face Free / 5 Discounted Watch Faces $0.15-$0.17 Each @ Google Play",
-   "url": "https://www.ozbargain.com.au/node/990783",
-   "source": "OzBargain",
-   "date": "2026-12-27T09:24:34.000Z",
-   "link": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dadam45"
   },
   {
    "title": "Password Boss Premium lifetime subscription [5 Devices] (66% discount)",
@@ -1524,30 +1574,6 @@
    "url": "https://revesery.com/@calvin/how-to-get-6-months-of-google-ai-pro-free-my261jdl",
    "source": "Revesery",
    "date": "2026-12-24T23:01:31.292Z"
-  },
-  {
-   "title": "Giveaway: Franzis CutOut 10 Pro (Lifetime) – The Cutting-Out Software for Professionals",
-   "url": "https://keyslo.com/giveaway-franzis-cutout-10-pro-lifetime-the-cutting-out-software-for-professionals/",
-   "source": "Keyslo",
-   "date": "2026-12-24T21:39:17.000Z"
-  },
-  {
-   "title": "Giveaway: AOMEI FastRecovery Pro (1-Year) – Recover Deleted or Lost Data From Various Scenarios",
-   "url": "https://keyslo.com/giveaway-aomei-fastrecovery-pro-1-year-recover-deleted-or-lost-data-from-various-scenarios/",
-   "source": "Keyslo",
-   "date": "2026-12-24T21:38:40.000Z"
-  },
-  {
-   "title": "Sea of Stars: Sunset Edition is FREE on Epic Games Store",
-   "url": "https://www.indiegamebundles.com/sea-of-stars-sunset-edition-is-free-on-epic-games-store/",
-   "source": "IndieGameBundles",
-   "date": "2026-12-24T18:03:31.000Z"
-  },
-  {
-   "title": "Dedicated Servers from $44.99/mo (Dallas, Amsterdam, Chicago) - 10% Off First Month - Promo: LET10",
-   "url": "https://lowendtalk.com/discussion/225499/dedicated-servers-from-44-99-mo-dallas-amsterdam-chicago-10-off-first-month-promo-let10",
-   "source": "LowEndTalk",
-   "date": "2026-12-24T14:11:14.000Z"
   },
   {
    "title": "How to use Qwen 38 27b free on openany",
