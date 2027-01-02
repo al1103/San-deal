@@ -1,26 +1,26 @@
 {
- "updated": "2027-01-01T13:54:57.573Z",
+ "updated": "2027-01-02T01:28:46.041Z",
  "status": {
   "OzBargain": 30,
   "The Software Shop": 15,
-  "Keyslo": 7,
+  "Keyslo": 2,
   "SharewareOnSale": 20,
   "Giveaway of the Day": 7,
-  "HotUKDeals": 18,
-  "IndieGameBundles": 9,
-  "LowEndTalk": 11,
+  "HotUKDeals": 16,
+  "IndieGameBundles": 8,
+  "LowEndTalk": 8,
   "LowEndBox": 2,
   "gHacks": 1,
-  "NodeSeek": 0,
+  "NodeSeek": 1,
   "Appinn": 1,
-  "linux.do": 7,
-  "V2EX": 1,
+  "linux.do": 6,
+  "V2EX": 2,
   "Hacker News": 1,
-  "GamerPower": 5,
+  "GamerPower": 4,
   "GG.deals": 4,
   "Voz Phần mềm": 3,
   "Voz App di động": 4,
-  "Voz AI": 1,
+  "Voz AI": 2,
   "Revesery": 61
  },
  "active": [
@@ -29,16 +29,12 @@
   "Anna's Quest (GOG) Giveaway",
   "Two Skateboards Driving Simulator (Epic Games) Giveaway",
   "Together After Dark (Epic Games) Giveaway",
-  "Hotdog Killer (Itch.io) Giveaway",
   "Labyrinthine Dreams (Itch.io) Giveaway",
   "What Happened to Squad 7 (Itch.io) Giveaway",
   "Exit Limbo: Opening (IndieGala) Giveaway",
-  "Liminal Lane (itch.io) Giveaway",
   "Easy as Pi (Itch.io) Giveaway",
   "Assassin at Crimson Keep (itch.io) Giveaway",
-  "Liminal Space Holiday (Itch.io) Giveaway",
   "Madness Inside (itch.io) Giveaway",
-  "The Lost Painter (itchio) Giveaway",
   "Maze Burrow (itch.io) Giveaway",
   "Courier of the Dead (Epic Games) Giveaway",
   "Will Glow the Wisp (itchio) Giveaway",
@@ -50,12 +46,85 @@
   "Last Room (IndieGala) Giveaway",
   "Best Plumber (IndieGala) Giveaway",
   "Battle Ram (IndieGala) Giveaway",
-  "Sleep Demon (Itchio) Giveaway",
   "GigaBash (Stove) Giveaway",
   "Sharknado VR (Rift) Giveaway",
   "Dual Chroma: Academy Carols (itch.io) Giveaway"
  ],
  "items": [
+  {
+   "title": "免费送大家Sub2API体验 astra6.3，还有1000美金周限额，每天300美金到1.5日为止。",
+   "url": "https://www.nodeseek.com/post-1174647-1",
+   "source": "NodeSeek",
+   "date": "2027-01-02T01:27:41.000Z"
+  },
+  {
+   "title": "115又能免费领空间",
+   "url": "https://linux.do/t/topic/3467040",
+   "source": "linux.do",
+   "date": "2027-01-02T01:08:07.000Z"
+  },
+  {
+   "title": "一个自动标注难词的 实时翻译字幕 app，送兑换码",
+   "url": "https://www.v2ex.com/t/1269358",
+   "source": "V2EX",
+   "date": "2027-01-01T23:16:55.000Z",
+   "link": "https://apps.apple.com/app/id6834640136"
+  },
+  {
+   "title": "[WA] Free 5x 6-Week Dance Courses (Normally $108 ea) for New Customers Under 45 yrs of age - Help Keep Social Dancing Alive",
+   "url": "https://www.ozbargain.com.au/node/991344",
+   "source": "OzBargain",
+   "date": "2027-01-01T22:31:37.000Z"
+  },
+  {
+   "title": "Servitro - Happy New Year 2027! $100 Giveaway + EPYC/Ryzen KVM VPS from $12/year in Frankfurt",
+   "url": "https://lowendtalk.com/discussion/225852/servitro-happy-new-year-2027-100-giveaway-epyc-ryzen-kvm-vps-from-12-year-in-frankfurt",
+   "source": "LowEndTalk",
+   "date": "2027-01-01T20:14:20.000Z"
+  },
+  {
+   "title": "给运营 X 的创作者做了个浏览器插件 XPie（中文可以叫 叉派），免费开源",
+   "url": "https://www.v2ex.com/t/1269355",
+   "source": "V2EX",
+   "date": "2027-01-01T19:32:17.000Z"
+  },
+  {
+   "title": "Get Madness Inside for FREE on itch.io",
+   "url": "https://www.indiegamebundles.com/get-madness-inside-for-free-on-itch-io/",
+   "source": "IndieGameBundles",
+   "date": "2027-01-01T18:41:36.000Z"
+  },
+  {
+   "title": "Free Pint of Lucky Saint in Pubs Nationwide - No Purchase Necessary (Select Specific Venue)",
+   "url": "https://www.hotukdeals.com/deals/free-pint-of-lucky-saint-in-pubs-nationwide-no-purchase-necessary-select-specific-venue-5079560",
+   "source": "HotUKDeals",
+   "date": "2027-01-01T17:02:48.000Z"
+  },
+  {
+   "title": "【Claude Kyc 验证】继续给佬友上福利、免费验证Kcy、订阅Kyc、门户验证、继续免费Kyc，随机抽取中！",
+   "url": "https://linux.do/t/topic/3466223",
+   "source": "linux.do",
+   "date": "2027-01-01T15:02:42.000Z"
+  },
+  {
+   "title": "【免费蹬】再次开放注册，超高速200tps。支持大肥鱼1214，glm5.4，kimi3.1",
+   "url": "https://linux.do/t/topic/3466152",
+   "source": "linux.do",
+   "date": "2027-01-01T14:48:18.000Z"
+  },
+  {
+   "title": "Free Standard Burger In-Store (Free Relish Membership Required) @ Grill'd",
+   "url": "https://www.ozbargain.com.au/node/991332",
+   "source": "OzBargain",
+   "date": "2027-01-01T14:34:02.000Z",
+   "link": "https://grilld.com.au/"
+  },
+  {
+   "title": "Dự án sở thích: Mô phỏng bida 3 băng miễn phí trên trình duyệt",
+   "url": "https://voz.vn/t/du-an-so-thich-mo-phong-bida-3-bang-mien-phi-tren-trinh-duyet.1315848/",
+   "source": "Voz AI",
+   "date": "2027-01-01T13:38:51.000Z"
+  },
   {
    "title": "Tổng hợp các App, Tools free hay trong thời vibe code, reverse engineer anything.",
    "url": "https://voz.vn/t/tong-hop-cac-app-tools-free-hay-trong-thoi-vibe-code-reverse-engineer-anything.1307356/",
@@ -708,12 +777,6 @@
    "date": "2026-12-30T17:24:38.000Z"
   },
   {
-   "title": "EPIC喜+1 | 假日特卖第15款免费领取《蟹蟹寻宝奇遇》【仅24小时】【截止至1月1日0点】",
-   "url": "https://linux.do/t/topic/3457581",
-   "source": "linux.do",
-   "date": "2026-12-30T17:13:16.000Z"
-  },
-  {
    "title": "FREE Evoland 2 Steam key drop is now live on Lenovo Gaming",
    "url": "https://gg.deals/freebie/free-evoland-2-steam-key-drop-is-now-live-on-lenovo-gaming/",
    "source": "GG.deals",
@@ -835,12 +898,6 @@
    "date": "2026-12-30T11:37:36.000Z"
   },
   {
-   "title": "逊梦云免费vps放货了，速领",
-   "url": "https://linux.do/t/topic/3456314",
-   "source": "linux.do",
-   "date": "2026-12-30T11:25:20.000Z"
-  },
-  {
    "title": "Another Crab's Treasure (Epic Games) Giveaway",
    "url": "https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway",
    "source": "GamerPower",
@@ -859,12 +916,6 @@
    "url": "https://revesery.com/@calvin/how-to-get-3-months-of-elevenlabs-free-for-students-mya0zzac",
    "source": "Revesery",
    "date": "2026-12-30T11:02:29.933Z"
-  },
-  {
-   "title": "免费deepseek-v4.1-flash-1017和glm-5.3-flash，免绑卡直接api加key使用",
-   "url": "https://linux.do/t/topic/3456229",
-   "source": "linux.do",
-   "date": "2026-12-30T11:02:14.000Z"
   },
   {
    "title": "RoxyBrowser v4.1.6 更新：新增云手机，可免费体验 30 分钟！",
@@ -951,13 +1002,6 @@
    "url": "https://www.giveawayoftheday.com/freetunes-5/",
    "source": "Giveaway of the Day",
    "date": "2026-12-30T08:00:00.000Z"
-  },
-  {
-   "title": "Deep Drift Signal Below - PC Steam - Free to Keep",
-   "url": "https://www.hotukdeals.com/deals/deep-drift-signal-below-pc-steam-free-to-keep-5077361",
-   "source": "HotUKDeals",
-   "date": "2026-12-30T07:49:27.000Z",
-   "link": "https://store.steampowered.com/app/5185880/Deep_Drift_Signal_Below_Marine_Eco_Package_1/"
   },
   {
    "title": "2027 Giveaway #1 – Coolmuster iCloud Backup Recovery: Free 1-year License Key | An Easy iCloud Data Recovery Software – for Windows",
@@ -1250,13 +1294,6 @@
    "date": "2026-12-28T16:08:17.000Z"
   },
   {
-   "title": "[PC, Epic] Free - Alien: Isolation @ Epic Games",
-   "url": "https://www.ozbargain.com.au/node/990933",
-   "source": "OzBargain",
-   "date": "2026-12-28T15:02:27.000Z",
-   "link": "https://store.epicgames.com/p/alien-isolation"
-  },
-  {
    "title": "Mirror's Edge Catalyst is a steal at 95% off on Steam, Epic & EA's store",
    "url": "https://gg.deals/deal/mirrors-edge-catalyst-is-a-steal-at-95-off-on-steam-epic-eas-store/",
    "source": "GG.deals",
@@ -1273,13 +1310,6 @@
    "url": "https://voz.vn/t/snapid-mark-snapidmark-com-app-quay-phim-chup-anh-bang-chung-ghi-dau-thoi-gian-co-ban-cho-doanh-nghiep-tang-gift.1293149/",
    "source": "Voz App di động",
    "date": "2026-12-28T13:20:53.000Z"
-  },
-  {
-   "title": "Free 90-Day cPanel Web Hosting Trial (2GB, Sydney Server, No Card Required) @ ForgeSite",
-   "url": "https://www.ozbargain.com.au/node/990932",
-   "source": "OzBargain",
-   "date": "2026-12-28T13:19:50.000Z",
-   "link": "https://forgesite.net/free-cpanel-hosting-australia/"
   },
   {
    "title": "Five itch.io games are FREE to claim right now!",
@@ -1457,99 +1487,6 @@
    "url": "https://www.appinn.com/gog-memoria-free/",
    "source": "Appinn",
    "date": "2026-12-26T07:26:01.000Z"
-  },
-  {
-   "title": "[CHRISTMAS SALE] EnderHost | NY KVM VPS | 4GB $29.38/YR | 59.2% OFF Recurring | FREE Offsite Backups",
-   "url": "https://lowendtalk.com/discussion/225555/christmas-sale-enderhost-ny-kvm-vps-4gb-29-38-yr-59-2-off-recurring-free-offsite-backups",
-   "source": "LowEndTalk",
-   "date": "2026-12-25T23:28:20.000Z"
-  },
-  {
-   "title": "Giveaway: ASCOMP LeakCheck (Lifetime) – Check Passwords & Detect Data Breaches",
-   "url": "https://keyslo.com/giveaway-ascomp-leakcheck-lifetime-check-passwords-detect-data-breaches/",
-   "source": "Keyslo",
-   "date": "2026-12-25T21:38:54.000Z"
-  },
-  {
-   "title": "Giveaway: Tipard Screen Capture (1-Year) – Record Video and Capture Screen",
-   "url": "https://keyslo.com/giveaway-tipard-screen-capture-1-year-record-video-and-capture-screen/",
-   "source": "Keyslo",
-   "date": "2026-12-25T21:38:05.000Z"
-  },
-  {
-   "title": "Giveaway: AutoBackup 8 Professional (Lifetime) – Back Up and Synchronize Files and Folders",
-   "url": "https://keyslo.com/giveaway-autobackup-8-professional-lifetime-back-up-and-synchronize-files-and-folders/",
-   "source": "Keyslo",
-   "date": "2026-12-25T21:37:06.000Z"
-  },
-  {
-   "title": "Giveaway: Wise Duplicate Finder (Lifetime) – Duplicate Files Finder and Remover on Windows",
-   "url": "https://keyslo.com/giveaway-wise-duplicate-finder-lifetime-duplicate-files-finder-and-remover-on-windows/",
-   "source": "Keyslo",
-   "date": "2026-12-25T21:36:22.000Z"
-  },
-  {
-   "title": "Giveaway: Folder Marker Home (Lifetime) – Change Folder Color and Mark Folders",
-   "url": "https://keyslo.com/giveaway-folder-marker-home-lifetime-change-folder-color-and-mark-folders/",
-   "source": "Keyslo",
-   "date": "2026-12-25T21:35:16.000Z"
-  },
-  {
-   "title": "Together After Dark (Epic Games) Giveaway",
-   "url": "https://www.gamerpower.com/together-after-dark-epic-games-giveaway",
-   "source": "GamerPower",
-   "date": "2026-12-25T21:16:39.000Z",
-   "end": "2027-01-02T23:59:00.000Z",
-   "link": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway"
-  },
-  {
-   "title": "INET.WS – KVM VPS | 14 locations USA/CA/EU | from $3/mo | 25% off 3 months | Paris NEW",
-   "url": "https://lowendtalk.com/discussion/225545/inet-ws-kvm-vps-14-locations-usa-ca-eu-from-3-mo-25-off-3-months-paris-new",
-   "source": "LowEndTalk",
-   "date": "2026-12-25T19:10:21.000Z"
-  },
-  {
-   "title": "SKRIME - 25% off AMD RYZEN 5950X & 9950X KVM VPS from 5.24€/mo - Eygelshoven, NL",
-   "url": "https://lowendtalk.com/discussion/225544/skrime-25-off-amd-ryzen-5950x-9950x-kvm-vps-from-5-24-mo-eygelshoven-nl",
-   "source": "LowEndTalk",
-   "date": "2026-12-25T19:00:04.000Z"
-  },
-  {
-   "title": "The Dark Eye: Memoria is FREE to keep on GOG",
-   "url": "https://www.indiegamebundles.com/the-dark-eye-memoria-is-free-to-keep-on-gog/",
-   "source": "IndieGameBundles",
-   "date": "2026-12-25T18:02:13.000Z"
-  },
-  {
-   "title": "DEATHLOOP is FREE on Epic Games Store for Christmas",
-   "url": "https://www.indiegamebundles.com/deathloop-is-free-on-epic-games-store-for-christmas/",
-   "source": "IndieGameBundles",
-   "date": "2026-12-25T17:54:39.000Z"
-  },
-  {
-   "title": "Christmas Special - 80% OFF on KVM NVMe VPS - HostSailor",
-   "url": "https://lowendtalk.com/discussion/225541/christmas-special-80-off-on-kvm-nvme-vps-hostsailor",
-   "source": "LowEndTalk",
-   "date": "2026-12-25T17:27:26.000Z"
-  },
-  {
-   "title": "The Seven Enchantments (Epic Games) Giveaway",
-   "url": "https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway",
-   "source": "GamerPower",
-   "date": "2026-12-25T17:02:30.000Z",
-   "end": "2026-12-29T23:59:00.000Z"
-  },
-  {
-   "title": "The latest GOG Winter Sale 2026 free game is now available to claim!",
-   "url": "https://gg.deals/freebie/the-latest-gog-winter-sale-2026-free-game-is-now-available-to-claim/",
-   "source": "GG.deals",
-   "date": "2026-12-25T17:00:00.000Z"
-  },
-  {
-   "title": "Tặng VIP trọn đời app học từ vựng tiếng Anh có AI nghe và sửa phát âm – anh em góp ý giúp mình",
-   "url": "https://voz.vn/t/tang-vip-tron-doi-app-hoc-tu-vung-tieng-anh-co-ai-nghe-va-sua-phat-am-anh-em-gop-y-giup-minh.1294994/",
-   "source": "Voz App di động",
-   "date": "2026-12-25T15:41:35.000Z"
   },
   {
    "title": "How to claim a free runs ondev subdomain",
