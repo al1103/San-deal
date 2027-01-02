@@ -1,24 +1,24 @@
 {
- "updated": "2027-01-02T01:28:46.041Z",
+ "updated": "2027-01-02T12:35:32.609Z",
  "status": {
   "OzBargain": 30,
   "The Software Shop": 15,
   "Keyslo": 2,
   "SharewareOnSale": 20,
   "Giveaway of the Day": 7,
-  "HotUKDeals": 16,
+  "HotUKDeals": 18,
   "IndieGameBundles": 8,
   "LowEndTalk": 8,
   "LowEndBox": 2,
-  "gHacks": 1,
-  "NodeSeek": 1,
+  "gHacks": 2,
+  "NodeSeek": 0,
   "Appinn": 1,
-  "linux.do": 6,
+  "linux.do": 5,
   "V2EX": 2,
   "Hacker News": 1,
   "GamerPower": 4,
-  "GG.deals": 4,
-  "Voz Phần mềm": 3,
+  "GG.deals": 5,
+  "Voz Phần mềm": 2,
   "Voz App di động": 4,
   "Voz AI": 2,
   "Revesery": 61
@@ -51,6 +51,181 @@
   "Dual Chroma: Academy Carols (itch.io) Giveaway"
  ],
  "items": [
+  {
+   "title": "Skyblivion Release Date Set for March 20, 2027, and the Oblivion Remake in Skyrim Is Free",
+   "url": "https://www.ghacks.net/2027/01/02/skyblivion-release-date-march-20-2027/",
+   "source": "gHacks",
+   "date": "2027-01-02T12:15:41.000Z",
+   "link": "https://skyblivion.com/press/"
+  },
+  {
+   "title": "[免费送福利] GPT Astra 6.3 API 免费领取 $100 额度，邀请好友再赚 $100",
+   "url": "https://www.v2ex.com/t/1269448",
+   "source": "V2EX",
+   "date": "2027-01-02T11:45:52.000Z",
+   "link": "https://yuetongapi.com/"
+  },
+  {
+   "title": "Eating Well for less as a family Merseyside",
+   "url": "https://www.hotukdeals.com/deals/eating-well-for-less-as-a-family-merseyside-5080004",
+   "source": "HotUKDeals",
+   "date": "2027-01-02T11:04:15.000Z"
+  },
+  {
+   "title": "[赠送会员资格] 做了一个带字幕和翻译的听播客软件 langpod，用于语言学习",
+   "url": "https://www.v2ex.com/t/1269440",
+   "source": "V2EX",
+   "date": "2027-01-02T10:34:22.000Z"
+  },
+  {
+   "title": "New FREE games this weekend (January 2-3, 2027): your comprehensive roundup",
+   "url": "https://gg.deals/freebie/new-free-games-this-weekend-january-2-3-2027-your-comprehensive-roundup/",
+   "source": "GG.deals",
+   "date": "2027-01-02T10:00:00.000Z"
+  },
+  {
+   "title": "Join Slimming World for Free - Apply for a voucher",
+   "url": "https://www.hotukdeals.com/deals/join-slimming-world-for-free-5079916",
+   "source": "HotUKDeals",
+   "date": "2027-01-02T09:24:49.000Z"
+  },
+  {
+   "title": "Free Hungry Jack's Cheeseburger (In-Store or via Drive-Thru) or with $1 Minimum Spend Online (NBL27 Round 15) @Hungry Jack's App",
+   "url": "https://www.ozbargain.com.au/node/991400",
+   "source": "OzBargain",
+   "date": "2027-01-02T08:56:43.000Z"
+  },
+  {
+   "title": "Giveaway #2 – Bank Statement Data Extractor: Free License | Offline PDF to CSV Converter, Batch Scanned PDF OCR, QuickBooks QBO Export, Multi-Page Table Merge f",
+   "url": "https://thesoftware.shop/bank-statement-data-extractor-review-download-sale/",
+   "source": "The Software Shop",
+   "date": "2027-01-02T08:31:17.000Z"
+  },
+  {
+   "title": "115网盘免费领空间",
+   "url": "https://linux.do/t/topic/3468460",
+   "source": "linux.do",
+   "date": "2027-01-02T08:17:14.000Z"
+  },
+  {
+   "title": "Ashampoo File Renamer (100% discount)",
+   "url": "https://sharewareonsale.com/s/free-ashampoo-file-renamer-100-discount",
+   "source": "SharewareOnSale",
+   "date": "2027-01-02T08:03:53.000Z"
+  },
+  {
+   "title": "Degoo Premium: Lifetime 1TB Backup Plan (62% discount)",
+   "url": "https://sharewareonsale.com/s/degoo-premium-lifetime-3tb-backup-plan-95-discount",
+   "source": "SharewareOnSale",
+   "date": "2027-01-02T08:00:28.000Z"
+  },
+  {
+   "title": "G Cloud Mobile Backup Unlimited Storage Plan: 3-Year Subscription (74% discount)",
+   "url": "https://sharewareonsale.com/s/g-cloud-mobile-backup-unlimited-storage-plan-3-year-subscription-74-discount",
+   "source": "SharewareOnSale",
+   "date": "2027-01-02T08:00:23.000Z"
+  },
+  {
+   "title": "10 TB Degoo Premium Lifetime Backup Plan Deal (90% discount)",
+   "url": "https://sharewareonsale.com/s/degoo-premium-lifetime-10tb-backup-plan-97-discount",
+   "source": "SharewareOnSale",
+   "date": "2027-01-02T08:00:18.000Z"
+  },
+  {
+   "title": "FineCam Pro lifetime subscription (41% discount)",
+   "url": "https://sharewareonsale.com/s/finecam-pro-lifetime-subscription-41-discount",
+   "source": "SharewareOnSale",
+   "date": "2027-01-02T08:00:13.000Z"
+  },
+  {
+   "title": "The Complete Big Data eBook & Video Course Bundle (95% discount)",
+   "url": "https://sharewareonsale.com/s/the-complete-big-data-ebook-video-course-bundle-95-discount",
+   "source": "SharewareOnSale",
+   "date": "2027-01-02T08:00:05.000Z"
+  },
+  {
+   "title": "PC Alarm Clock 5.0.0.12",
+   "url": "https://www.giveawayoftheday.com/pc-alarm-clock-2/",
+   "source": "Giveaway of the Day",
+   "date": "2027-01-02T08:00:00.000Z"
+  },
+  {
+   "title": "[Android, WearOS] DADAM46: Graphic Watch Face Free / 5 Discounted Watch Faces $0.15-$0.23 Each @ Google Play",
+   "url": "https://www.ozbargain.com.au/node/991395",
+   "source": "OzBargain",
+   "date": "2027-01-02T07:42:09.000Z",
+   "link": "https://play.google.com/store/apps/details?id=com.watchfacestudio.dadam46"
+  },
+  {
+   "title": "[NEW KEY #57] Giveaway – Allavsoft Video Downloader Converter 3.29: Free License Code | Full Version Software Giveaway – for Windows & Mac OS X",
+   "url": "https://thesoftware.shop/allavsoft-free-full-version-license-code-giveaway/",
+   "source": "The Software Shop",
+   "date": "2027-01-02T07:41:22.000Z"
+  },
+  {
+   "title": "[KEY #14] Giveaway – WinX DVD Copy Pro 3.9.8: Free Lifetime License Code | Full Version for Windows",
+   "url": "https://thesoftware.shop/winx-dvd-copy-pro-lifetime-license-code-giveaway/",
+   "source": "The Software Shop",
+   "date": "2027-01-02T07:37:27.000Z"
+  },
+  {
+   "title": "Giveaway #2 – Duplicate Photo Finder: Free License Key | Find and Remove Duplicate Photos – for Windows",
+   "url": "https://thesoftware.shop/softorbits-duplicate-photo-finder-review-free-key-giveaway/",
+   "source": "The Software Shop",
+   "date": "2027-01-02T07:32:13.000Z"
+  },
+  {
+   "title": "Giveaway #7 – Website X5 Go 2026: Free License Key | Easy-to-use Desktop Website Builder for Small Website.",
+   "url": "https://thesoftware.shop/website-x5-go-full-version-download-template-giveaway/",
+   "source": "The Software Shop",
+   "date": "2027-01-02T07:19:39.000Z"
+  },
+  {
+   "title": "免费美国手机号，据说可接码：whatsAPP、泡菜、telegram、chatGPT",
+   "url": "https://linux.do/t/topic/3468138",
+   "source": "linux.do",
+   "date": "2027-01-02T06:57:40.000Z"
+  },
+  {
+   "title": "报名MLH黑客松可以领取一个月premium、cursor pro和grokbot？",
+   "url": "https://linux.do/t/topic/3468068",
+   "source": "linux.do",
+   "date": "2027-01-02T06:37:00.000Z"
+  },
+  {
+   "title": "[iOS, Android, Web] Momentum Premium: Free for 12 Months (First 500, No Card Needed, Usually $49.99/yr) @ Momentum",
+   "url": "https://www.ozbargain.com.au/node/991387",
+   "source": "OzBargain",
+   "date": "2027-01-02T06:16:44.000Z",
+   "link": "https://momentumfithub.com/"
+  },
+  {
+   "title": "Free Rainwater Tank Size Report (Normally $19, First 30 Only) @ CatchWise",
+   "url": "https://www.ozbargain.com.au/node/991384",
+   "source": "OzBargain",
+   "date": "2027-01-02T05:56:43.000Z",
+   "link": "https://www.catchwise.com.au/tanks"
+  },
+  {
+   "title": "Đoạt Châu (2027), game hầm ngục roguelike tiếng Việt chơi trên trình duyệt điện thoại, miễn phí",
+   "url": "https://voz.vn/t/doat-chau-2027-game-ham-nguc-roguelike-tieng-viet-choi-tren-trinh-duyet-dien-thoai-mien-phi.1315974/",
+   "source": "Voz App di động",
+   "date": "2027-01-02T04:59:26.000Z"
+  },
+  {
+   "title": "Infini免费开卡教程",
+   "url": "https://linux.do/t/topic/3467754",
+   "source": "linux.do",
+   "date": "2027-01-02T04:55:40.000Z",
+   "link": "https://auth.infini.money/"
+  },
+  {
+   "title": "[iOS, Android] Free: Kepto+ Lifetime Unlock (Was $14.99) - Receipt & Warranty Tracker @ Kepto",
+   "url": "https://www.ozbargain.com.au/node/991367",
+   "source": "OzBargain",
+   "date": "2027-01-02T02:27:57.000Z",
+   "link": "https://kepto.com.au/free-code/?from=ozbargain"
+  },
   {
    "title": "免费送大家Sub2API体验 astra6.3，还有1000美金周限额，每天300美金到1.5日为止。",
    "url": "https://www.nodeseek.com/post-1174647-1",
@@ -117,7 +292,7 @@
    "url": "https://www.ozbargain.com.au/node/991332",
    "source": "OzBargain",
    "date": "2027-01-01T14:34:02.000Z",
-   "link": "https://grilld.com.au/"
+   "link": "https://grilld.com.au/?embeddedLink=/home&push=/profile/referrals&code=BTV-FESTIVAL"
   },
   {
    "title": "Dự án sở thích: Mô phỏng bida 3 băng miễn phí trên trình duyệt",
@@ -663,12 +838,6 @@
    "link": "https://9key.ai/"
   },
   {
-   "title": "workbuddy 国内版本的 dsv4.1f 也免费半个月了",
-   "url": "https://linux.do/t/topic/3460108",
-   "source": "linux.do",
-   "date": "2026-12-31T07:12:04.000Z"
-  },
-  {
    "title": "Giveaway – Geekersoft Compressor VIP: Free 1-year License Key | Image & Video Compression Tool – for Windows",
    "url": "https://thesoftware.shop/geekersoft-compressor-review-download-free-key-giveaway/",
    "source": "The Software Shop",
@@ -709,23 +878,11 @@
    "link": "https://newsweekly.com.au/nw-freebie-sign-up-form/"
   },
   {
-   "title": "workbuddy中三个Flash模型限免了，速蹬！",
-   "url": "https://linux.do/t/topic/3458269",
-   "source": "linux.do",
-   "date": "2026-12-31T02:05:09.000Z"
-  },
-  {
    "title": "Stream The 2027 Vienna Philharmonic New Year's Concert for Free @ Medici.tv (Free Account Required)",
    "url": "https://www.ozbargain.com.au/node/991196",
    "source": "OzBargain",
    "date": "2026-12-31T01:58:50.000Z",
    "link": "https://www.medici.tv/en/concerts/2027-vienna-philharmonic-new-years-concert-tugan-sokhiev"
-  },
-  {
-   "title": "库迪新品免费喝",
-   "url": "https://linux.do/t/topic/3458145",
-   "source": "linux.do",
-   "date": "2026-12-31T01:48:58.000Z"
   },
   {
    "title": "[限免 48h] 刚过备案上架国区：慢一格 BestStill 终身买断 ¥88 → ¥0（离线视频挑帧 + 杂志排版）",
@@ -738,12 +895,6 @@
    "url": "https://www.v2ex.com/t/1268921",
    "source": "V2EX",
    "date": "2026-12-31T00:21:06.000Z"
-  },
-  {
-   "title": "喜加一｜EPIC 圣诞限免（12.31）:「蟹蟹寻宝奇遇」",
-   "url": "https://linux.do/t/topic/3457832",
-   "source": "linux.do",
-   "date": "2026-12-30T23:02:05.000Z"
   },
   {
    "title": "Tactical Breach Wizards returns to its best-ever price on Steam! Grab the acclaimed strategy game at 50% off",
@@ -841,12 +992,6 @@
    "link": "https://www.gog.com/en/game/annas_quest"
   },
   {
-   "title": "[GOG/PC] Anna's Quest - Free To Keep",
-   "url": "https://www.hotukdeals.com/deals/pc-annas-quest-free-to-keep-5077700",
-   "source": "HotUKDeals",
-   "date": "2026-12-30T14:04:21.000Z"
-  },
-  {
    "title": "FREE Dave the Diver Godzilla Content Pack is back! Grab it while you can (updated)",
    "url": "https://gg.deals/freebie/free-dave-the-diver-godzilla-content-pack-is-back/",
    "source": "GG.deals",
@@ -928,12 +1073,6 @@
    "url": "https://voz.vn/t/paw-mahjong-game-mahjong-solitaire-voi-meo-va-cho-that-android-mien-phi.1315168/",
    "source": "Voz App di động",
    "date": "2026-12-30T10:20:01.000Z"
-  },
-  {
-   "title": "Free Cookery Workshop: Good Food For Less (Book your Space)",
-   "url": "https://www.hotukdeals.com/deals/free-cookery-workshop-good-food-for-less-book-your-space-5077494",
-   "source": "HotUKDeals",
-   "date": "2026-12-30T09:43:11.000Z"
   },
   {
    "title": "Giveaway – Xenarmor Asterisk Password Recovery 2026 Pro: Free License Key – Full Version for Windows",
@@ -1024,13 +1163,6 @@
    "link": "https://apps.apple.com/au/app/id6840187419"
   },
   {
-   "title": "Free Energy Drink Sample Delivered (Limit 1 Per Customer) @ Gamersupps",
-   "url": "https://www.ozbargain.com.au/node/991072",
-   "source": "OzBargain",
-   "date": "2026-12-30T01:31:11.000Z",
-   "link": "https://gamersupps.gg/collections/samples/products/free-trial-sample-packs"
-  },
-  {
    "title": "用手机号注册免费得130元额度，模型随便选。",
    "url": "https://www.nodeseek.com/post-1167357-1",
    "source": "NodeSeek",
@@ -1053,13 +1185,6 @@
    "url": "https://www.indiegamebundles.com/the-survivalists-is-free-on-epic-games-store/",
    "source": "IndieGameBundles",
    "date": "2026-12-29T16:08:55.000Z"
-  },
-  {
-   "title": "[PC, Epic] Free - The Survivalists @ Epic Games",
-   "url": "https://www.ozbargain.com.au/node/991046",
-   "source": "OzBargain",
-   "date": "2026-12-29T15:02:41.000Z",
-   "link": "https://store.epicgames.com/p/the-survivalists-a43bfc"
   },
   {
    "title": "Seatingchartly：免费在线座位表，婚礼桌位和教室座位都能排",
@@ -1129,12 +1254,6 @@
    "date": "2026-12-29T08:00:16.000Z"
   },
   {
-   "title": "The Complete Introduction to Software Engineering Bundle (88% discount)",
-   "url": "https://sharewareonsale.com/s/the-complete-introduction-to-software-engineering-bundle-95-discount",
-   "source": "SharewareOnSale",
-   "date": "2026-12-29T08:00:07.000Z"
-  },
-  {
    "title": "MobiKin Backup Manager for Android 3.0.15",
    "url": "https://www.giveawayoftheday.com/mobikin-backup-manager-for-android-3-0-15/",
    "source": "Giveaway of the Day",
@@ -1177,36 +1296,10 @@
    "date": "2026-12-29T05:58:49.000Z"
   },
   {
-   "title": "[iOS] PhotoWoven: Personal Lifetime Free (Was $14.99) - One Photo Timeline for iPhone, NAS and Cloud @ Apple App Store",
-   "url": "https://www.ozbargain.com.au/node/991009",
-   "source": "OzBargain",
-   "date": "2026-12-29T05:34:25.000Z",
-   "link": "https://apps.apple.com/us/app/photowoven-nas-photo-gallery/id6832548855"
-  },
-  {
    "title": "Giveaway #2 – Picture Doctor 4: Free License Key | A Damaged-Photo Repair Software – for Windows",
    "url": "https://thesoftware.shop/softorbits-picture-doctor-review-donwload-discount-coupon/",
    "source": "The Software Shop",
    "date": "2026-12-29T05:08:14.000Z"
-  },
-  {
-   "title": "[iOS] SignalNZB Pro Usenet Downloader – 12 Months Free for 500 New Subscribers (No Auto-Renewal) @ Apple App Store",
-   "url": "https://www.ozbargain.com.au/node/991002",
-   "source": "OzBargain",
-   "date": "2026-12-29T04:54:55.000Z",
-   "link": "https://apps.apple.com/redeem?code=OZBARGAIN500&ctx=offercodes&id=6845446127"
-  },
-  {
-   "title": "Giveaway – Cryptbox 2026: Free Full Version | Lifetime License – for Windows",
-   "url": "https://thesoftware.shop/abelssoft-cryptbox-full-version-license-giveaway/",
-   "source": "The Software Shop",
-   "date": "2026-12-29T04:53:10.000Z"
-  },
-  {
-   "title": "50% Off – CryptBox 2026: Full Version | A Private Data Encryption Software – for Windows",
-   "url": "https://thesoftware.shop/cryptbox-review-download-discount-coupon/",
-   "source": "The Software Shop",
-   "date": "2026-12-29T04:49:34.000Z"
   },
   {
    "title": "Mình tự làm web tarot + tứ trụ + Thổ Đình Bí Quyết, xem miễn phí không cần đăng ký — nhờ anh em góp ý",
@@ -1215,28 +1308,10 @@
    "date": "2026-12-29T04:19:15.000Z"
   },
   {
-   "title": "Giveaway – AOMEI FoneTool Pro v4: Free 1-year License Key | Full Version – for Windows",
-   "url": "https://thesoftware.shop/aomei-mbackupper-pro-key-giveaway/",
-   "source": "The Software Shop",
-   "date": "2026-12-29T04:04:55.000Z"
-  },
-  {
-   "title": "68% Off – AOMEI FoneTool Professional: Lifetime License | The Best iPhone Data Transfer, Backup, and Restore Tool – for Windows",
-   "url": "https://thesoftware.shop/aomei-fonetool-professional-review-discount-key-giveaway/",
-   "source": "The Software Shop",
-   "date": "2026-12-29T03:56:06.000Z"
-  },
-  {
    "title": "《我享云》国内专线性价机场，免费试用，元旦期间优惠",
    "url": "https://www.v2ex.com/t/1268433",
    "source": "V2EX",
    "date": "2026-12-29T03:39:10.000Z"
-  },
-  {
-   "title": "Giveaway – Flash Drive Recovery: Free License Key | Easy-to-use Data Recovery Software – for Windows",
-   "url": "https://thesoftware.shop/softorbits-flash-drive-recovery-review-download-coupon/",
-   "source": "The Software Shop",
-   "date": "2026-12-29T03:38:01.000Z"
   },
   {
    "title": "9HTTP 海外代理 IP✅ 注册即可免费试用 500M✅ 动态静态 7 折优惠",
@@ -1279,13 +1354,6 @@
    "url": "https://gg.deals/freebie/escape-from-tarkovs-winter-twitch-drops-campaign-delivers-a-pile-of-free-loot-containers/",
    "source": "GG.deals",
    "date": "2026-12-28T16:49:00.000Z"
-  },
-  {
-   "title": "Free SAP Certified Joule Studio Developer (C_JSD) AI Agent Development Certification Exam Voucher @ SAP Learning",
-   "url": "https://www.ozbargain.com.au/node/990936",
-   "source": "OzBargain",
-   "date": "2026-12-28T16:41:47.000Z",
-   "link": "https://learning.sap.com/joule-studio-certification"
   },
   {
    "title": "Alien: Isolation is FREE on Epic Games Store",
@@ -1335,36 +1403,6 @@
    "url": "https://voz.vn/t/xkiro-mo-free-usage-4-model-gpt-anh-em-tranh-thu-test.1314206/",
    "source": "Voz AI",
    "date": "2026-12-28T08:18:36.000Z"
-  },
-  {
-   "title": "Microsoft Windows 11 Pro (94% discount)",
-   "url": "https://sharewareonsale.com/s/microsoft-windows-11-pro-69-discount",
-   "source": "SharewareOnSale",
-   "date": "2026-12-28T08:05:59.000Z"
-  },
-  {
-   "title": "Microsoft Windows 11 Home (92% discount)",
-   "url": "https://sharewareonsale.com/s/microsoft-windows-11-home-92-discount",
-   "source": "SharewareOnSale",
-   "date": "2026-12-28T08:05:54.000Z"
-  },
-  {
-   "title": "Microsoft Office Home & Business for Mac 2021: Lifetime License (54% discount)",
-   "url": "https://sharewareonsale.com/s/microsoft-office-home-business-for-mac-2021-lifetime-license-72-discount",
-   "source": "SharewareOnSale",
-   "date": "2026-12-28T08:05:46.000Z"
-  },
-  {
-   "title": "Microsoft Office Professional Plus 2019 for Windows (93% discount)",
-   "url": "https://sharewareonsale.com/s/microsoft-office-professional-plus-2019-for-windows-93-discount",
-   "source": "SharewareOnSale",
-   "date": "2026-12-28T08:05:43.000Z"
-  },
-  {
-   "title": "Microsoft Office Professional 2021 for Windows: Lifetime License (88% discount)",
-   "url": "https://sharewareonsale.com/s/microsoft-office-professional-2021-for-windows-lifetime-license-89-discount",
-   "source": "SharewareOnSale",
-   "date": "2026-12-28T08:05:39.000Z"
   },
   {
    "title": "iDealshare VideoGo (Win&Mac) 6.8.2",
@@ -1469,24 +1507,6 @@
    "url": "https://www.indiegamebundles.com/unbeatable-is-free-on-epic-games-store-for-24-hours/",
    "source": "IndieGameBundles",
    "date": "2026-12-26T20:04:20.000Z"
-  },
-  {
-   "title": "New FREE games this weekend (December 26-27, 2026): your comprehensive roundup",
-   "url": "https://gg.deals/freebie/new-free-games-this-weekend-december-26-27-2026-your-comprehensive-roundup/",
-   "source": "GG.deals",
-   "date": "2026-12-26T09:45:00.000Z"
-  },
-  {
-   "title": "HT Parental Controls 26.10.28",
-   "url": "https://www.giveawayoftheday.com/ht-parental-controls-26-10-28/",
-   "source": "Giveaway of the Day",
-   "date": "2026-12-26T08:00:00.000Z"
-  },
-  {
-   "title": "赛博领鸡蛋：GOG 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏",
-   "url": "https://www.appinn.com/gog-memoria-free/",
-   "source": "Appinn",
-   "date": "2026-12-26T07:26:01.000Z"
   },
   {
    "title": "How to claim a free runs ondev subdomain",
